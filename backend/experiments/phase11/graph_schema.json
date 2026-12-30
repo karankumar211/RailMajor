@@ -1,0 +1,1 @@
+{"nodes":["train","resource"],"relations":["request","reverse","occupy","compete","opposite","headway"],"version":"precedence-1"}

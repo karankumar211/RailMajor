@@ -1,0 +1,54 @@
+{
+  "splits": {
+    "train": [
+      34500,
+      192
+    ],
+    "validation": [
+      45300,
+      42
+    ],
+    "calibration": [
+      46200,
+      42
+    ],
+    "test": [
+      47004,
+      78
+    ],
+    "shift": [
+      47400,
+      12
+    ]
+  },
+  "schedule": [
+    35400,
+    60
+  ],
+  "seeds": [
+    42,
+    1042,
+    2042
+  ],
+  "models": [
+    "linear",
+    "MLP",
+    "GCN",
+    "SAGE",
+    "GAT",
+    "typed"
+  ],
+  "width": [
+    32,
+    48
+  ],
+  "batch": 24,
+  "epochs": 28,
+  "patience": 5,
+  "lr": 0.001,
+  "selection": "full coverage, validation balanced accuracy, mean scenario accuracy, negative log loss cost, smaller model. Retain best baseline if stronger. Temperature via calibration. Abstain below .6.",
+  "replacement": "none",
+  "ambiguity": "first pair of each pilot, reverse teacher order. within 1% comparable schedule cost flagged",
+  "budget": "Tight, BEST, 1 worker, 2s, .01 deterministic",
+  "retry": "resume by seed. Retain failures. No replacements."
+}

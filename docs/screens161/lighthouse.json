@@ -1,0 +1,62 @@
+[
+  {
+    "name": "home",
+    "version": "13.9.1",
+    "time": "2026-12-30T08:24:56.160Z",
+    "url": "http://127.0.0.1:8016/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 212.6977,
+      "largest-contentful-paint": 830.04655,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 291.49270883388635
+    },
+    "failures": []
+  },
+  {
+    "name": "dashboard",
+    "version": "13.9.1",
+    "time": "2026-12-30T08:25:04.969Z",
+    "url": "http://127.0.0.1:8016/#/controller/overview",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 298.1685,
+      "largest-contentful-paint": 919.294875,
+      "total-blocking-time": 100,
+      "cumulative-layout-shift": 0.013060236187724367,
+      "speed-index": 951.30399509564
+    },
+    "failures": []
+  },
+  {
+    "name": "analytics",
+    "version": "13.9.1",
+    "time": "2026-12-30T08:25:13.200Z",
+    "url": "http://127.0.0.1:8016/#/controller/analytics",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 210.47469999999998,
+      "largest-contentful-paint": 340.71205,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.013060236187724367,
+      "speed-index": 542.9962964491651
+    },
+    "failures": []
+  }
+]

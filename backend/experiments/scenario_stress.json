@@ -1,0 +1,32 @@
+{
+  "python": "3.12.6",
+  "attempted": 1000,
+  "generated": 1000,
+  "sequence": "seed=0..999, family=order[seed % 6]",
+  "order": [
+    "normal",
+    "single",
+    "compound",
+    "congestion",
+    "opposing",
+    "maintenance"
+  ],
+  "distribution": {
+    "normal": 167,
+    "single": 167,
+    "compound": 167,
+    "congestion": 167,
+    "opposing": 166,
+    "maintenance": 166
+  },
+  "failures": 0,
+  "errors": [],
+  "structural_failures": 0,
+  "duplicate_fingerprints": 0,
+  "repeat_checks": 59,
+  "mismatches": [],
+  "total_seconds": 3.0169694999999592,
+  "generation_seconds": 0.9854804999995395,
+  "mean_seconds": 0.0009854804999995396,
+  "maximum_seconds": 0.005282000000079279
+}

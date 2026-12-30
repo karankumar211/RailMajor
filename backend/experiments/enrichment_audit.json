@@ -1,0 +1,32 @@
+{
+  "attempts": 1000,
+  "success": 1000,
+  "families": {
+    "normal": 167,
+    "single": 167,
+    "compound": 167,
+    "congestion": 167,
+    "opposing": 166,
+    "maintenance": 166
+  },
+  "before": {
+    "length": 20000,
+    "compatibility": 0,
+    "holding": 0,
+    "headway": 0,
+    "mapping": 12000,
+    "clearance": 2000
+  },
+  "after": {
+    "length": 0,
+    "compatibility": 0,
+    "holding": 0,
+    "headway": 0,
+    "mapping": 0,
+    "clearance": 0
+  },
+  "errors": [],
+  "unique_sources": 1000,
+  "unique_derivatives": 1000,
+  "collisions": 0
+}

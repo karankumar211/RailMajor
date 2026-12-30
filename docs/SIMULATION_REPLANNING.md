@@ -1,0 +1,9 @@
+# Replanning and limits
+
+Production rail-cpsat-1 receives only the currently observed private projection and complete history, with a 0.5 second native wall limit and 0.005 deterministic units in the study. Computation time is recorded separately from simulated seconds. Each attempted plan records reason, version, native status, validator verdict, fallback and wall latency. A changed allocation is projected from observed arrivals. A divergent replay is withheld.
+
+The deterministic replan arm requests one periodic reassessment at 300 seconds. The surprise arm requests a replan on intersection with upcoming occupations. A cooldown of 60 seconds and a study limit of one additional call bound response. Further invalidations preserve current occupancy and stop. Full-journey optimization can select a revalidated conventional fallback. Rolling mode uses only the existing conventional assessment. Seed 30042 reproduces FALLBACK_UNAVAILABLE at 28800 seconds.
+
+Limits include conservative withholding for unresolvable jitter and late capacity changes. The current fixed-plan adapter checks prospective deviations and does not implement continuous retiming or a configurable post-arrival conflict detector. No rolling CP-SAT model or decision latency injection was added.
+
+Offline Episode accepts alerts as (observation second, kind, train ID, value) tuples. ARRIVAL_DEVIATION uses absolute observed deviation in seconds and the configured threshold. CONFLICT and RESERVATION_INVALIDATED are independent detector notices. Only at the supplied observation second does the controller evaluate a request, subject to cooldown and remaining budget. Alerts never edit the train's actual arrival time. They are an integration point for supplied evidence, not an automatic post-arrival conflict detector. Four regression cases cover the threshold and both unconditional signals.

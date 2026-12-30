@@ -1,0 +1,5 @@
+# Waiting, deadlock and watchdogs
+
+Each blocked request supplies a resource, owners, reason and potential release time. Strongly connected components identify circular waiting. Future releases, pending landings, unserved later requests and known disruption boundaries keep time advancing. A cycle alone is insufficient. When no future event can unblock requests, classify a persistent cycle as DEADLOCKED, otherwise STALLED. This is relative to the supported reservation model. Alternative landing attempts and cancellation of unoccupied future slots are bounded. No occupied train is removed.
+
+A constructed two-train case locks PA and PB in opposite order. The regression checks both owners remain present. Other tests distinguish temporary headway waits. A deterministic event, postponement, idle or reservation budget and a cooperative wall watchdog can end execution. TIMEOUT is never completion. Wall protection is checked between operations. An ongoing native solve has its own bound. No asynchronous process interruption is implied.

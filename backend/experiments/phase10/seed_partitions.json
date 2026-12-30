@@ -1,0 +1,1 @@
+{"formal":{"calibration":[48000,60],"shift":[49620,24],"test":[49000,120],"train":[33000,300],"validation":[45000,60],"wide":[49500,24]},"pilot":[32940,32945],"reserved_final":[90000,90599],"uncertainty_offset":10000000}

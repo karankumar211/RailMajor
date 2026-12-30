@@ -1,7 +1,7 @@
 """RailOpt AI - Digital Twin Service
 Provides real-time section state snapshots, train telemetry, and resource occupancy.
 """
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Dict, List, Any
 from sqlalchemy.orm import Session
 from app.database.models import Train, Schedule, TrainState
@@ -42,7 +42,7 @@ def get_section_state(db: Session) -> Dict[str, Any]:
             else:
                 initial_resource = "STN_DEPOT"
                 initial_type = "platform"
-                initial_time = datetime.utcnow()
+                initial_time = datetime.now(UTC)
 
             latest_state = TrainState(
                 train_id=train.train_id,
@@ -52,8 +52,7 @@ def get_section_state(db: Session) -> Dict[str, Any]:
                 delay_minutes=0.0,
                 current_speed_kmph=0.0,
             )
-            db.add(latest_state)
-            db.flush()
+
 
         res_id = latest_state.current_resource_id
         resource_occupancy.setdefault(res_id, []).append(train.train_id)
@@ -74,10 +73,10 @@ def get_section_state(db: Session) -> Dict[str, Any]:
             "last_updated": latest_state.timestamp.isoformat() if latest_state.timestamp else None,
         })
 
-    db.commit()
+
 
     return {
-        "timestamp": datetime.utcnow().isoformat(),
+        "timestamp": datetime.now(UTC).isoformat(),
         "train_count": len(train_states_payload),
         "trains": train_states_payload,
         "resource_occupancy": resource_occupancy,

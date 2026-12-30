@@ -8,14 +8,13 @@ from fastapi.responses import JSONResponse
 logger = logging.getLogger("railopt.error")
 
 async def global_exception_handler(request: Request, exc: Exception):
-    logger.error(f"Unhandled exception on {request.method} {request.url.path}: {exc}", exc_info=True)
+    logger.error("Unhandled %s on %s", type(exc).__name__, request.method)
     return JSONResponse(
         status_code=500,
         content={
             "error": True,
             "status_code": 500,
             "message": "Internal server error",
-            "detail": str(exc),
             "path": request.url.path,
         },
     )

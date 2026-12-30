@@ -1,0 +1,132 @@
+﻿@font-face {
+  font-family: Inter;
+  src: url("./inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --forest: #111c18;
+  --carbon: #1c2923;
+  --ivory: #f6f3ea;
+  --brass: #c5a36a;
+  --rail: #406b55;
+  --copper: #b8633c;
+  --caution: #8a391a;
+  --safe: #295640;
+  --paper: #fffef9;
+  --edge: #d6d6c9;
+  --quiet: #546158;
+  --subtle: #ebece2;
+  --gold: #ddbf86;
+  --line-dark: #405249;
+  --u: 4px;
+  --gap: 16px;
+  --pad: clamp(16px, 2.4vw, 40px);
+  --radius: 3px;
+  --shadow: 0 2px 8px #111c1809;
+  --mono: Consolas, monospace;
+  --serif: Georgia, "Times New Roman", serif;
+  --fast: 150ms;
+  --ease: cubic-bezier(0.2, 0.72, 0.3, 1);
+  font:
+    15px/1.5 Inter,
+    Arial,
+    sans-serif;
+  background: var(--ivory);
+  color: var(--forest);
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+a,
+select {
+  touch-action: manipulation;
+}
+button,
+a {
+  cursor: pointer;
+  transition:
+    background-color var(--fast),
+    color var(--fast),
+    transform var(--fast);
+}
+a {
+  color: inherit;
+}
+button:active,
+.launch:active {
+  transform: translateY(1px);
+}
+:focus-visible {
+  outline: 3px solid var(--copper);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 23px;
+  letter-spacing: -1.2px;
+  font-weight: 720;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand img {
+  margin-right: 5px;
+}
+.brand em {
+  font-style: normal;
+  font-weight: 450;
+  color: var(--gold);
+}
+small,
+.eyebrow {
+  font: 600 11px/1.5 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 1.55px;
+}
+.skip {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  padding: 10px;
+  background: var(--ivory);
+  color: var(--forest);
+  z-index: 50;
+}
+.skip:focus {
+  top: 12px;
+}
+@keyframes lift {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

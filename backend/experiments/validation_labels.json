@@ -1,0 +1,1193 @@
+{
+  "matrix": {
+    "VALID": {
+      "VALID": 30,
+      "INVALID": 0,
+      "INDETERMINATE": 0
+    },
+    "INVALID": {
+      "VALID": 0,
+      "INVALID": 72,
+      "INDETERMINATE": 0
+    },
+    "INDETERMINATE": {
+      "VALID": 0,
+      "INVALID": 0,
+      "INDETERMINATE": 30
+    }
+  },
+  "false_predictions": {
+    "VALID": 0,
+    "INVALID": 0,
+    "INDETERMINATE": 0
+  },
+  "errors": [],
+  "mismatches": 0,
+  "distinct_plans": 132,
+  "cases": [
+    {
+      "name": "single-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "528cea333a530a4bc2e3e4c84b399c5841bed23932b6f3e7ac22c78a76a63257",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "passing-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "2728a14211d2b9dedab726993fc81e11d57300b149d3edf913ec29beff3917e8",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "parallel-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "cfe5f0113ec9b078c2fdb2769dc29e55f71f1cbbd256d7263ec004d12a748622",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "threshold-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "6d1c0df665f8ffe89589b11fd0c30ed17e00dc6379e162187c0b4444b0729a6b",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "avoid-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "9bd3226eae345721876458ded3f745165e5618545a48aa02cb20ab61af3a2777",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "held-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "b52ed63fa69a20a691e8fb2a8b8084b94842d013cf1c1bfb9e27e5d686ecd0eb",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "running-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "6a7980500d4e3ff0560ab3befbeb089c69cbd481db8c6aa9a643c924080f0c13",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "boundary-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "dfbe290f55b74756b7b8ba5c20b462aef68d4ead0f5d0f0e7a5a1213f76e49b5",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "deferred-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "6b8ddf29a2aeb4fe9cf9622bf489d865b6d304eefe6a0d76012e8dc1da62a78d",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "terminal-0",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "c0c23d4e92e4ca278d753486268202329591191f9fe6c646bd160c67d5e1c9d9",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "overlap-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "67617d6c114aee2e32dd8cab5686faad14009becde2aab53723d6da0d1c36db7",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "opposing-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "98de3001f4fdc6bc4727e4add5e50a32ebcfae3d4cee3d5a130e74add389b06b",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "separation-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "960665d54b41a9154667fb4c17fe3724e18afc3d989df9e613524132aa2a82da",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "loop-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "9a0860e3d0e1abd40e98a2ca4ad0d8501782d9ebd127ea6ba13c9521b53227b5",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "platform-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "355ba9221566dd2cadcb9f6ea4fa48ba9580a466059613f01625851b911b3e5c",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "incompatible-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "556613677a7af90d650f6a9c5f219d489e5664657b51562190597e1c2ce34eae",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "missing_junction-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "a2b8d73737b909a81a13d8ffe3ba936863f6c79330916143ef29f04820004055",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "short-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "df2cb839f2fd512f1546eb3cc763a3790b20dcc8109f1ee3281f8dc477342c9d",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "dwell-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "b5e190d6dec3c9f3ed1a9cd84d492c9d371a9dd2f26c9c07d77f3dc45373ba7a",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "route-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "4d2d7452df0c5ad8b05d7a47d80afd40bad8852b5aa81585061461e541f09a3d",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "omit-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "b49fe04c35ec93c22e3c42a0d6f52998d6db6c90425a2f770af5afc57df4bdad",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "skip-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "e511a7917cbed1e883088f4600d219cdbe98a32fa117622e64e1f7d3f40ae38d",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "wrong_block-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "119d773e35eb4eb26fbcb636b120efe9453e62ada6005e6ebf4bb3efe3a3e2f8",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "unsupported_hold-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "e279cd14420204235caae518bbc1a16e99aa76e20ff8d7e0e7f9ac42ffb23490",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "stale-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "bd2ad9667559678f0c9638ca8399abc63a5d389b74323b35c8ac1b2d1e51e966",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "scope-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "d3deac0d2fcfceb4c8e273e8bbb6caca60501e8ce30795ff0b39cebb66a4b380",
+      "category": "scenario",
+      "match": true
+    },
+    {
+      "name": "window-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "01f695c988c4b5a67f1d8723b7e3aa473b25fb6cf3ae4301513052bf15908fb1",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "history-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "2cffa1650ba839137d3555c1b091ef0641ec6bf9e6ffcf9e3e4634f901880997",
+      "category": "occupation",
+      "match": true
+    },
+    {
+      "name": "track_closure-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "993e38ca66de869c2ee80d67eb310d20979d5fffe28a3de06614c9eed977947b",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "maintenance-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "d243a4b2a7a8dc381cda867afe83ad8bdbabfbddbcf13c7275d2e3a2ff0c9889",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "capacity_reduction-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "596fad695b9f37db9286a2770621c78e97386d69fde19a917bf54fc1d0eb9c8c",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "speed_limit-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "ce3996bbb5ff7b23f8b6887eef0fee5b7e1d248ba2b404d9b83569dd6a3a4790",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "weather-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "a47d8197934cb89c738bbbcdb3c82bbd4e2f5250d36c34933668724c4383bc59",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "platform_unavailable-0",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "5204376f515af9a49c3f625c6a35446fb5128623007095c40dfcf5b91bcb3439",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "mapping-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "b2dddfbae1268b2290f30923cbaa80e9ec02e7ee7226882b6e1c9144849ec752",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "clearance-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "d0adeacf55067698835c4525927aeee71d76c029b4f6c3370e32566da9acdaf7",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "threshold_missing-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "759fbda9b385735d8988e52ee25f53db9d6b10910fbfc690a8a93f297f7a63d7",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "length-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "65d0e0ecd18a5e696bdd71c58d2d1baefab5a61db650d72d0536aca3cf344f70",
+      "category": "compatibility",
+      "match": true
+    },
+    {
+      "name": "boundary_missing-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "6d723a2cfbf3b36f14c48365831d54d54474907bae59c3a4cca15bef5c4a9e68",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "unknown_release-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "161d07e80f225804e187466b03c14d186a58d9303d0a2f7cb0c2dd886ba1044f",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "journal1-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "984a1e55d3c9042e88f88f76378426507b0c63b9accbc3526b889dfdff39a33c",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal2-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "13e316e5aa252a3d1f3cf8576475befa1cf93bc68efee4717885c9569052208b",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal3-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "1036433a5de741964f4047ba69b3d6b2a6afdcf7af65b520a37bf0315f8b6dd5",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "continuation-0",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "35656e253b865beecd22b9914949d8f1b31e987b4130858f1f5d8b2021995702",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "single-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "06fba0c5b15d7d5d5a113bf7ecd325e5bd22a6b8c04a89b3a60f11431442b651",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "passing-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "a06c3258352455540ff740dd4c5c733c221877eb448c7f4308e6b9fbe3500898",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "parallel-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "37e07421272d7031100c1536da7a02e83464db353e544c7b174f0ecb42023e81",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "threshold-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "aa14fbdfa1f1cd1ec521bf1a22a494b42df28d61e255c7411f8376185c721ec7",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "avoid-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "6dc1a46b1f2ed18e621b529732f65ce59199a4914598f339578bb196cbe01d85",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "held-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "c1774323da9d79634cda3238906f77ea76e7411fbbb00f847e5fb631f4b18b4c",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "running-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "f691bbd3c04595a9386b434018f65c248fe5961c4dc51fd4354f2d13ecc03509",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "boundary-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "e66bbe1ec4addadd52873ee121c68b5e664f5f40bda378c9df3135f957ff4d58",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "deferred-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "a68f5312311a60336e5de5a548460670c87dc96070c4b864df3f847f7c3e5310",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "terminal-1",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "0b37938bb084387db9711a05e37e31aef770001c4d7415a22ebb7cfc87637aa7",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "overlap-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "9c7b9ac5d93703c63f151ab0ad0c35e801d832f8cd3bd0268848416468276169",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "opposing-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "fb6443b7e0dbc57bd7fa62e02e702cf6d511726cc466840c70bd16f5f5a3237c",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "separation-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "403f44e206ccdba742e4d8d2ce5fb7dd1b62e555ec98ad126371382e07461a38",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "loop-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "6a0e567d675205e4c65a85b5ca7bcdb97f2ce3f63ac85808b20c0cf89db53390",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "platform-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "4081058b2281cafcacd2399bdc55ea07f41fd76757d5108e550eeb2b0276b539",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "incompatible-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "a9f8fa48be2ef34312d5579c57deffbef445151d996a8970722ed6105e2d2320",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "missing_junction-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "958c8f0515f3dfffaa565894868dc9983eaba6ba17294bc618174401ac75cc00",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "short-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "1e77735e7f8dfe5104b896d2dde022c3d9a6a2b464d059f7a9666c49701937e4",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "dwell-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "2f7764eb185a4760be7cadda463704b0ecd62862c78e528bd5b6f61ade04a9c3",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "route-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "541cabfab955d3e80e4dd271c727913d23c178892068d22cacb7b5749afd7938",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "omit-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "e40a2ee07fb52147dea54cfa23159d07722459c2c838cfddee9fc9ce44c2c083",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "skip-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "92f72ebf59325fbe755c7803bad8db378684009277cda270f89c3b50b2d2ba8e",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "wrong_block-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "a901ccbbb5f1224d7c92e749081ea9d0cc79dbfefa2441d763216ea33186f808",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "unsupported_hold-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "91bc8bb2877ae72c951646c668b57dedd94bcba8f1c807aa3ce382fd5aebbed0",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "stale-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "2a2c8765ec7194de6e9537453a6749b6deb85e14938e93a7e2c76dc1c91fe373",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "scope-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "6a6660decddcc52d3153023c132c80eff68e26691e6870fd06452dc933db6eb5",
+      "category": "scenario",
+      "match": true
+    },
+    {
+      "name": "window-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "0dd34e2bc9aa887f66a7ebc6298cf0bd3a998116d118a55b81177a25b747ad8a",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "history-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "2ec8b238f8b1c1237dfbf503befd68611ec8fde93dac6e06127f095980845f27",
+      "category": "occupation",
+      "match": true
+    },
+    {
+      "name": "track_closure-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "3c2f4b4eaef922538badd064d1eecb80c63aeb71b9c347c32fc6c7fbcaca45bb",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "maintenance-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "8e849a116cc1b853b444f3d0722cde1922685d5ef9308c5671c7fdf2e01b937d",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "capacity_reduction-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "b24f3d31ebd675f64b8406a3a0612fb85025c26db9111630210e6de5b41ed1b0",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "speed_limit-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "7d7fd3650b3a46e1a16af37442b578baad00b923f9a460a39fedbe5bfca4916f",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "weather-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "cc134d9c7186831d49795a5d3b31ef0a07fc2138749c2dd6f9cbd86308a15b83",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "platform_unavailable-1",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "b246bd0a7d3cca5231f0d1415b28171798d87f02c8f23100d1c3942bca1c7752",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "mapping-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "96dc5945a8d07aca1a50a836a0e5097f290196c2269f4717a7e0a778c6ff2c34",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "clearance-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "5e2d59622aa7fb07d387739110b060663c202eeaa6b74178025b9bcc8f7ddf77",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "threshold_missing-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "b5016ea981082072277457b5e61a1bd88963d8ce767786627fc868a4450dc5fa",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "length-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "41d658ca53996586ff6ddfc0aa361a0c2ce38ce6e43170f9e58f9050b46614c3",
+      "category": "compatibility",
+      "match": true
+    },
+    {
+      "name": "boundary_missing-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "eaa69258569d78cf398570efd77e23d8a221d95ec49c0f194a4f349e47da9e60",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "unknown_release-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "d655996aec0e2f71b11ff3b7fc79c4351871db5d5fc0b9878e0288d97ad8f77f",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "journal1-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "1c4e3af9a0d988f773bfbe229a8f734b8242962f779aed72ef6f11f839f5c8ec",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal2-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "ed70b3d8b5a554bf72f34c742dab8d5bce3792fe653bc94279079b93ada672b3",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal3-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "dc1a609ec6b539ef2c8ff0611ef0239f7b3f155ce6eb70e8f815554efbe8ed51",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "continuation-1",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "ef099680f3210db27b27c9e01e272f073c9d10c6fdd54bcd32d4da6509e967c6",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "single-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "674415949503f8541ac5c5ee2bc1ef8e79ebc95bc3502b9cd8c4cdfc8a209492",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "passing-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "6269ce5708e2dd3feaab9767ea7df29b6efc50c7ea916d516a246477fc5d8980",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "parallel-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "822e4ff7d0fa50541a4afb77a05918abdc5d3711f50ebf4c58c6b1ab36b43e37",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "threshold-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "3989686b891b5383453cad0cb97260179da47655ff7d263a3c6265b2cebb2be9",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "avoid-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "71671333a3be953acbf82909f12466bb4f023c3e741a069b537fe36842033708",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "held-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "860df81a554ea5254f1542246a469e343dd1dfec1f1e22df239dfb60eccce960",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "running-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "397ae04f05e7acc97751c85da93ee921d896c168a1b01a54c60d200285511273",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "boundary-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "64488e97bbaba363e5c9d8d58d4938718409b435b0463e9947ee4e7ef2b1127c",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "deferred-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "ba38fb90ce855d193d2ef18baff5d043eb547b2f66fa6c56c5f0262a879c85aa",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "terminal-2",
+      "expected": "VALID",
+      "actual": "VALID",
+      "candidate": "2ac3cd0321021e9afba8ff5528f35bfebe6ee7ffa7d43e5483e43a9fe699d285",
+      "category": null,
+      "match": true
+    },
+    {
+      "name": "overlap-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "8e66c99a4d202ecbd697e3657d13b48dfb65c1ada016c272bf4e3a27e6f56b40",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "opposing-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "4335348e603c2cadff40783a61f35708a8c8f01f0e7140254c3763657de7d3fb",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "separation-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "45bf61236f23eba51b5e123a2596a21f62758032f78ab72b29499ea172c0e727",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "loop-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "0c4513ecdc2f0ea8dd468fac49a2872090d39ae66cd978c8f3c53603d0cb0b77",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "platform-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "cc377c857fdc2a13d62cb23796cec8d27b1109395281ef36723dd60caa452e20",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "incompatible-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "548742452bc1f0c909ba3fdd7c7635f043e01781c00d1525c2ad26c21a979ddb",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "missing_junction-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "e7a7dce029cbdf62d6503aade7599cc0799aece9d60066488adec95c16d348cc",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "short-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "5025aec3511c9b2679d0904a9a0b9e3be5cbba6029d7d163ce4d75d5b44e90e9",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "dwell-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "02bc536576018775effb8c9dd13d617211ff364c4369069e71e29cb1ecaf2f3b",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "route-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "fa6eff00bf298f5d7ddee6c0c565ca5fad90ad4a25573f34fbb8a135f15b6aa9",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "omit-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "f31b7b2c031aa8ff8635467e9789ecb95f8c0be7916ad9ecbb5e86b4f2295bbb",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "skip-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "9287748cc398867b6d62b2538f61f578e16de72150e5301adeefd2850fab5baa",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "wrong_block-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "bac9e6facd8ec8782ec95fc6ea7a6b2e723643d0793f03f6c13e8d621fc978d2",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "unsupported_hold-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "1f80d7f4e7dcaa340674319c1b48a71c8af6d6a794f7b9d57f2d89bb07602e14",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "stale-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "c5f7bdafa8f28deaca090122a32c3ea46c28215b748deb9a9f4907e77829e499",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "scope-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "92d1ae879da41a32a1395c74945c065a411914bafda2c5450b7074bb3fe2bf07",
+      "category": "scenario",
+      "match": true
+    },
+    {
+      "name": "window-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "d52c8b8a008469bc030cb1fba0e47a2b716db76d63dbac3608e12344b6d12e90",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "history-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "4c1de4b81cb0419e25ba9d9d805470469d112d61e69fe70ed9095ef1d3213dfc",
+      "category": "occupation",
+      "match": true
+    },
+    {
+      "name": "track_closure-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "0eaedf2d74a5afd5890947f3b7a22fe5120aade879d214981e3e459bd5861cac",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "maintenance-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "59e5aaa73365ad9c22feeef3c3af9f6c59090366f563b48a3052d4bf16fe2d1c",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "capacity_reduction-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "67886dc5e68a16934d774a55e338fd852317a262f2e77a7dbdc390698843883e",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "speed_limit-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "ce7d34bf21f3df6287ac4e9aaf71b99afe810a811606b247e56af1c7dd9c6e59",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "weather-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "b74dfca58b414662edfaf058532d5f8b71a7df413bfc904ea89608a39f81cee2",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "platform_unavailable-2",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "candidate": "fd179f89f33c568e058f4b009d37b6b19caf263691e42d5f43a1bf4e632c4b7f",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "mapping-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "31f1bc9f45ca8a619aa8adab44a96375d9d70d8e553650b90218aa83473fe477",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "clearance-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "d458e480dd72aaf326d1743ac8051ee883ce6948a22b97bd00719d92397e4715",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "threshold_missing-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "6266808a9dd8f419b51265a452f5f5766198dd6d930c25a06a7998d55518f656",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "length-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "465f6ce578aa89615a8396ec7c906fa08a89e199b2d3831aa376bf142dc6e31b",
+      "category": "compatibility",
+      "match": true
+    },
+    {
+      "name": "boundary_missing-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "b4e8928e92c21c91b32be80b8c0b4542e85d7a900fbfdc4b0ca32825c2d7a4d3",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "unknown_release-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "a0ae808d347db41d38d3b4bd97d3627039367b988b2233c65c0314ca2ccc0fbd",
+      "category": "holding",
+      "match": true
+    },
+    {
+      "name": "journal1-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "cad5f8c007ace90c231bfcfa563491ab635b98675147228b4fc5753b55b16cc4",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal2-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "a158c16a1111104f53cac9b8288a75254947bf7b2d2abb6042f31396718170b6",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "journal3-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "453b66d7a327966c970229af6f70bb261e1e63f2ba4e9e61c3986ba405405b95",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "continuation-2",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "candidate": "2266b99602b22da0d9137b6f1659459daabb137ab5e57853bd4aaab2e05783c1",
+      "category": "disruption",
+      "match": true
+    }
+  ],
+  "mutations": [
+    {
+      "name": "overlap",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "headway",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "platform",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "capacity",
+      "match": true
+    },
+    {
+      "name": "junction",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "junction",
+      "match": true
+    },
+    {
+      "name": "segment",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "dwell",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "timing",
+      "match": true
+    },
+    {
+      "name": "closure",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "disruption",
+      "match": true
+    },
+    {
+      "name": "resource",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "route",
+      "match": true
+    },
+    {
+      "name": "rewrite",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "occupation",
+      "match": true
+    },
+    {
+      "name": "remove",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "completeness",
+      "match": true
+    },
+    {
+      "name": "version",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "category": "state",
+      "match": true
+    },
+    {
+      "name": "evidence",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "category": "headway",
+      "match": true
+    },
+    {
+      "name": "boundary",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "category": "horizon",
+      "match": true
+    },
+    {
+      "name": "fingerprint",
+      "expected": "VALID",
+      "actual": "VALID",
+      "category": null,
+      "match": true
+    }
+  ],
+  "mutation_counts": {
+    "INVALID": 11,
+    "INDETERMINATE": 2,
+    "VALID": 1
+  },
+  "unsupported": 0,
+  "detected": 11,
+  "confirmed": 11
+}

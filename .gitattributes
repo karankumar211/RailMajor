@@ -1,0 +1,5 @@
+# Preserve exact bytes of frozen sources and evidence across Windows checkouts.
+backend/** -text
+*.docx binary
+*.pdf binary
+*.png binary

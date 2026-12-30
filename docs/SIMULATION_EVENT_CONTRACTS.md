@@ -1,0 +1,7 @@
+# Event semantics
+
+simulation-1 uses ordinary typed twin events with increasing expected versions and integer seconds. A simulation-specific arrive event may specify a compatible allocated station track at the next authorized stop. The local transition adapter checks the route, station, length and class, updates the tentative next track and invokes the canonical reducer. Existing inputs and historical journal entries remain immutable. Use simulation.replay.replay(s,events) for independent replay. The production reducer alone cannot interpret alternate-track assignments.
+
+The simulation horizon is exclusive for movement. An advance can record its endpoint. At a boundary, known endings precede starts under half-open semantics. Newly visible effects are checked before handover. Online reservations land and terminal visits clear before the ready queue is ranked. An admission is a release. A granted departure ends a hold before entering the block. Same-second retries consume no time. Fixed execution orders hold end, completion, entry, arrival, release and hold start, retrying capacity dependencies until no progress. A continuing hold spanning a plan version starts only once. A completed historical roster terminates immediately.
+
+Advance events do not imply movement. Block exit and station arrival are the same atomic handover. Initial delay precedes release. Unreleased trains own no platform. The terminal occupation clears at completion. Horizon, cancellation and watchdog retain incomplete occupations with censor flags.

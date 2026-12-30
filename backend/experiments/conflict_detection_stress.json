@@ -1,0 +1,193 @@
+{
+  "python": "3.12.6",
+  "seed_range": [
+    0,
+    999
+  ],
+  "family_order": [
+    "normal",
+    "single",
+    "compound",
+    "congestion",
+    "opposing",
+    "maintenance"
+  ],
+  "distribution": {
+    "normal": 167,
+    "single": 167,
+    "compound": 167,
+    "congestion": 167,
+    "opposing": 166,
+    "maintenance": 166
+  },
+  "attempted": 1000,
+  "evaluated": 1000,
+  "trains": 20000,
+  "intervals": 257352,
+  "conflicts": 153592,
+  "differential_mismatches": 0,
+  "graph_losses": 0,
+  "determinism_mismatches": 0,
+  "leakage": 0,
+  "mutations": 0,
+  "unexpected_failures": 0,
+  "by_type": {
+    "SAME_DIRECTION_OCCUPANCY": 119334,
+    "HEADWAY": 16364,
+    "PLATFORM_CAPACITY": 11797,
+    "LOOP_CAPACITY": 3725,
+    "CAPACITY_REDUCTION": 878,
+    "OPPOSING_DIRECTION": 332,
+    "MAINTENANCE_WINDOW": 1162
+  },
+  "by_source": {
+    "projected": 153592
+  },
+  "coverage": {
+    "MISSING_JUNCTION_MOVEMENTS": 2000
+  },
+  "labelled": {
+    "fixtures": [
+      {
+        "name": "disjoint",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "name": "touch",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "name": "equal",
+        "expected": [
+          [
+            "SAME_DIRECTION_OCCUPANCY",
+            1,
+            9,
+            "AB"
+          ]
+        ],
+        "actual": [
+          [
+            "SAME_DIRECTION_OCCUPANCY",
+            1,
+            9,
+            "AB"
+          ]
+        ]
+      },
+      {
+        "name": "contained",
+        "expected": [
+          [
+            "SAME_DIRECTION_OCCUPANCY",
+            3,
+            6,
+            "AB"
+          ]
+        ],
+        "actual": [
+          [
+            "SAME_DIRECTION_OCCUPANCY",
+            3,
+            6,
+            "AB"
+          ]
+        ]
+      },
+      {
+        "name": "threshold",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "name": "clearance",
+        "expected": [
+          [
+            "HEADWAY",
+            8,
+            9,
+            "AB"
+          ]
+        ],
+        "actual": [
+          [
+            "HEADWAY",
+            8,
+            9,
+            "AB"
+          ]
+        ]
+      },
+      {
+        "name": "two tracks",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "name": "three on two",
+        "expected": [
+          [
+            "LOOP_CAPACITY",
+            5,
+            6,
+            "ABC"
+          ]
+        ],
+        "actual": [
+          [
+            "LOOP_CAPACITY",
+            5,
+            6,
+            "ABC"
+          ]
+        ]
+      },
+      {
+        "name": "handover",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "name": "closure",
+        "expected": [
+          [
+            "TRACK_CLOSURE",
+            3,
+            6,
+            "A"
+          ]
+        ],
+        "actual": [
+          [
+            "TRACK_CLOSURE",
+            3,
+            6,
+            "A"
+          ]
+        ]
+      }
+    ],
+    "expected": 5,
+    "detected": 5,
+    "missed": 0,
+    "unexpected": 0
+  },
+  "optimized_ms": {
+    "samples": 1000,
+    "mean_ms": 15.918089200003124,
+    "p50_ms": 14.535400000568188,
+    "p95_ms": 24.23499999986234,
+    "p99_ms": 34.476599999834434
+  },
+  "reference_ms": {
+    "samples": 1000,
+    "mean_ms": 16.762272100008886,
+    "p50_ms": 15.446599999449973,
+    "p95_ms": 25.79429999968852,
+    "p99_ms": 32.809300000735675
+  },
+  "errors": [],
+  "seconds": 58.396337799999856
+}

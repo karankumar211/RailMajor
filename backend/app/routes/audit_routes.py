@@ -4,7 +4,7 @@ compliance analytics, and streaming CSV export.
 """
 import io
 import csv
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Optional, List, Dict, Any
 from fastapi import APIRouter, Depends, Query, HTTPException, Response
 from fastapi.responses import StreamingResponse
@@ -182,7 +182,7 @@ def export_audit_csv(db: Session = Depends(get_db)):
         ])
 
     output.seek(0)
-    filename = f"railopt_regulatory_audit_{datetime.utcnow().strftime('%Y%m%d_%H%M%S')}.csv"
+    filename = f"railopt_regulatory_audit_{datetime.now(UTC).strftime('%Y%m%d_%H%M%S')}.csv"
 
     return StreamingResponse(
         iter([output.getvalue()]),

@@ -1,0 +1,79 @@
+{
+  "attempted": 1132,
+  "completed": 1132,
+  "initial": 312,
+  "intermediate": 820,
+  "trains": 20192,
+  "occupations": 277619,
+  "labelled_mismatches": 0,
+  "false_valid": 0,
+  "determinism": 0,
+  "mutations": 0,
+  "leakage": 0,
+  "failures": 0,
+  "active": 784,
+  "held": 208,
+  "terminal": 36,
+  "active_disruption": 126,
+  "future_disruption": 266,
+  "crossing_horizon": 12,
+  "modelled_junction": 12,
+  "unique_scenarios": 1048,
+  "unique_candidates": 1132,
+  "by_snapshot": {
+    "initial_INVALID": 273,
+    "intermediate_INVALID": 799,
+    "initial_VALID": 21,
+    "intermediate_VALID": 9,
+    "initial_INDETERMINATE": 18,
+    "intermediate_INDETERMINATE": 12
+  },
+  "verdicts": {
+    "INVALID": 1072,
+    "VALID": 30,
+    "INDETERMINATE": 30
+  },
+  "generated": {
+    "INVALID": 1000
+  },
+  "families": {
+    "normal": 167,
+    "single": 167,
+    "compound": 167,
+    "congestion": 167,
+    "opposing": 166,
+    "maintenance": 166
+  },
+  "violations": {
+    "capacity": 124351,
+    "headway": 174999,
+    "timing": 691,
+    "disruption": 1806,
+    "junction": 6,
+    "route": 27,
+    "completeness": 9,
+    "holding": 3,
+    "state": 3,
+    "scenario": 3,
+    "horizon": 3,
+    "occupation": 3
+  },
+  "missing": {
+    "compatibility": 148256,
+    "junction": 31345,
+    "holding": 205,
+    "headway": 12,
+    "horizon": 3,
+    "state": 9,
+    "disruption": 3
+  },
+  "errors": [],
+  "latency": {
+    "samples": 1132,
+    "mean_ms": 44.19259178445371,
+    "p50_ms": 50.22150000002057,
+    "p95_ms": 68.96070000004784,
+    "p99_ms": 87.69530000000714
+  },
+  "seconds": 144.833076
+}

@@ -1,0 +1,9 @@
+# Versioning and replay
+
+The first accepted initialization creates version 1. Every other accepted event increments once. The ledger has a composite primary key (scenario_id, event_id) and unique (scenario_id, version). The materialized head uses scenario_id as its primary key. SQLite insertion on initialization and conditional UPDATE WHERE version = expected_version on subsequent writes are in the same transaction as the journal insert. A failed insert rolls back the head. A losing concurrent writer checks for an exact retry before returning a stale-version conflict.
+
+The head contains one current snapshot. The journal contains normalized events and their resulting digests rather than a full snapshot per event. Historical reads reconstruct from initialization in version order, comparing every version and fingerprint. A history gap or digest mismatch cannot silently replace authoritative state. Replay cost grows linearly with the number of events. There are no intermediate checkpoints or Phase 15 hash chains.
+
+Snapshot schema twin-1 keeps fingerprint as the Phase 2 scenario content digest. snapshot_fingerprint is SHA-256 of compact sorted-key UTF-8 JSON of the snapshot excluding the storage scenario_id. It includes state version, simulation seconds, last event ID, positions, registry, diagnostics and restrictions. Stable event IDs are part of reproducible content. No database insertion timestamp or wall clock is used.
+
+For hypothetical work call app.services.twin.reducer.replay(scenario, events, initial_snapshot=state). It returns a new frozen value and performs no persistence. Branch event versions start at the supplied state version. The pure reducer validates transitions. Persistence coordinates duplicate retries, concurrent clients and event-ID uniqueness. Only the repository's acceptance operation publishes authoritative state through the API.

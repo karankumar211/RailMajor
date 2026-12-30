@@ -1,0 +1,2308 @@
+{
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_processors": 12,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.6",
+  "rows": [
+    {
+      "n": 10,
+      "dense": false,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 2.881500000057713,
+          "validation": 2.2111999999196996,
+          "reservation": 0.6483000001935579,
+          "ranking": 0.14459999897553644,
+          "lookahead": 0.95629999987068,
+          "total": 5.2779000000100496
+        },
+        {
+          "construction": 2.620100000058301,
+          "validation": 2.0985000001019216,
+          "reservation": 0.6391999997958919,
+          "ranking": 0.1327000002220302,
+          "lookahead": 0.9061999994628422,
+          "total": 5.135100000188686
+        },
+        {
+          "construction": 3.206299999874318,
+          "validation": 2.2339000001920795,
+          "reservation": 0.644300000203657,
+          "ranking": 0.13680000074600684,
+          "lookahead": 0.9118000000398752,
+          "total": 5.5658999999650405
+        }
+      ],
+      "median_ms": {
+        "construction": 2.881500000057713,
+        "validation": 2.2111999999196996,
+        "reservation": 0.644300000203657,
+        "ranking": 0.13680000074600684,
+        "lookahead": 0.9118000000398752,
+        "total": 5.2779000000100496
+      },
+      "peak_bytes": 177504,
+      "status": "COMPLETE",
+      "events": 59,
+      "attempts": 110,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": false,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 4.491799999868817,
+          "validation": 2.3448000001735636,
+          "reservation": 1.0135000004538597,
+          "ranking": 0.2264999998260464,
+          "lookahead": 1.4620000006289047,
+          "total": 6.970499999852109
+        },
+        {
+          "construction": 2.745700000104989,
+          "validation": 2.1764999999049905,
+          "reservation": 0.6694000001061795,
+          "ranking": 0.1422999998794694,
+          "lookahead": 0.9453000002395129,
+          "total": 5.047400000194102
+        },
+        {
+          "construction": 2.699099999972532,
+          "validation": 2.228800000011688,
+          "reservation": 0.6473000000823959,
+          "ranking": 0.13979999903313,
+          "lookahead": 0.917900000786176,
+          "total": 5.0564000000576925
+        }
+      ],
+      "median_ms": {
+        "construction": 2.745700000104989,
+        "validation": 2.228800000011688,
+        "reservation": 0.6694000001061795,
+        "ranking": 0.1422999998794694,
+        "lookahead": 0.9453000002395129,
+        "total": 5.0564000000576925
+      },
+      "peak_bytes": 177468,
+      "status": "COMPLETE",
+      "events": 59,
+      "attempts": 110,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": false,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 2.811900000097012,
+          "validation": 2.116899999919042,
+          "reservation": 0.6722999996782164,
+          "ranking": 0.1432999997632578,
+          "lookahead": 0.9571000002779328,
+          "total": 5.051099999946018
+        },
+        {
+          "construction": 2.78600000001461,
+          "validation": 2.189600000065184,
+          "reservation": 0.6905000004735484,
+          "ranking": 0.1455000008263596,
+          "lookahead": 0.9641000001465727,
+          "total": 5.094000000099186
+        },
+        {
+          "construction": 2.71189999989474,
+          "validation": 2.211800000168296,
+          "reservation": 0.673899999810601,
+          "ranking": 0.1394000012169272,
+          "lookahead": 0.947299999779716,
+          "total": 5.0796999998965475
+        }
+      ],
+      "median_ms": {
+        "construction": 2.78600000001461,
+        "validation": 2.189600000065184,
+        "reservation": 0.673899999810601,
+        "ranking": 0.1432999997632578,
+        "lookahead": 0.9571000002779328,
+        "total": 5.0796999998965475
+      },
+      "peak_bytes": 177314,
+      "status": "COMPLETE",
+      "events": 59,
+      "attempts": 110,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": false,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 2.7370000000246364,
+          "validation": 2.2114000000783562,
+          "reservation": 0.6601000002319779,
+          "ranking": 0.1388999994560436,
+          "lookahead": 0.9658999997554929,
+          "total": 5.080800000087038
+        },
+        {
+          "construction": 2.708999999867956,
+          "validation": 2.1157000001039705,
+          "reservation": 0.6552000002102432,
+          "ranking": 0.15019999955256935,
+          "lookahead": 0.9239999994861137,
+          "total": 4.940799999985757
+        },
+        {
+          "construction": 2.5915000001077715,
+          "validation": 2.120500000046377,
+          "reservation": 0.6411000006210088,
+          "ranking": 0.13219999959801498,
+          "lookahead": 0.8988000001863838,
+          "total": 4.825500000151806
+        }
+      ],
+      "median_ms": {
+        "construction": 2.708999999867956,
+        "validation": 2.120500000046377,
+        "reservation": 0.6552000002102432,
+        "ranking": 0.1388999994560436,
+        "lookahead": 0.9239999994861137,
+        "total": 4.940799999985757
+      },
+      "peak_bytes": 177334,
+      "status": "COMPLETE",
+      "events": 59,
+      "attempts": 110,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": false,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 3.900900000189722,
+          "validation": 2.111999999897307,
+          "reservation": 0.9742999991431134,
+          "ranking": 0.24799999982860754,
+          "lookahead": 1.4026999992893252,
+          "total": 6.139700000176163
+        },
+        {
+          "construction": 2.6501999998345127,
+          "validation": 2.1343000000797474,
+          "reservation": 0.6579999997029518,
+          "ranking": 0.13840000065101776,
+          "lookahead": 0.9259999992536905,
+          "total": 4.911399999855348
+        },
+        {
+          "construction": 2.6191000001745124,
+          "validation": 2.117599999792219,
+          "reservation": 0.6464000002779358,
+          "ranking": 0.1360000005661277,
+          "lookahead": 0.9039999988544878,
+          "total": 4.84960000017054
+        }
+      ],
+      "median_ms": {
+        "construction": 2.6501999998345127,
+        "validation": 2.117599999792219,
+        "reservation": 0.6579999997029518,
+        "ranking": 0.13840000065101776,
+        "lookahead": 0.9259999992536905,
+        "total": 4.911399999855348
+      },
+      "peak_bytes": 178278,
+      "status": "COMPLETE",
+      "events": 59,
+      "attempts": 110,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 3.1075000001692388,
+          "validation": 2.8365999999095948,
+          "reservation": 0.821800000494477,
+          "ranking": 0.05939999982729205,
+          "lookahead": 1.0795999999118067,
+          "total": 6.079400000089663
+        },
+        {
+          "construction": 3.033399999821995,
+          "validation": 3.1143000001065957,
+          "reservation": 0.8118999996895582,
+          "ranking": 0.05760000021837186,
+          "lookahead": 1.0597999994388374,
+          "total": 6.40520000001743
+        },
+        {
+          "construction": 3.1346999999186664,
+          "validation": 2.860800000007657,
+          "reservation": 0.7956999988891766,
+          "ranking": 0.05939999982729205,
+          "lookahead": 1.0445000000345317,
+          "total": 6.13060000000587
+        }
+      ],
+      "median_ms": {
+        "construction": 3.1075000001692388,
+        "validation": 2.860800000007657,
+        "reservation": 0.8118999996895582,
+        "ranking": 0.05939999982729205,
+        "lookahead": 1.0597999994388374,
+        "total": 6.13060000000587
+      },
+      "peak_bytes": 229501,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 120,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 2.9572999999345484,
+          "validation": 2.7185999999801425,
+          "reservation": 0.8005000008779461,
+          "ranking": 0.057700000070326496,
+          "lookahead": 1.046300001007694,
+          "total": 5.807699999877514
+        },
+        {
+          "construction": 3.974199999902339,
+          "validation": 3.0040999999982887,
+          "reservation": 0.9980000002087763,
+          "ranking": 0.05930000020271109,
+          "lookahead": 1.3004999996155675,
+          "total": 7.139499999993859
+        },
+        {
+          "construction": 3.8046999998186948,
+          "validation": 2.9007000000547123,
+          "reservation": 0.7924999997612758,
+          "ranking": 0.05910000004405447,
+          "lookahead": 1.0528000002523186,
+          "total": 6.8512999998802115
+        }
+      ],
+      "median_ms": {
+        "construction": 3.8046999998186948,
+        "validation": 2.9007000000547123,
+        "reservation": 0.8005000008779461,
+        "ranking": 0.05910000004405447,
+        "lookahead": 1.0528000002523186,
+        "total": 6.8512999998802115
+      },
+      "peak_bytes": 225601,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 120,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 3.0216999998629035,
+          "validation": 2.740200000062032,
+          "reservation": 0.8012000007511233,
+          "ranking": 0.06859999962216534,
+          "lookahead": 1.0544000001573295,
+          "total": 5.898099999967599
+        },
+        {
+          "construction": 3.024899999900299,
+          "validation": 2.898700000059762,
+          "reservation": 0.778599998966456,
+          "ranking": 0.057300000207760604,
+          "lookahead": 1.0293000000274333,
+          "total": 6.05689999997594
+        },
+        {
+          "construction": 2.956800000220028,
+          "validation": 2.712599999995291,
+          "reservation": 0.7849999992686207,
+          "ranking": 0.05690000011782104,
+          "lookahead": 1.0312000001704291,
+          "total": 5.799800000204414
+        }
+      ],
+      "median_ms": {
+        "construction": 3.0216999998629035,
+        "validation": 2.740200000062032,
+        "reservation": 0.7849999992686207,
+        "ranking": 0.057300000207760604,
+        "lookahead": 1.0312000001704291,
+        "total": 5.898099999967599
+      },
+      "peak_bytes": 225511,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 120,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 4.945499999848835,
+          "validation": 3.1317000000399275,
+          "reservation": 1.364999999623251,
+          "ranking": 0.09699999986878538,
+          "lookahead": 1.8186000004334346,
+          "total": 8.235899999817775
+        },
+        {
+          "construction": 4.310099999884187,
+          "validation": 3.5754000000451924,
+          "reservation": 1.485099999626982,
+          "ranking": 0.08950000005825132,
+          "lookahead": 1.9745999998121988,
+          "total": 8.05339999988064
+        },
+        {
+          "construction": 3.32950000006349,
+          "validation": 3.0068999999457446,
+          "reservation": 0.8382999999412277,
+          "ranking": 0.06379999990713259,
+          "lookahead": 1.119700000344892,
+          "total": 6.4975000000231375
+        }
+      ],
+      "median_ms": {
+        "construction": 4.310099999884187,
+        "validation": 3.1317000000399275,
+        "reservation": 1.364999999623251,
+        "ranking": 0.08950000005825132,
+        "lookahead": 1.8186000004334346,
+        "total": 8.05339999988064
+      },
+      "peak_bytes": 225571,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 120,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 3.3494000001610402,
+          "validation": 3.0930000000353175,
+          "reservation": 0.9011999993617792,
+          "ranking": 0.06650000023000757,
+          "lookahead": 1.1823999996067869,
+          "total": 6.6001000000142085
+        },
+        {
+          "construction": 3.6979000001338136,
+          "validation": 3.5943000000315806,
+          "reservation": 0.8868000018082967,
+          "ranking": 0.06550000011884549,
+          "lookahead": 1.1771999998018146,
+          "total": 7.469700000001467
+        },
+        {
+          "construction": 3.404000000045926,
+          "validation": 3.0214999999316206,
+          "reservation": 0.8734000007279974,
+          "ranking": 0.0656000001981738,
+          "lookahead": 1.1550000003808236,
+          "total": 6.575200000042969
+        }
+      ],
+      "median_ms": {
+        "construction": 3.404000000045926,
+        "validation": 3.0930000000353175,
+        "reservation": 0.8868000018082967,
+        "ranking": 0.0656000001981738,
+        "lookahead": 1.1771999998018146,
+        "total": 6.6001000000142085
+      },
+      "peak_bytes": 226531,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 120,
+      "completed": 10,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 6.338899999946079,
+          "validation": 4.508800000166957,
+          "reservation": 2.3136000002068613,
+          "ranking": 0.31719999992674275,
+          "lookahead": 2.8731000004427187,
+          "total": 11.046300000089104
+        },
+        {
+          "construction": 7.072100000186765,
+          "validation": 3.9980999999897904,
+          "reservation": 2.351600000565668,
+          "ranking": 0.31900000112727867,
+          "lookahead": 3.036100000372244,
+          "total": 11.290500000086467
+        },
+        {
+          "construction": 6.807299999991301,
+          "validation": 4.061900000124297,
+          "reservation": 2.4934999999004503,
+          "ranking": 0.35249999973530066,
+          "lookahead": 3.162599999086524,
+          "total": 11.148600000069564
+        }
+      ],
+      "median_ms": {
+        "construction": 6.807299999991301,
+        "validation": 4.061900000124297,
+        "reservation": 2.351600000565668,
+        "ranking": 0.31900000112727867,
+        "lookahead": 3.036100000372244,
+        "total": 11.148600000069564
+      },
+      "peak_bytes": 352392,
+      "status": "COMPLETE",
+      "events": 119,
+      "attempts": 220,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 6.685399999923902,
+          "validation": 4.062300000214236,
+          "reservation": 2.3085000004812173,
+          "ranking": 0.3066999991006014,
+          "lookahead": 2.8539000009004667,
+          "total": 10.950399999956062
+        },
+        {
+          "construction": 6.4560000000710716,
+          "validation": 3.8898000000244792,
+          "reservation": 2.3745000003145833,
+          "ranking": 0.30929999797990604,
+          "lookahead": 2.933499999016931,
+          "total": 10.52790000017012
+        },
+        {
+          "construction": 6.732699999929537,
+          "validation": 4.409200000054625,
+          "reservation": 2.5242999988677184,
+          "ranking": 0.322599999662998,
+          "lookahead": 3.1884000002264656,
+          "total": 11.425500000086686
+        }
+      ],
+      "median_ms": {
+        "construction": 6.685399999923902,
+        "validation": 4.062300000214236,
+        "reservation": 2.3745000003145833,
+        "ranking": 0.30929999797990604,
+        "lookahead": 2.933499999016931,
+        "total": 10.950399999956062
+      },
+      "peak_bytes": 352512,
+      "status": "COMPLETE",
+      "events": 119,
+      "attempts": 220,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 6.80899999997564,
+          "validation": 4.345499999999447,
+          "reservation": 2.526400000533613,
+          "ranking": 0.34279999931641214,
+          "lookahead": 3.1326999990142212,
+          "total": 11.40169999985119
+        },
+        {
+          "construction": 7.615400000076988,
+          "validation": 4.829599999993661,
+          "reservation": 2.5677000000996486,
+          "ranking": 0.34309999978177075,
+          "lookahead": 3.1859000000622473,
+          "total": 12.650399999984074
+        },
+        {
+          "construction": 7.375799999863375,
+          "validation": 4.109000000198648,
+          "reservation": 2.628800001275522,
+          "ranking": 0.3442000001996348,
+          "lookahead": 3.3038999995369522,
+          "total": 11.685700000043653
+        }
+      ],
+      "median_ms": {
+        "construction": 7.375799999863375,
+        "validation": 4.345499999999447,
+        "reservation": 2.5677000000996486,
+        "ranking": 0.34309999978177075,
+        "lookahead": 3.1859000000622473,
+        "total": 11.685700000043653
+      },
+      "peak_bytes": 352332,
+      "status": "COMPLETE",
+      "events": 119,
+      "attempts": 220,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 6.919900000184498,
+          "validation": 5.002599999897939,
+          "reservation": 2.525500001411274,
+          "ranking": 0.3554999982497975,
+          "lookahead": 3.1372000003102585,
+          "total": 12.124400000175228
+        },
+        {
+          "construction": 7.4064000000362284,
+          "validation": 4.220799999984592,
+          "reservation": 2.5895999995100283,
+          "ranking": 0.4037000010157499,
+          "lookahead": 3.2554999991134537,
+          "total": 11.82779999999184
+        },
+        {
+          "construction": 6.941599999890968,
+          "validation": 4.290800000035233,
+          "reservation": 2.499400000033347,
+          "ranking": 0.35419999926489254,
+          "lookahead": 3.0841999998756364,
+          "total": 11.42600000002858
+        }
+      ],
+      "median_ms": {
+        "construction": 6.941599999890968,
+        "validation": 4.290800000035233,
+        "reservation": 2.525500001411274,
+        "ranking": 0.3554999982497975,
+        "lookahead": 3.1372000003102585,
+        "total": 11.82779999999184
+      },
+      "peak_bytes": 352452,
+      "status": "COMPLETE",
+      "events": 119,
+      "attempts": 220,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 6.137800000033167,
+          "validation": 4.2462999999770545,
+          "reservation": 2.32720000099107,
+          "ranking": 0.31029999968268385,
+          "lookahead": 2.864299998691422,
+          "total": 10.612900000069203
+        },
+        {
+          "construction": 6.726200000002791,
+          "validation": 3.8069999998242565,
+          "reservation": 2.3389000002680405,
+          "ranking": 0.30950000086704677,
+          "lookahead": 2.8757999994013517,
+          "total": 10.71759999990718
+        },
+        {
+          "construction": 6.278099999917686,
+          "validation": 3.835500000150205,
+          "reservation": 2.3885000011887314,
+          "ranking": 0.30380000021068554,
+          "lookahead": 2.9444000006151327,
+          "total": 10.29019999987213
+        }
+      ],
+      "median_ms": {
+        "construction": 6.278099999917686,
+        "validation": 3.835500000150205,
+        "reservation": 2.3389000002680405,
+        "ranking": 0.30950000086704677,
+        "lookahead": 2.8757999994013517,
+        "total": 10.612900000069203
+      },
+      "peak_bytes": 354372,
+      "status": "COMPLETE",
+      "events": 119,
+      "attempts": 220,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 7.232100000010178,
+          "validation": 5.221899999924062,
+          "reservation": 2.787899999475485,
+          "ranking": 0.11120000044684275,
+          "lookahead": 3.320800000210511,
+          "total": 12.667799999917406
+        },
+        {
+          "construction": 7.080000000087239,
+          "validation": 5.124000000023443,
+          "reservation": 2.7734000013879267,
+          "ranking": 0.10900000029323564,
+          "lookahead": 3.278399998180248,
+          "total": 12.41270000014083
+        },
+        {
+          "construction": 7.185100000015154,
+          "validation": 5.1780999999664346,
+          "reservation": 2.675700000281722,
+          "ranking": 0.10219999990113138,
+          "lookahead": 3.1612000000222906,
+          "total": 12.580899999875328
+        }
+      ],
+      "median_ms": {
+        "construction": 7.185100000015154,
+        "validation": 5.1780999999664346,
+        "reservation": 2.7734000013879267,
+        "ranking": 0.10900000029323564,
+        "lookahead": 3.278399998180248,
+        "total": 12.580899999875328
+      },
+      "peak_bytes": 442651,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 240,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 6.848600000012084,
+          "validation": 4.954499999939799,
+          "reservation": 2.7014000002054672,
+          "ranking": 0.11969999991379154,
+          "lookahead": 3.1968000007509545,
+          "total": 12.003600000070946
+        },
+        {
+          "construction": 6.8281999999726395,
+          "validation": 4.892500000096334,
+          "reservation": 2.6904999990620126,
+          "ranking": 0.10309999970559147,
+          "lookahead": 3.1856999994488433,
+          "total": 11.917999999923268
+        },
+        {
+          "construction": 6.681299999854673,
+          "validation": 4.735800000162271,
+          "reservation": 2.6147000012315402,
+          "ranking": 0.10120000024471665,
+          "lookahead": 3.0854999995426624,
+          "total": 11.608399999886387
+        }
+      ],
+      "median_ms": {
+        "construction": 6.8281999999726395,
+        "validation": 4.892500000096334,
+        "reservation": 2.6904999990620126,
+        "ranking": 0.10309999970559147,
+        "lookahead": 3.1856999994488433,
+        "total": 11.917999999923268
+      },
+      "peak_bytes": 441555,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 240,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 8.33739999984573,
+          "validation": 5.488600000035149,
+          "reservation": 3.4745000002658344,
+          "ranking": 0.15929999972286168,
+          "lookahead": 4.1754000003493275,
+          "total": 14.057099999945422
+        },
+        {
+          "construction": 7.900399999925867,
+          "validation": 6.779199999982666,
+          "reservation": 2.9515999990508135,
+          "ranking": 0.10539999971115321,
+          "lookahead": 3.480200000012701,
+          "total": 14.988500000072236
+        },
+        {
+          "construction": 8.33680000005188,
+          "validation": 6.122699999878023,
+          "reservation": 2.8210000007220515,
+          "ranking": 0.10820000011335651,
+          "lookahead": 3.3321000005344104,
+          "total": 14.694400000053065
+        }
+      ],
+      "median_ms": {
+        "construction": 8.33680000005188,
+        "validation": 6.122699999878023,
+        "reservation": 2.9515999990508135,
+        "ranking": 0.10820000011335651,
+        "lookahead": 3.480200000012701,
+        "total": 14.694400000053065
+      },
+      "peak_bytes": 441375,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 240,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 7.398299999977098,
+          "validation": 6.5145000000939035,
+          "reservation": 2.772899999172296,
+          "ranking": 0.11249999988649506,
+          "lookahead": 3.284899999925983,
+          "total": 14.162599999963277
+        },
+        {
+          "construction": 7.402899999988222,
+          "validation": 6.1373000000912725,
+          "reservation": 2.809900000329435,
+          "ranking": 0.11019999965355964,
+          "lookahead": 3.3291000013377925,
+          "total": 13.84250000000975
+        },
+        {
+          "construction": 9.074199999986376,
+          "validation": 5.413699999962773,
+          "reservation": 2.8553000001920736,
+          "ranking": 0.1793000001271139,
+          "lookahead": 3.408700001955367,
+          "total": 15.076899999939997
+        }
+      ],
+      "median_ms": {
+        "construction": 7.402899999988222,
+        "validation": 6.1373000000912725,
+        "reservation": 2.809900000329435,
+        "ranking": 0.11249999988649506,
+        "lookahead": 3.3291000013377925,
+        "total": 14.162599999963277
+      },
+      "peak_bytes": 441495,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 240,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 7.292499999948632,
+          "validation": 5.985300000020288,
+          "reservation": 2.79750000072454,
+          "ranking": 0.10590000010779477,
+          "lookahead": 3.420900000492111,
+          "total": 13.495400000010704
+        },
+        {
+          "construction": 7.651200000054814,
+          "validation": 6.487999999990279,
+          "reservation": 2.8258000011192053,
+          "ranking": 0.1491000000442,
+          "lookahead": 3.3442000005834416,
+          "total": 14.462399999956688
+        },
+        {
+          "construction": 7.824000000027809,
+          "validation": 5.170899999939138,
+          "reservation": 2.960499998607702,
+          "ranking": 0.1147999998920568,
+          "lookahead": 3.545299998449991,
+          "total": 13.226699999904667
+        }
+      ],
+      "median_ms": {
+        "construction": 7.651200000054814,
+        "validation": 5.985300000020288,
+        "reservation": 2.8258000011192053,
+        "ranking": 0.1147999998920568,
+        "lookahead": 3.420900000492111,
+        "total": 13.495400000010704
+      },
+      "peak_bytes": 443415,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 240,
+      "completed": 20,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 22.70649999991292,
+          "validation": 9.496699999999691,
+          "reservation": 12.352700000292316,
+          "ranking": 0.8441999980277615,
+          "lookahead": 13.692299999092938,
+          "total": 32.557499999938955
+        },
+        {
+          "construction": 22.869700000001103,
+          "validation": 9.586200000057943,
+          "reservation": 12.446299998373433,
+          "ranking": 0.8446000006188115,
+          "lookahead": 13.794700000744342,
+          "total": 32.749400000056994
+        },
+        {
+          "construction": 32.677199999852746,
+          "validation": 9.732799999937924,
+          "reservation": 12.190500000770044,
+          "ranking": 1.1863999993693142,
+          "lookahead": 13.519399999040616,
+          "total": 42.712399999800255
+        }
+      ],
+      "median_ms": {
+        "construction": 22.869700000001103,
+        "validation": 9.586200000057943,
+        "reservation": 12.352700000292316,
+        "ranking": 0.8446000006188115,
+        "lookahead": 13.692299999092938,
+        "total": 32.749400000056994
+      },
+      "peak_bytes": 882811,
+      "status": "COMPLETE",
+      "events": 299,
+      "attempts": 550,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 20.6311999997979,
+          "validation": 9.276300000010451,
+          "reservation": 11.970599999813203,
+          "ranking": 0.7805999991887802,
+          "lookahead": 13.272700000925397,
+          "total": 30.178299999988667
+        },
+        {
+          "construction": 19.786500000009255,
+          "validation": 9.726700000101118,
+          "reservation": 11.30810000040583,
+          "ranking": 0.75970000034431,
+          "lookahead": 12.483599999086437,
+          "total": 29.774200000019846
+        },
+        {
+          "construction": 19.922799999903873,
+          "validation": 8.63800000001902,
+          "reservation": 11.287200000879238,
+          "ranking": 0.7530000016231497,
+          "lookahead": 12.497499998971762,
+          "total": 28.832999999849562
+        }
+      ],
+      "median_ms": {
+        "construction": 19.922799999903873,
+        "validation": 9.276300000010451,
+        "reservation": 11.30810000040583,
+        "ranking": 0.75970000034431,
+        "lookahead": 12.497499998971762,
+        "total": 29.774200000019846
+      },
+      "peak_bytes": 883019,
+      "status": "COMPLETE",
+      "events": 299,
+      "attempts": 550,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 21.389800000179093,
+          "validation": 9.905299999900308,
+          "reservation": 12.017200000173034,
+          "ranking": 0.8117000002130226,
+          "lookahead": 13.269900001887436,
+          "total": 31.592799999998533
+        },
+        {
+          "construction": 22.08199999995486,
+          "validation": 11.596699999927296,
+          "reservation": 12.423700000454119,
+          "ranking": 0.9231000026375114,
+          "lookahead": 13.765399999556394,
+          "total": 33.9860999999928
+        },
+        {
+          "construction": 24.088300000130403,
+          "validation": 10.116299999936018,
+          "reservation": 13.1006000015077,
+          "ranking": 0.8725999982743815,
+          "lookahead": 14.503599999670769,
+          "total": 34.53269999999975
+        }
+      ],
+      "median_ms": {
+        "construction": 22.08199999995486,
+        "validation": 10.116299999936018,
+        "reservation": 12.423700000454119,
+        "ranking": 0.8725999982743815,
+        "lookahead": 13.765399999556394,
+        "total": 33.9860999999928
+      },
+      "peak_bytes": 882563,
+      "status": "COMPLETE",
+      "events": 299,
+      "attempts": 550,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 33.353100000113045,
+          "validation": 15.459799999916868,
+          "reservation": 18.111700001099962,
+          "ranking": 1.4402999991034449,
+          "lookahead": 20.202999999355598,
+          "total": 49.26260000002003
+        },
+        {
+          "construction": 41.20050000005904,
+          "validation": 16.155399999888687,
+          "reservation": 21.37380000090161,
+          "ranking": 2.2254000000430096,
+          "lookahead": 24.86800000065159,
+          "total": 57.83870000004754
+        },
+        {
+          "construction": 40.15479999998206,
+          "validation": 17.451400000027206,
+          "reservation": 22.01409999770476,
+          "ranking": 2.147400003423172,
+          "lookahead": 25.067799999305862,
+          "total": 58.05199999986144
+        }
+      ],
+      "median_ms": {
+        "construction": 40.15479999998206,
+        "validation": 16.155399999888687,
+        "reservation": 21.37380000090161,
+        "ranking": 2.147400003423172,
+        "lookahead": 24.86800000065159,
+        "total": 57.83870000004754
+      },
+      "peak_bytes": 882867,
+      "status": "COMPLETE",
+      "events": 299,
+      "attempts": 550,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 30.928600000152073,
+          "validation": 15.20329999993919,
+          "reservation": 16.502399999808404,
+          "ranking": 1.329799998075032,
+          "lookahead": 18.477000002121713,
+          "total": 46.7094000000543
+        },
+        {
+          "construction": 33.27719999992951,
+          "validation": 15.460900000107358,
+          "reservation": 16.371800002389136,
+          "ranking": 1.4522000008128089,
+          "lookahead": 18.49700000025223,
+          "total": 49.48689999991984
+        },
+        {
+          "construction": 42.63799999989715,
+          "validation": 15.38950000008299,
+          "reservation": 24.58620000084011,
+          "ranking": 1.8472000012934586,
+          "lookahead": 27.352399998790133,
+          "total": 58.54959999987841
+        }
+      ],
+      "median_ms": {
+        "construction": 33.27719999992951,
+        "validation": 15.38950000008299,
+        "reservation": 16.502399999808404,
+        "ranking": 1.4522000008128089,
+        "lookahead": 18.49700000025223,
+        "total": 49.48689999991984
+      },
+      "peak_bytes": 884531,
+      "status": "COMPLETE",
+      "events": 299,
+      "attempts": 550,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 32.41660000003321,
+          "validation": 15.582400000084817,
+          "reservation": 19.252999999935128,
+          "ranking": 0.37119999979040585,
+          "lookahead": 21.084499999687978,
+          "total": 48.48530000003848
+        },
+        {
+          "construction": 32.8317999999399,
+          "validation": 26.476000000002387,
+          "reservation": 20.15339999684329,
+          "ranking": 0.2688000004127389,
+          "lookahead": 21.91959999777282,
+          "total": 59.92409999998927
+        },
+        {
+          "construction": 33.095700000103534,
+          "validation": 18.97729999996045,
+          "reservation": 17.865000000028886,
+          "ranking": 0.41090000013355166,
+          "lookahead": 20.038500000509885,
+          "total": 52.69399999997404
+        }
+      ],
+      "median_ms": {
+        "construction": 32.8317999999399,
+        "validation": 18.97729999996045,
+        "reservation": 19.252999999935128,
+        "ranking": 0.37119999979040585,
+        "lookahead": 21.084499999687978,
+        "total": 52.69399999997404
+      },
+      "peak_bytes": 1116557,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 600,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 35.26970000007168,
+          "validation": 18.48100000006525,
+          "reservation": 19.53140000023268,
+          "ranking": 0.3765999999814085,
+          "lookahead": 21.653499999501946,
+          "total": 54.33650000009038
+        },
+        {
+          "construction": 34.94799999998577,
+          "validation": 18.09559999992416,
+          "reservation": 20.055200001024787,
+          "ranking": 0.34900000014204124,
+          "lookahead": 22.257900000113295,
+          "total": 53.58610000007502
+        },
+        {
+          "construction": 34.3311999999969,
+          "validation": 19.568700000036188,
+          "reservation": 19.550699997125776,
+          "ranking": 0.3472000000783737,
+          "lookahead": 21.655199997667296,
+          "total": 54.85109999995075
+        }
+      ],
+      "median_ms": {
+        "construction": 34.94799999998577,
+        "validation": 18.48100000006525,
+        "reservation": 19.550699997125776,
+        "ranking": 0.34900000014204124,
+        "lookahead": 21.655199997667296,
+        "total": 54.33650000009038
+      },
+      "peak_bytes": 1116857,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 600,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 35.343900000043504,
+          "validation": 23.961999999983163,
+          "reservation": 19.792300000744945,
+          "ranking": 0.35240000056546705,
+          "lookahead": 21.746699998629992,
+          "total": 60.468100000207414
+        },
+        {
+          "construction": 41.12229999986994,
+          "validation": 16.954100000020844,
+          "reservation": 24.931299999025214,
+          "ranking": 0.4401000001053035,
+          "lookahead": 27.4081000006845,
+          "total": 58.582200000046214
+        },
+        {
+          "construction": 41.484300000092844,
+          "validation": 30.855799999926603,
+          "reservation": 27.00860000004468,
+          "ranking": 0.36279999972066435,
+          "lookahead": 29.571799999530413,
+          "total": 72.94520000004923
+        }
+      ],
+      "median_ms": {
+        "construction": 41.12229999986994,
+        "validation": 23.961999999983163,
+        "reservation": 24.931299999025214,
+        "ranking": 0.36279999972066435,
+        "lookahead": 27.4081000006845,
+        "total": 60.468100000207414
+      },
+      "peak_bytes": 1116679,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 600,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 38.28360000011344,
+          "validation": 19.31339999987358,
+          "reservation": 21.285499997929946,
+          "ranking": 0.25799999980335997,
+          "lookahead": 24.47370000254523,
+          "total": 58.18150000004607
+        },
+        {
+          "construction": 39.49200000010933,
+          "validation": 25.11559999993551,
+          "reservation": 23.760300001185897,
+          "ranking": 0.3648000001703622,
+          "lookahead": 26.18629999960831,
+          "total": 65.132100000028
+        },
+        {
+          "construction": 40.279499999996915,
+          "validation": 25.17319999992651,
+          "reservation": 23.429199999327466,
+          "ranking": 0.41539999983797316,
+          "lookahead": 25.762699998722383,
+          "total": 66.46580000005997
+        }
+      ],
+      "median_ms": {
+        "construction": 39.49200000010933,
+        "validation": 25.11559999993551,
+        "reservation": 23.429199999327466,
+        "ranking": 0.3648000001703622,
+        "lookahead": 25.762699998722383,
+        "total": 65.132100000028
+      },
+      "peak_bytes": 1116707,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 600,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 33.37129999999888,
+          "validation": 18.00490000005084,
+          "reservation": 18.949499999052932,
+          "ranking": 0.3796999999394757,
+          "lookahead": 20.747199999277655,
+          "total": 51.886799999920186
+        },
+        {
+          "construction": 29.923699999926612,
+          "validation": 14.43569999992178,
+          "reservation": 16.89509999960137,
+          "ranking": 0.29330000006666523,
+          "lookahead": 18.590600000834456,
+          "total": 44.6922999999515
+        },
+        {
+          "construction": 34.27589999978409,
+          "validation": 17.923600000131046,
+          "reservation": 18.910099997810903,
+          "ranking": 0.3869000004215195,
+          "lookahead": 20.85389999956533,
+          "total": 53.01249999979518
+        }
+      ],
+      "median_ms": {
+        "construction": 33.37129999999888,
+        "validation": 17.923600000131046,
+        "reservation": 18.910099997810903,
+        "ranking": 0.3796999999394757,
+        "lookahead": 20.747199999277655,
+        "total": 51.886799999920186
+      },
+      "peak_bytes": 1120299,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 600,
+      "completed": 50,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 92.1862999998666,
+          "validation": 33.982700000024124,
+          "reservation": 62.896500001670574,
+          "ranking": 2.766099999007565,
+          "lookahead": 66.83719999932691,
+          "total": 126.87310000001162
+        },
+        {
+          "construction": 108.17189999988841,
+          "validation": 42.94730000015079,
+          "reservation": 74.1445999960888,
+          "ranking": 4.061900001715912,
+          "lookahead": 79.29219999959969,
+          "total": 151.84030000000348
+        },
+        {
+          "construction": 108.50600000003396,
+          "validation": 39.197899999862784,
+          "reservation": 67.96570000210522,
+          "ranking": 4.193799999484327,
+          "lookahead": 73.02890000005391,
+          "total": 148.56889999987288
+        }
+      ],
+      "median_ms": {
+        "construction": 108.17189999988841,
+        "validation": 39.197899999862784,
+        "reservation": 67.96570000210522,
+        "ranking": 4.061900001715912,
+        "lookahead": 73.02890000005391,
+        "total": 148.56889999987288
+      },
+      "peak_bytes": 1747691,
+      "status": "COMPLETE",
+      "events": 599,
+      "attempts": 1100,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 120.6953999999314,
+          "validation": 50.12740000006488,
+          "reservation": 80.00120000201605,
+          "ranking": 4.73420000025726,
+          "lookahead": 86.02079999809575,
+          "total": 171.71589999998105
+        },
+        {
+          "construction": 133.73570000021573,
+          "validation": 54.262899999912406,
+          "reservation": 84.06950000244251,
+          "ranking": 4.707100000587161,
+          "lookahead": 90.27899999978217,
+          "total": 188.9712000001964
+        },
+        {
+          "construction": 128.54700000002595,
+          "validation": 49.68200000007528,
+          "reservation": 86.40759999866532,
+          "ranking": 4.474000001891909,
+          "lookahead": 92.26790000116125,
+          "total": 179.13740000017242
+        }
+      ],
+      "median_ms": {
+        "construction": 128.54700000002595,
+        "validation": 50.12740000006488,
+        "reservation": 84.06950000244251,
+        "ranking": 4.707100000587161,
+        "lookahead": 90.27899999978217,
+        "total": 179.13740000017242
+      },
+      "peak_bytes": 1741959,
+      "status": "COMPLETE",
+      "events": 599,
+      "attempts": 1100,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 119.3370999999388,
+          "validation": 33.44139999990148,
+          "reservation": 64.9115999985952,
+          "ranking": 3.8535000039701117,
+          "lookahead": 69.49030000237144,
+          "total": 153.40019999985088
+        },
+        {
+          "construction": 93.97969999986344,
+          "validation": 40.60030000005099,
+          "reservation": 65.40830000039932,
+          "ranking": 3.129699997998614,
+          "lookahead": 69.41240000037396,
+          "total": 134.94379999997363
+        },
+        {
+          "construction": 89.02369999987059,
+          "validation": 23.988000000144893,
+          "reservation": 58.02620000031311,
+          "ranking": 3.384399999731613,
+          "lookahead": 62.16730000164716,
+          "total": 113.78679999984342
+        }
+      ],
+      "median_ms": {
+        "construction": 93.97969999986344,
+        "validation": 33.44139999990148,
+        "reservation": 64.9115999985952,
+        "ranking": 3.384399999731613,
+        "lookahead": 69.41240000037396,
+        "total": 134.94379999997363
+      },
+      "peak_bytes": 1747389,
+      "status": "COMPLETE",
+      "events": 599,
+      "attempts": 1100,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 81.50470000009591,
+          "validation": 32.072299999981624,
+          "reservation": 54.02349999667422,
+          "ranking": 3.0379000024822744,
+          "lookahead": 57.73070000032021,
+          "total": 114.23870000021452
+        },
+        {
+          "construction": 80.12489999987338,
+          "validation": 30.35479999994095,
+          "reservation": 52.894599998580816,
+          "ranking": 2.9500000007374183,
+          "lookahead": 56.630000000495784,
+          "total": 111.14419999989877
+        },
+        {
+          "construction": 86.09270000010838,
+          "validation": 31.053400000018883,
+          "reservation": 57.86420000254111,
+          "ranking": 2.902100002984298,
+          "lookahead": 61.58169999844176,
+          "total": 117.79339999998228
+        }
+      ],
+      "median_ms": {
+        "construction": 81.50470000009591,
+        "validation": 31.053400000018883,
+        "reservation": 54.02349999667422,
+        "ranking": 2.9500000007374183,
+        "lookahead": 57.73070000032021,
+        "total": 114.23870000021452
+      },
+      "peak_bytes": 1747993,
+      "status": "COMPLETE",
+      "events": 599,
+      "attempts": 1100,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 84.84870000006595,
+          "validation": 45.74780000007195,
+          "reservation": 56.160999997700856,
+          "ranking": 3.102999997736333,
+          "lookahead": 59.99999999994543,
+          "total": 131.22480000015457
+        },
+        {
+          "construction": 84.6604999999272,
+          "validation": 34.16949999996177,
+          "reservation": 56.424100003141575,
+          "ranking": 2.9202999965036724,
+          "lookahead": 60.45959999732986,
+          "total": 119.53169999992497
+        },
+        {
+          "construction": 89.03540000005705,
+          "validation": 39.95789999999033,
+          "reservation": 59.29880000076082,
+          "ranking": 3.2274000045617868,
+          "lookahead": 63.27200000214361,
+          "total": 129.74499999995714
+        }
+      ],
+      "median_ms": {
+        "construction": 84.84870000006595,
+        "validation": 39.95789999999033,
+        "reservation": 56.424100003141575,
+        "ranking": 3.102999997736333,
+        "lookahead": 60.45959999732986,
+        "total": 129.74499999995714
+      },
+      "peak_bytes": 1757593,
+      "status": "COMPLETE",
+      "events": 599,
+      "attempts": 1100,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 106.43990000016856,
+          "validation": 44.55529999995633,
+          "reservation": 77.08039999715766,
+          "ranking": 0.7213999999748921,
+          "lookahead": 81.71819999984109,
+          "total": 152.08430000006956
+        },
+        {
+          "construction": 96.26239999988684,
+          "validation": 41.735300000027564,
+          "reservation": 69.97389999924053,
+          "ranking": 0.5734999999731372,
+          "lookahead": 74.19759999947928,
+          "total": 138.98820000008527
+        },
+        {
+          "construction": 101.27289999991262,
+          "validation": 42.10780000016712,
+          "reservation": 72.52869999956602,
+          "ranking": 0.5620000004000758,
+          "lookahead": 77.24339999799668,
+          "total": 144.39949999996315
+        }
+      ],
+      "median_ms": {
+        "construction": 101.27289999991262,
+        "validation": 42.10780000016712,
+        "reservation": 72.52869999956602,
+        "ranking": 0.5734999999731372,
+        "lookahead": 77.24339999799668,
+        "total": 144.39949999996315
+      },
+      "peak_bytes": 2363432,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 1200,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 92.24700000004304,
+          "validation": 35.988499999803025,
+          "reservation": 65.7883000021684,
+          "ranking": 0.8169000000179949,
+          "lookahead": 69.74889999924017,
+          "total": 129.33559999987665
+        },
+        {
+          "construction": 105.17740000000231,
+          "validation": 35.02459999981511,
+          "reservation": 73.70969999965382,
+          "ranking": 0.6717999995089485,
+          "lookahead": 77.99189999900591,
+          "total": 141.1055999999462
+        },
+        {
+          "construction": 92.37080000002607,
+          "validation": 43.17579999997179,
+          "reservation": 63.988600003085594,
+          "ranking": 0.6099000001995591,
+          "lookahead": 68.16890000072817,
+          "total": 136.5086999999221
+        }
+      ],
+      "median_ms": {
+        "construction": 92.37080000002607,
+        "validation": 35.988499999803025,
+        "reservation": 65.7883000021684,
+        "ranking": 0.6717999995089485,
+        "lookahead": 69.74889999924017,
+        "total": 136.5086999999221
+      },
+      "peak_bytes": 2281520,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 1200,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 91.60170000018297,
+          "validation": 37.94229999994059,
+          "reservation": 65.88280000187297,
+          "ranking": 0.5829000001540408,
+          "lookahead": 70.24239999896054,
+          "total": 130.34080000011272
+        },
+        {
+          "construction": 97.97979999984818,
+          "validation": 37.16770000005454,
+          "reservation": 69.47989999662241,
+          "ranking": 0.6534999999985303,
+          "lookahead": 73.73079999842957,
+          "total": 136.22299999997267
+        },
+        {
+          "construction": 100.28739999984282,
+          "validation": 35.881700000118144,
+          "reservation": 73.36749999694803,
+          "ranking": 0.7848000000194588,
+          "lookahead": 77.86420000206817,
+          "total": 137.09909999988668
+        }
+      ],
+      "median_ms": {
+        "construction": 97.97979999984818,
+        "validation": 37.16770000005454,
+        "reservation": 69.47989999662241,
+        "ranking": 0.6534999999985303,
+        "lookahead": 73.73079999842957,
+        "total": 136.22299999997267
+      },
+      "peak_bytes": 2280620,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 1200,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 109.15169999998398,
+          "validation": 34.90929999998116,
+          "reservation": 68.58029999671089,
+          "ranking": 0.6000000000767614,
+          "lookahead": 72.67040000192537,
+          "total": 145.21700000000237
+        },
+        {
+          "construction": 97.54380000003948,
+          "validation": 41.43659999999727,
+          "reservation": 72.7577000011479,
+          "ranking": 0.8573000002343178,
+          "lookahead": 77.1985999995195,
+          "total": 139.94030000003477
+        },
+        {
+          "construction": 98.67299999996249,
+          "validation": 37.265700000034485,
+          "reservation": 72.19539999800872,
+          "ranking": 0.747799999999188,
+          "lookahead": 76.48990000006961,
+          "total": 137.1388999998544
+        }
+      ],
+      "median_ms": {
+        "construction": 98.67299999996249,
+        "validation": 37.265700000034485,
+        "reservation": 72.19539999800872,
+        "ranking": 0.747799999999188,
+        "lookahead": 76.48990000006961,
+        "total": 139.94030000003477
+      },
+      "peak_bytes": 2281220,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 1200,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 101.02899999992587,
+          "validation": 39.65040000002773,
+          "reservation": 71.36900000136848,
+          "ranking": 0.7114000000001397,
+          "lookahead": 75.92539999814107,
+          "total": 141.76720000000387
+        },
+        {
+          "construction": 125.57609999998931,
+          "validation": 48.161700000036944,
+          "reservation": 91.91310000005615,
+          "ranking": 1.088599999775397,
+          "lookahead": 96.77029999829756,
+          "total": 175.262900000007
+        },
+        {
+          "construction": 132.2003999998742,
+          "validation": 56.32390000005216,
+          "reservation": 92.71670000021004,
+          "ranking": 1.016399999798523,
+          "lookahead": 99.13909999841053,
+          "total": 190.00529999993887
+        }
+      ],
+      "median_ms": {
+        "construction": 125.57609999998931,
+        "validation": 48.161700000036944,
+        "reservation": 91.91310000005615,
+        "ranking": 1.016399999798523,
+        "lookahead": 96.77029999829756,
+        "total": 175.262900000007
+      },
+      "peak_bytes": 2290820,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 1200,
+      "completed": 100,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 589.2639999999574,
+          "validation": 151.9412000000102,
+          "reservation": 408.92519999761134,
+          "ranking": 17.19880000177909,
+          "lookahead": 430.0923999967381,
+          "total": 742.864900000086
+        },
+        {
+          "construction": 469.62250000001404,
+          "validation": 142.51739999986057,
+          "reservation": 339.4358000007287,
+          "ranking": 12.481600000455728,
+          "lookahead": 354.22700000094665,
+          "total": 613.4410999998181
+        },
+        {
+          "construction": 309.0819999999894,
+          "validation": 88.61139999999068,
+          "reservation": 238.6717999997927,
+          "ranking": 7.722199999989243,
+          "lookahead": 246.7823999979828,
+          "total": 398.8504000001285
+        }
+      ],
+      "median_ms": {
+        "construction": 469.62250000001404,
+        "validation": 142.51739999986057,
+        "reservation": 339.4358000007287,
+        "ranking": 12.481600000455728,
+        "lookahead": 354.22700000094665,
+        "total": 613.4410999998181
+      },
+      "peak_bytes": 3478359,
+      "status": "COMPLETE",
+      "events": 1199,
+      "attempts": 2200,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 559.7964999999476,
+          "validation": 214.1198000001623,
+          "reservation": 413.2980000010775,
+          "ranking": 17.42300000000796,
+          "lookahead": 436.66010000106326,
+          "total": 776.2234000001627
+        },
+        {
+          "construction": 582.181300000002,
+          "validation": 152.75799999994888,
+          "reservation": 438.6276999987331,
+          "ranking": 17.449400001396498,
+          "lookahead": 460.92590000012024,
+          "total": 736.7965999999342
+        },
+        {
+          "construction": 469.88280000005034,
+          "validation": 127.46900000001915,
+          "reservation": 356.4310999990994,
+          "ranking": 13.80809999682242,
+          "lookahead": 371.88389999892024,
+          "total": 598.6578000001828
+        }
+      ],
+      "median_ms": {
+        "construction": 559.7964999999476,
+        "validation": 152.75799999994888,
+        "reservation": 413.2980000010775,
+        "ranking": 17.42300000000796,
+        "lookahead": 436.66010000106326,
+        "total": 736.7965999999342
+      },
+      "peak_bytes": 3479563,
+      "status": "COMPLETE",
+      "events": 1199,
+      "attempts": 2200,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 382.26959999997234,
+          "validation": 172.85179999998945,
+          "reservation": 284.2742000020735,
+          "ranking": 11.106499998049912,
+          "lookahead": 296.7833000020619,
+          "total": 556.9804000001568
+        },
+        {
+          "construction": 444.9702999997953,
+          "validation": 161.6729000002124,
+          "reservation": 326.28489999819976,
+          "ranking": 13.403999996398852,
+          "lookahead": 343.1115999978829,
+          "total": 608.5780999999315
+        },
+        {
+          "construction": 520.9683000000496,
+          "validation": 118.95780000008926,
+          "reservation": 389.87370000040755,
+          "ranking": 15.199300007225247,
+          "lookahead": 408.35370000013427,
+          "total": 641.6902999999365
+        }
+      ],
+      "median_ms": {
+        "construction": 444.9702999997953,
+        "validation": 161.6729000002124,
+        "reservation": 326.28489999819976,
+        "ranking": 13.403999996398852,
+        "lookahead": 343.1115999978829,
+        "total": 608.5780999999315
+      },
+      "peak_bytes": 3507381,
+      "status": "COMPLETE",
+      "events": 1199,
+      "attempts": 2200,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 451.162899999872,
+          "validation": 128.67900000014743,
+          "reservation": 335.82839999507996,
+          "ranking": 13.41799999909199,
+          "lookahead": 352.4924000005285,
+          "total": 581.5834999998515
+        },
+        {
+          "construction": 443.57130000003053,
+          "validation": 116.4653000000726,
+          "reservation": 335.2357999958713,
+          "ranking": 14.213900003824165,
+          "lookahead": 349.9204000006557,
+          "total": 561.7295000001832
+        },
+        {
+          "construction": 418.07440000002316,
+          "validation": 165.348799999947,
+          "reservation": 314.4834999973227,
+          "ranking": 11.447000001453489,
+          "lookahead": 328.0092999991666,
+          "total": 585.1310000000467
+        }
+      ],
+      "median_ms": {
+        "construction": 443.57130000003053,
+        "validation": 128.67900000014743,
+        "reservation": 335.2357999958713,
+        "ranking": 13.41799999909199,
+        "lookahead": 349.9204000006557,
+        "total": 581.5834999998515
+      },
+      "peak_bytes": 3479729,
+      "status": "COMPLETE",
+      "events": 1199,
+      "attempts": 2200,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 401.4306999999917,
+          "validation": 146.60840000010467,
+          "reservation": 302.58990000129415,
+          "ranking": 11.855000001332883,
+          "lookahead": 315.5323999992561,
+          "total": 550.2678000000287
+        },
+        {
+          "construction": 380.1725000000715,
+          "validation": 128.83869999996023,
+          "reservation": 284.2505999947207,
+          "ranking": 11.215200003789505,
+          "lookahead": 296.32370000035735,
+          "total": 510.278900000003
+        },
+        {
+          "construction": 387.5127999999677,
+          "validation": 137.23929999991924,
+          "reservation": 274.36449999868273,
+          "ranking": 10.408600002392632,
+          "lookahead": 286.0176000044703,
+          "total": 526.6180999999506
+        }
+      ],
+      "median_ms": {
+        "construction": 387.5127999999677,
+        "validation": 137.23929999991924,
+        "reservation": 284.2505999947207,
+        "ranking": 11.215200003789505,
+        "lookahead": 296.32370000035735,
+        "total": 526.6180999999506
+      },
+      "peak_bytes": 3498161,
+      "status": "COMPLETE",
+      "events": 1199,
+      "attempts": 2200,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "policy": "FCFS",
+      "samples": [
+        {
+          "construction": 456.6103999998177,
+          "validation": 120.00590000002376,
+          "reservation": 367.85919999829275,
+          "ranking": 1.8912999998974556,
+          "lookahead": 382.76480000240554,
+          "total": 579.057199999852
+        },
+        {
+          "construction": 431.1771000000135,
+          "validation": 112.17009999995753,
+          "reservation": 333.5877999998047,
+          "ranking": 1.5951000000313797,
+          "lookahead": 346.743900002366,
+          "total": 545.869699999912
+        },
+        {
+          "construction": 445.05519999984244,
+          "validation": 138.19170000010672,
+          "reservation": 358.191199995872,
+          "ranking": 1.9213000002764602,
+          "lookahead": 373.09799999979987,
+          "total": 585.6004999998277
+        }
+      ],
+      "median_ms": {
+        "construction": 445.05519999984244,
+        "validation": 120.00590000002376,
+        "reservation": 358.191199995872,
+        "ranking": 1.8912999998974556,
+        "lookahead": 373.09799999979987,
+        "total": 579.057199999852
+      },
+      "peak_bytes": 4743347,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 2400,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "policy": "STATIC",
+      "samples": [
+        {
+          "construction": 426.734199999828,
+          "validation": 116.90350000003491,
+          "reservation": 345.83009999710157,
+          "ranking": 1.822600000195962,
+          "lookahead": 359.0569000009509,
+          "total": 546.2241000000176
+        },
+        {
+          "construction": 464.65680000005705,
+          "validation": 106.14289999989523,
+          "reservation": 386.9776999995338,
+          "ranking": 2.4201000003358786,
+          "lookahead": 402.17050000137533,
+          "total": 573.4431000000768
+        },
+        {
+          "construction": 439.59880000011253,
+          "validation": 161.11159999991287,
+          "reservation": 358.29379999881894,
+          "ranking": 1.830299999937779,
+          "lookahead": 372.1814999980779,
+          "total": 603.4302999999
+        }
+      ],
+      "median_ms": {
+        "construction": 439.59880000011253,
+        "validation": 116.90350000003491,
+        "reservation": 358.29379999881894,
+        "ranking": 1.830299999937779,
+        "lookahead": 372.1814999980779,
+        "total": 573.4431000000768
+      },
+      "peak_bytes": 4744643,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 2400,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "policy": "EDD",
+      "samples": [
+        {
+          "construction": 790.7169000000067,
+          "validation": 173.0004999999437,
+          "reservation": 637.1085000023413,
+          "ranking": 2.893299999868759,
+          "lookahead": 668.995799998811,
+          "total": 967.3803000000589
+        },
+        {
+          "construction": 821.6049999998631,
+          "validation": 153.1652999999551,
+          "reservation": 561.1507000041911,
+          "ranking": 3.400000000056025,
+          "lookahead": 587.0593000031477,
+          "total": 977.9191000000083
+        },
+        {
+          "construction": 521.8500000000859,
+          "validation": 116.2822999999662,
+          "reservation": 422.15469999587185,
+          "ranking": 1.878000000033353,
+          "lookahead": 439.22670000051767,
+          "total": 639.8654000001898
+        }
+      ],
+      "median_ms": {
+        "construction": 790.7169000000067,
+        "validation": 153.1652999999551,
+        "reservation": 561.1507000041911,
+        "ranking": 2.893299999868759,
+        "lookahead": 587.0593000031477,
+        "total": 967.3803000000589
+      },
+      "peak_bytes": 4742747,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 2400,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "policy": "DELAY",
+      "samples": [
+        {
+          "construction": 419.31769999996504,
+          "validation": 116.46300000006704,
+          "reservation": 341.046200003575,
+          "ranking": 1.7055000000709697,
+          "lookahead": 354.27489999779027,
+          "total": 540.0070999999116
+        },
+        {
+          "construction": 408.07840000002216,
+          "validation": 138.26110000013614,
+          "reservation": 334.16940000256545,
+          "ranking": 2.005099999905724,
+          "lookahead": 346.89609999804816,
+          "total": 549.0234999999757
+        },
+        {
+          "construction": 403.2150999998976,
+          "validation": 105.36210000009305,
+          "reservation": 323.49089999434,
+          "ranking": 1.7917000000124972,
+          "lookahead": 335.8138999994935,
+          "total": 510.7951999998477
+        }
+      ],
+      "median_ms": {
+        "construction": 408.07840000002216,
+        "validation": 116.46300000006704,
+        "reservation": 334.16940000256545,
+        "ranking": 1.7917000000124972,
+        "lookahead": 346.89609999804816,
+        "total": 540.0070999999116
+      },
+      "peak_bytes": 4905787,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 2400,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "policy": "AGING",
+      "samples": [
+        {
+          "construction": 516.4164000000255,
+          "validation": 113.17289999988134,
+          "reservation": 425.0811000026715,
+          "ranking": 2.4828999996771017,
+          "lookahead": 443.5314000013477,
+          "total": 631.9398000000547
+        },
+        {
+          "construction": 360.4576000000179,
+          "validation": 109.8587999999836,
+          "reservation": 294.9431000026834,
+          "ranking": 1.539699999966615,
+          "lookahead": 306.1037999977998,
+          "total": 472.5197999998727
+        },
+        {
+          "construction": 370.0598999998874,
+          "validation": 118.55680000007851,
+          "reservation": 297.71139999456864,
+          "ranking": 1.7839000001913519,
+          "lookahead": 309.699400002728,
+          "total": 491.1561999999776
+        }
+      ],
+      "median_ms": {
+        "construction": 370.0598999998874,
+        "validation": 113.17289999988134,
+        "reservation": 297.71139999456864,
+        "ranking": 1.7839000001913519,
+        "lookahead": 309.699400002728,
+        "total": 491.1561999999776
+      },
+      "peak_bytes": 4763147,
+      "status": "COMPLETE",
+      "events": 5,
+      "attempts": 2400,
+      "completed": 200,
+      "verdict": "VALID",
+      "diagnostics": []
+    }
+  ]
+}

@@ -18,7 +18,12 @@ from app.schemas.schemas import SimulateRequest
 from app.services.digital_twin import get_section_state
 from app.services.simulation import simulate_action
 
-router = APIRouter(prefix="/section", tags=["Section & Digital Twin"])
+def legacy_section(section_id: str):
+    if section_id not in {"default", "legacy"}:
+        raise HTTPException(404, "Use the scenario API for canonical datasets")
+
+
+router = APIRouter(prefix="/section", dependencies=[Depends(legacy_section)], tags=["Section & Digital Twin"])
 
 @router.get("/{section_id}/state")
 def get_division_state(section_id: str = "default", db: Session = Depends(get_db)):

@@ -1,5 +1,10 @@
 """RailOpt AI - Test Simulation Service (What-If Projections)"""
 import sys
+
+if __name__ == "__main__":
+    import pytest
+    raise SystemExit(pytest.main([__file__]))
+
 import os
 
 sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
@@ -78,6 +83,3 @@ def test_simulation():
 
     finally:
         db.close()
-
-if __name__ == "__main__":
-    test_simulation()

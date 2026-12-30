@@ -1,0 +1,9 @@
+# Environment contract
+
+railway_rl/environment.py exposes RailEnv, a Gymnasium environment. reset(seed=...) delegates scenario creation to a supplied factory. The study maps each seed to an enriched scenario and a replayed initialization event. Reset closes an old worker before creating a new one. The training order is an explicitly seeded shuffle per segment. Every evaluation observation uses only the event prefix and calendar available to the simulator.
+
+A float32 vector has 20 rows of 12 entries flattened in deterministic ready-queue order. Zero rows denote padding. Columns are presence, priority / 4, current delay / 86400, request age / 86400, current requested resource occupancy / 20, other same-resource requests / 20, remaining route legs / 20, active known restrictions on target / 10, signed destination slack / 86400, current time / 86400, admitted flag and legal flag. Counts describe the immediate target only. Future surprise payloads are excluded. The environment rejects stochastic running, release and dwell jitter to avoid revealing future draws through availability.
+
+One step moves the selected legal request to the front, lets Phase 9 attempt the remaining requests in EDD order, then runs to the next decision or outcome. The first grant can be forced. Later unique feasible choices and periods without decisions advance internally. End-of-scope with no prior request exposes a single settlement action. End and timeout conditions preserve the original reason and unfinished roster. Timeouts, cancellation and horizon limits truncate. Completion, deadlock, stall and other simulator stop states terminate. Calling step after an outcome requires reset.
+
+The observation is partial. No claim of a complete Markov state is made. Domain episodes and the operational API start at initialization. The API does not forecast from arbitrary mid-journey states.

@@ -1,0 +1,2692 @@
+[
+  {
+    "name": "solo",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "solo",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "solo",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "solo",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "solo",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "separated",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "separated",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "separated",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "separated",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "separated",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "shared",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "shared",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "shared",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "shared",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "shared",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opposing",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opposing",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opposing",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opposing",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opposing",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "independent",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "independent",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "independent",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "independent",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "independent",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_queue",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_queue",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_queue",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_queue",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_queue",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_queue",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_queue",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_queue",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_queue",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_queue",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_two",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_two",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_two",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_two",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "platform_two",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_two",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_two",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_two",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_two",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "loop_two",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_compatible",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_compatible",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_compatible",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_compatible",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_compatible",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_crossing",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_crossing",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_crossing",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_crossing",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_crossing",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_exact",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_exact",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_exact",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_exact",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_exact",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_shared_approach",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_shared_approach",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_shared_approach",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_shared_approach",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "junction_shared_approach",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_boundary",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_boundary",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_boundary",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_boundary",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_boundary",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_wait",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_wait",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_wait",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_wait",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "headway_wait",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "handover",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "handover",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "handover",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "handover",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "handover",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "length_fit",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "length_fit",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "length_fit",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "length_fit",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "length_fit",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "release",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "release",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "release",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "release",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "release",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "running",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "running",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "running",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "running",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "running",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "middle",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "middle",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "middle",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "middle",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "middle",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "second_block",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "second_block",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "second_block",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "second_block",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "second_block",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "terminal",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "terminal",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "terminal",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "terminal",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "terminal",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "held",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "held",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "held",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "held",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "held",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "partial_roster_completed",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "partial_roster_completed",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "partial_roster_completed",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "partial_roster_completed",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "partial_roster_completed",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "maintenance",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "maintenance",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "maintenance",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "maintenance",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "maintenance",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "closure",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "closure",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "closure",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "closure",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "closure",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opening",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opening",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opening",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opening",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "opening",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "speed",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "speed",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "speed",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "speed",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "speed",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "weather",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "weather",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "weather",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "weather",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "weather",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "landing_closed",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "landing_closed",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "landing_closed",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "landing_closed",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "landing_closed",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination_closed",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination_closed",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination_closed",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination_closed",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "destination_closed",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "reduced",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "reduced",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "reduced",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "reduced",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "reduced",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "active_work",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "active_work",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "active_work",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "active_work",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "active_work",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "no_hold_needed",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "no_hold_needed",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "no_hold_needed",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "no_hold_needed",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "no_hold_needed",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "family_normal",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_normal",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_normal",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_normal",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_normal",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_single",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_single",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_single",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_single",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_single",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_compound",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_compound",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_compound",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_compound",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_compound",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_congestion",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_congestion",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_congestion",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_congestion",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_congestion",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_opposing",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_opposing",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_opposing",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_opposing",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_opposing",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_maintenance",
+    "policy": "FCFS",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_maintenance",
+    "policy": "STATIC",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_maintenance",
+    "policy": "EDD",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_maintenance",
+    "policy": "DELAY",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "family_maintenance",
+    "policy": "AGING",
+    "expected": "COMPLETE",
+    "status": "COMPLETE",
+    "verdict": "VALID",
+    "diagnostics": [
+      "REPEATED_POSTPONEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "length",
+    "policy": "FCFS",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_LENGTH"
+    ],
+    "match": true
+  },
+  {
+    "name": "length",
+    "policy": "STATIC",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_LENGTH"
+    ],
+    "match": true
+  },
+  {
+    "name": "length",
+    "policy": "EDD",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_LENGTH"
+    ],
+    "match": true
+  },
+  {
+    "name": "length",
+    "policy": "DELAY",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_LENGTH"
+    ],
+    "match": true
+  },
+  {
+    "name": "length",
+    "policy": "AGING",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_LENGTH"
+    ],
+    "match": true
+  },
+  {
+    "name": "oversize",
+    "policy": "FCFS",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "INCOMPATIBLE_STATION"
+    ],
+    "match": true
+  },
+  {
+    "name": "oversize",
+    "policy": "STATIC",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "INCOMPATIBLE_STATION"
+    ],
+    "match": true
+  },
+  {
+    "name": "oversize",
+    "policy": "EDD",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "INCOMPATIBLE_STATION"
+    ],
+    "match": true
+  },
+  {
+    "name": "oversize",
+    "policy": "DELAY",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "INCOMPATIBLE_STATION"
+    ],
+    "match": true
+  },
+  {
+    "name": "oversize",
+    "policy": "AGING",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "INCOMPATIBLE_STATION"
+    ],
+    "match": true
+  },
+  {
+    "name": "mapping",
+    "policy": "FCFS",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "mapping",
+    "policy": "STATIC",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "mapping",
+    "policy": "EDD",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "mapping",
+    "policy": "DELAY",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "mapping",
+    "policy": "AGING",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "clearance",
+    "policy": "FCFS",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "clearance",
+    "policy": "STATIC",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "clearance",
+    "policy": "EDD",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "clearance",
+    "policy": "DELAY",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "clearance",
+    "policy": "AGING",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_JUNCTION"
+    ],
+    "match": true
+  },
+  {
+    "name": "missing_history",
+    "policy": "FCFS",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_HISTORY"
+    ],
+    "match": true
+  },
+  {
+    "name": "missing_history",
+    "policy": "STATIC",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_HISTORY"
+    ],
+    "match": true
+  },
+  {
+    "name": "missing_history",
+    "policy": "EDD",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_HISTORY"
+    ],
+    "match": true
+  },
+  {
+    "name": "missing_history",
+    "policy": "DELAY",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_HISTORY"
+    ],
+    "match": true
+  },
+  {
+    "name": "missing_history",
+    "policy": "AGING",
+    "expected": "UNSUPPORTED_INPUT",
+    "status": "UNSUPPORTED_INPUT",
+    "verdict": null,
+    "diagnostics": [
+      "MISSING_HISTORY"
+    ],
+    "match": true
+  },
+  {
+    "name": "events",
+    "policy": "FCFS",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "EVENT_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "events",
+    "policy": "STATIC",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "EVENT_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "events",
+    "policy": "EDD",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "EVENT_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "events",
+    "policy": "DELAY",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "EVENT_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "events",
+    "policy": "AGING",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "EVENT_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "attempts",
+    "policy": "FCFS",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "RESERVATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "attempts",
+    "policy": "STATIC",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "RESERVATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "attempts",
+    "policy": "EDD",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "RESERVATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "attempts",
+    "policy": "DELAY",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "RESERVATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "attempts",
+    "policy": "AGING",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "RESERVATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "iterations",
+    "policy": "FCFS",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "ITERATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "iterations",
+    "policy": "STATIC",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "ITERATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "iterations",
+    "policy": "EDD",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "ITERATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "iterations",
+    "policy": "DELAY",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "ITERATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "iterations",
+    "policy": "AGING",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "ITERATION_BUDGET"
+    ],
+    "match": true
+  },
+  {
+    "name": "wall",
+    "policy": "FCFS",
+    "expected": "TIMEOUT",
+    "status": "TIMEOUT",
+    "verdict": null,
+    "diagnostics": [
+      "TIMEOUT"
+    ],
+    "match": true
+  },
+  {
+    "name": "wall",
+    "policy": "STATIC",
+    "expected": "TIMEOUT",
+    "status": "TIMEOUT",
+    "verdict": null,
+    "diagnostics": [
+      "TIMEOUT"
+    ],
+    "match": true
+  },
+  {
+    "name": "wall",
+    "policy": "EDD",
+    "expected": "TIMEOUT",
+    "status": "TIMEOUT",
+    "verdict": null,
+    "diagnostics": [
+      "TIMEOUT"
+    ],
+    "match": true
+  },
+  {
+    "name": "wall",
+    "policy": "DELAY",
+    "expected": "TIMEOUT",
+    "status": "TIMEOUT",
+    "verdict": null,
+    "diagnostics": [
+      "TIMEOUT"
+    ],
+    "match": true
+  },
+  {
+    "name": "wall",
+    "policy": "AGING",
+    "expected": "TIMEOUT",
+    "status": "TIMEOUT",
+    "verdict": null,
+    "diagnostics": [
+      "TIMEOUT"
+    ],
+    "match": true
+  },
+  {
+    "name": "origin_boundary",
+    "policy": "FCFS",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "origin_boundary",
+    "policy": "STATIC",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "origin_boundary",
+    "policy": "EDD",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "origin_boundary",
+    "policy": "DELAY",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "origin_boundary",
+    "policy": "AGING",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "block_boundary",
+    "policy": "FCFS",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "block_boundary",
+    "policy": "STATIC",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "block_boundary",
+    "policy": "EDD",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "block_boundary",
+    "policy": "DELAY",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "block_boundary",
+    "policy": "AGING",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "stop_boundary",
+    "policy": "FCFS",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "stop_boundary",
+    "policy": "STATIC",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "stop_boundary",
+    "policy": "EDD",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "stop_boundary",
+    "policy": "DELAY",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "stop_boundary",
+    "policy": "AGING",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "last_boundary",
+    "policy": "FCFS",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "last_boundary",
+    "policy": "STATIC",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "last_boundary",
+    "policy": "EDD",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "last_boundary",
+    "policy": "DELAY",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "last_boundary",
+    "policy": "AGING",
+    "expected": "HORIZON_LIMITED",
+    "status": "HORIZON_LIMITED",
+    "verdict": "VALID",
+    "diagnostics": [],
+    "match": true
+  },
+  {
+    "name": "cannot_hold",
+    "policy": "FCFS",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_ELIGIBLE_MOVEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "cannot_hold",
+    "policy": "STATIC",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_ELIGIBLE_MOVEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "cannot_hold",
+    "policy": "EDD",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_ELIGIBLE_MOVEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "cannot_hold",
+    "policy": "DELAY",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_ELIGIBLE_MOVEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "cannot_hold",
+    "policy": "AGING",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_ELIGIBLE_MOVEMENT"
+    ],
+    "match": true
+  },
+  {
+    "name": "permanent",
+    "policy": "FCFS",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_MOVEMENT_BEFORE_SCENARIO_END"
+    ],
+    "match": true
+  },
+  {
+    "name": "permanent",
+    "policy": "STATIC",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_MOVEMENT_BEFORE_SCENARIO_END"
+    ],
+    "match": true
+  },
+  {
+    "name": "permanent",
+    "policy": "EDD",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_MOVEMENT_BEFORE_SCENARIO_END"
+    ],
+    "match": true
+  },
+  {
+    "name": "permanent",
+    "policy": "DELAY",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_MOVEMENT_BEFORE_SCENARIO_END"
+    ],
+    "match": true
+  },
+  {
+    "name": "permanent",
+    "policy": "AGING",
+    "expected": "STALLED",
+    "status": "STALLED",
+    "verdict": null,
+    "diagnostics": [
+      "NO_MOVEMENT_BEFORE_SCENARIO_END"
+    ],
+    "match": true
+  }
+]

@@ -1,7 +1,6 @@
 """RailOpt AI - Recommendation & Decision Routes
 Handles controller decisions (ACCEPT, OVERRIDE, MODIFY) and broadcasts audit events.
 """
-from typing import Optional
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from app.database.db import get_db
@@ -9,7 +8,7 @@ from app.database.models import User
 from app.schemas.schemas import DecisionRequest, DecisionResponse
 from app.services.recommendation import record_controller_decision
 from app.sockets.ws_manager import ws_manager
-from app.auth.dependencies import get_current_user, get_optional_current_user
+from app.auth.dependencies import require_controller
 
 router = APIRouter(prefix="/recommendations", tags=["Recommendations & Decisions"])
 
@@ -17,12 +16,11 @@ router = APIRouter(prefix="/recommendations", tags=["Recommendations & Decisions
 async def submit_controller_decision(
     rec_id: str,
     body: DecisionRequest,
-    current_user: Optional[User] = Depends(get_optional_current_user),
+    current_user: User = Depends(require_controller),
     db: Session = Depends(get_db),
 ):
     """Records an immutable human controller decision (ACCEPT, OVERRIDE, MODIFY)
     on a candidate recommendation and broadcasts decision.recorded.
-    Supports authenticated controller JWT; falls back to body.controller_id if unauthenticated.
     """
     valid_decisions = {"ACCEPT", "OVERRIDE", "MODIFY"}
     decision_type_upper = body.decision_type.upper()
@@ -32,8 +30,7 @@ async def submit_controller_decision(
             detail=f"Invalid decision_type '{body.decision_type}'. Must be one of {valid_decisions}.",
         )
 
-    # Use authenticated controller's username, or fall back to body controller_id
-    effective_controller_id = (current_user.username if current_user else None) or body.controller_id or "controller"
+    effective_controller_id = current_user.username
 
     try:
         decision = record_controller_decision(

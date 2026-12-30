@@ -1,0 +1,7 @@
+# Isolated railway simulation
+
+The backend/simulation package is a sibling of app because Phase 8 freezes the contents of app. It uses the existing calendar, policy ranks, event reducer, contracts, validator and original production optimizer. The simulation service has no SQL, socket or hardware dependency. The separate ASGI adapter reads authorized inputs, releases its transaction and returns an advisory summary. No simulated history can update the application twin.
+
+Episode owns a SimPy environment, immutable canonical input, current Snapshot, accepted Event journal, public disruptions, private surprise schedule, and local evidence. A Phase 6 calendar records commitments. The reducer alone changes canonical train positions and physical tracks. Junctions are additional nested movements in the occupation ledger. Monitor checks each handover against observed intervals and reconciles the registry. The API never returns a dispatch instruction.
+
+Use Settings and Episode(s,initial,history,policy,settings).run() from simulation.service. Offline callers supply trusted derived inputs. Results separate planned weighted delay, observed simulated metrics, final snapshot, journal, findings, decisions, rejected transitions, reservations evidenced by selected moves and execution history, exposures, invocation records and wall times. The study maps stable episode IDs to Parquet and per-job compressed evidence. The operational digest excludes wall time and optimizer latency.

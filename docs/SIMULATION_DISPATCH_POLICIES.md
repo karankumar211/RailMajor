@@ -1,0 +1,5 @@
+# Online dispatch
+
+simulation-1 reuses Phase 6 Engine.initialize, order and grant. Each wake-up ranks ready requests under FCFS, STATIC, EDD, DELAY or AGING with the existing priority, delay, credit and tie rules. A running train retains its irrevocable entry. A ready list is a ranking of candidates. The selected flag and blocking evidence mark the action evaluated at that opportunity. Failed attempts preserve physical resources. Jitter changes eligibility and reserved durations. This online adapter is distinct from an offline conventional schedule.
+
+The matched reference is online EDD. The fixed and replan arms call rail-cpsat-1 with validated BEST hints. No v2 production substitution or policy training occurred. Full plans are independently validated and stale supplied versions are withheld. Solver records separate raw verdict from final fallback. A fixed plan invalidated by a surprise is withheld. The online reference is free to change future reservations under currently visible information.

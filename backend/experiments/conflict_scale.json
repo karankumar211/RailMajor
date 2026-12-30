@@ -1,0 +1,92 @@
+[
+  {
+    "n": 100,
+    "dense": false,
+    "findings": 0,
+    "optimized_seconds": 0.0005074000000604428,
+    "reference_seconds": 0.0007208999995782506,
+    "match": true,
+    "python_peak_bytes": 8816
+  },
+  {
+    "n": 500,
+    "dense": false,
+    "findings": 0,
+    "optimized_seconds": 0.002001900000323076,
+    "reference_seconds": 0.010114400000020396,
+    "match": true,
+    "python_peak_bytes": 27984
+  },
+  {
+    "n": 1000,
+    "dense": false,
+    "findings": 0,
+    "optimized_seconds": 0.0038453999995908816,
+    "reference_seconds": 0.03167050000047311,
+    "match": true,
+    "python_peak_bytes": 55632
+  },
+  {
+    "n": 5000,
+    "dense": false,
+    "findings": 0,
+    "optimized_seconds": 0.02085010000064358,
+    "reference_seconds": 0.7397258999999394,
+    "match": true,
+    "python_peak_bytes": 659728
+  },
+  {
+    "n": 10000,
+    "dense": false,
+    "findings": 0,
+    "optimized_seconds": 0.0576123999999254,
+    "reference_seconds": 2.928813999999875,
+    "match": true,
+    "python_peak_bytes": 1607176
+  },
+  {
+    "n": 100,
+    "dense": true,
+    "findings": 174,
+    "optimized_seconds": 0.0034040999998978805,
+    "reference_seconds": 0.0042272000000593835,
+    "match": true,
+    "python_peak_bytes": 260744
+  },
+  {
+    "n": 500,
+    "dense": true,
+    "findings": 972,
+    "optimized_seconds": 0.02269559999967896,
+    "reference_seconds": 0.03337740000006306,
+    "match": true,
+    "python_peak_bytes": 2410560
+  },
+  {
+    "n": 1000,
+    "dense": true,
+    "findings": 1972,
+    "optimized_seconds": 0.06373819999953412,
+    "reference_seconds": 0.08315740000034566,
+    "match": true,
+    "python_peak_bytes": 5300240
+  },
+  {
+    "n": 5000,
+    "dense": true,
+    "findings": 9972,
+    "optimized_seconds": 0.29715480000049865,
+    "reference_seconds": 1.0032469999996465,
+    "match": true,
+    "python_peak_bytes": 30695120
+  },
+  {
+    "n": 10000,
+    "dense": true,
+    "findings": 19972,
+    "optimized_seconds": 0.6193610000000263,
+    "reference_seconds": 5.226943900000151,
+    "match": true,
+    "python_peak_bytes": 62980752
+  }
+]

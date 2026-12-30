@@ -52,3 +52,37 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+.venv*/
+.env.*
+!.env.example
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+*.log.*
+.coverage.*
+.pytest-tmp/
+test-results/
+coverage/
+.ruff_cache/
+.mypy_cache/
+
+/.console16/
+
+# Local release workspaces, certificate material and editor recovery files
+*.pem
+*.pfx
+*.key
+*.crt
+*.bak
+*.tmp
+~$*
+.ipynb_checkpoints/
+.envrc
+.npmrc
+*.sqlite-journal
+# Measured logs included in the immutable final experiment manifest
+!backend/experiments/phase17/browser.log
+!backend/experiments/phase17/lint.log
+!backend/experiments/phase17/build.log
+!backend/experiments/phase17/regression.log

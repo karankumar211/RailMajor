@@ -203,7 +203,6 @@ export default function RegisterPage() {
                 }}
               >
                 <option value="controller">SECTION CONTROLLER (DISPATCH ADVISORY ACTIONS)</option>
-                <option value="admin">CHIEF DISPATCHER / SYSTEM ADMIN</option>
               </select>
             </div>
 

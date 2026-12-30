@@ -1,0 +1,107 @@
+{
+  "scope": "pure reducer plus in-memory snapshot JSON decoding, no SQL or HTTP",
+  "seeds": [
+    0,
+    999
+  ],
+  "family_order": [
+    "normal",
+    "single",
+    "compound",
+    "congestion",
+    "opposing",
+    "maintenance"
+  ],
+  "distribution": {
+    "normal": 167,
+    "single": 167,
+    "compound": 167,
+    "congestion": 167,
+    "opposing": 166,
+    "maintenance": 166
+  },
+  "attempted": 1000,
+  "initialized": 1000,
+  "completed_checks": 1000,
+  "events_attempted": 11166,
+  "accepted": 9166,
+  "expected_rejections": 2000,
+  "unexpected_failures": 0,
+  "version_errors": 0,
+  "occupancy_errors": 0,
+  "replay_mismatches": 0,
+  "fingerprint_mismatches": 0,
+  "leakage": 0,
+  "reducer": {
+    "samples": 9166,
+    "mean_ms": 0.6545248636190556,
+    "p50_ms": 0.5631000003631925,
+    "p95_ms": 1.0765999995783204,
+    "p99_ms": 1.5935999999783235
+  },
+  "snapshot_decode": {
+    "samples": 1000,
+    "mean_ms": 0.3502995000053488,
+    "p50_ms": 0.3197999994881684,
+    "p95_ms": 0.5350999999791384,
+    "p99_ms": 0.8312999998452142
+  },
+  "seconds": 16.44614560000082,
+  "errors": [],
+  "distinct_operational_values": {
+    "normal": {
+      "releases": 167,
+      "timetable": 167,
+      "initial_delays": 1,
+      "parameters": 1,
+      "locations": 1,
+      "resources": 1,
+      "combined": 167
+    },
+    "single": {
+      "releases": 167,
+      "timetable": 167,
+      "initial_delays": 161,
+      "parameters": 161,
+      "locations": 1,
+      "resources": 1,
+      "combined": 167
+    },
+    "compound": {
+      "releases": 167,
+      "timetable": 167,
+      "initial_delays": 159,
+      "parameters": 159,
+      "locations": 1,
+      "resources": 1,
+      "combined": 167
+    },
+    "congestion": {
+      "releases": 167,
+      "timetable": 167,
+      "initial_delays": 1,
+      "parameters": 1,
+      "locations": 1,
+      "resources": 1,
+      "combined": 167
+    },
+    "opposing": {
+      "releases": 166,
+      "timetable": 166,
+      "initial_delays": 1,
+      "parameters": 1,
+      "locations": 1,
+      "resources": 1,
+      "combined": 166
+    },
+    "maintenance": {
+      "releases": 166,
+      "timetable": 166,
+      "initial_delays": 1,
+      "parameters": 1,
+      "locations": 1,
+      "resources": 1,
+      "combined": 166
+    }
+  }
+}

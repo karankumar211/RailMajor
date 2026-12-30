@@ -2,6 +2,7 @@
 Endpoints for user registration, controller login, and profile introspection.
 """
 import uuid
+from app.config import settings
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from app.database.db import get_db
@@ -17,7 +18,7 @@ def register_user(
     body: UserRegisterRequest,
     db: Session = Depends(get_db),
 ):
-    """Registers a new dispatch controller or admin user, returns signed JWT access token."""
+    """Registers a development controller, returns signed JWT access token."""
     clean_username = body.username.strip()
     if not clean_username:
         raise HTTPException(
@@ -25,6 +26,10 @@ def register_user(
             detail="Username cannot be blank or whitespace."
         )
 
+    if settings.ENVIRONMENT not in {"development", "testing"}:
+        raise HTTPException(403, "Public registration is disabled")
+    if clean_username.lower() == "controller":
+        raise HTTPException(403, "Reserved demo username")
     # Check if username already exists
     existing = db.query(User).filter(User.username == clean_username).first()
     if existing:
@@ -33,6 +38,8 @@ def register_user(
             detail=f"Username '{clean_username}' is already registered."
         )
 
+    if len(body.password.encode()) > 72:
+        raise HTTPException(422, "Password exceeds the bcrypt byte limit")
     # Hash password and create record
     hashed_pw = hash_password(body.password)
     user_id = f"USR_{uuid.uuid4().hex[:8].upper()}"
@@ -40,7 +47,7 @@ def register_user(
         user_id=user_id,
         username=clean_username,
         hashed_password=hashed_pw,
-        role=body.role or "controller",
+        role="controller",
     )
     db.add(new_user)
     db.commit()
@@ -75,6 +82,11 @@ def login_user(
     clean_username = body.username.strip()
     user = db.query(User).filter(User.username == clean_username).first()
 
+    if user and user.username == "controller" and (
+        not settings.ENABLE_DEMO or
+        not verify_password(settings.DEMO_PASSWORD.get_secret_value(), user.hashed_password)
+    ):
+        raise HTTPException(401, "Demo login disabled")
     if not user or not verify_password(body.password, user.hashed_password):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

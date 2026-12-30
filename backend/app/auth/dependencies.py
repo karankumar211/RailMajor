@@ -5,6 +5,7 @@ from typing import Optional
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session
+from app.config import settings
 from app.database.db import get_db
 from app.database.models import User
 from app.auth.security import decode_access_token
@@ -37,7 +38,7 @@ async def get_current_user(
 
     username: str = payload["sub"]
     user = db.query(User).filter(User.username == username).first()
-    if not user:
+    if not user or (user.username == "controller" and not settings.ENABLE_DEMO):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail=f"Authenticated user '{username}' no longer exists in system.",
@@ -59,3 +60,8 @@ async def get_optional_current_user(
         return await get_current_user(credentials=credentials, db=db)
     except HTTPException:
         return None
+
+async def require_controller(user: User = Depends(get_current_user)) -> User:
+    if user.role != "controller":
+        raise HTTPException(403, "Controller role required")
+    return user

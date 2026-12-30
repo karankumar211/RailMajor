@@ -1,0 +1,59 @@
+{
+  "version": "rail-mask-1",
+  "steps": 256,
+  "segments": 2,
+  "seeds": [
+    12,
+    112,
+    212
+  ],
+  "cpu_threads": 1,
+  "rollout": 128,
+  "batch": 64,
+  "epochs": 4,
+  "gamma": 1,
+  "gae": 0.95,
+  "entropy": 0.01,
+  "lr": 0.0003,
+  "hidden": [
+    64,
+    64
+  ],
+  "splits": {
+    "pilot": [
+      36000,
+      6
+    ],
+    "train": [
+      36120,
+      36
+    ],
+    "validation": [
+      45600,
+      12
+    ],
+    "test": [
+      49200,
+      24
+    ],
+    "surprise": [
+      49320,
+      6
+    ],
+    "shift": [
+      49440,
+      6
+    ]
+  },
+  "ranking": "Final weighted checkpoint each seed, highest valid completions then lowest mean validated weighted delay, lower seed on ties. Total delay ablation excluded. Frozen before test.",
+  "fallback": "validated EDD",
+  "portfolio": [
+    "EDD",
+    "FCFS",
+    "STATIC",
+    "AGING",
+    "DELAY"
+  ],
+  "cp": "Phase 8 Tight, complete horizon, best validated hint, deterministic 0.01, seconds 2, one worker",
+  "bootstrap": 4000
+}

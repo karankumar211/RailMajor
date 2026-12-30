@@ -1,0 +1,727 @@
+{
+  "context": {
+    "python": "3.12.6",
+    "ortools": "9.14.6206",
+    "model": "rail-cpsat-1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "generator": "corridor-1",
+    "profile": "research-1",
+    "locks": {
+      "requirements.lock": "bb604f7851a229f676f0d1ebb3d3bb67c4496b7e4bddf02d539b928fbd71310d",
+      "requirements-dev.lock": "351cc2c0a0d924cd8c053135d25e086372c21558bb94b4f9f1ce866edaa4b270"
+    }
+  },
+  "rows": [
+    {
+      "n": 10,
+      "dense": false,
+      "counts": {
+        "variables": 290,
+        "booleans": 140,
+        "intervals": 50,
+        "constraints": 445
+      },
+      "build": 0.00962519999984579,
+      "stats": {
+        "native": "OPTIMAL",
+        "branches": 764,
+        "conflicts": 0,
+        "wall": 0.0117243,
+        "deterministic": 0.002379607999999621,
+        "first": 0.0067117,
+        "objective": 0.0,
+        "bound": 0.0,
+        "absolute_gap": 0,
+        "relative_gap": 0,
+        "exact": true,
+        "termination": "OPTIMAL"
+      },
+      "extraction": 0.0008961000003182562,
+      "validation": 0.0023264999999810243,
+      "verdict": "VALID",
+      "weighted_delay": 0,
+      "build_python_peak": 154290
+    },
+    {
+      "n": 10,
+      "dense": true,
+      "counts": {
+        "variables": 290,
+        "booleans": 140,
+        "intervals": 50,
+        "constraints": 445
+      },
+      "build": 0.01059979999990901,
+      "stats": {
+        "native": "FEASIBLE",
+        "branches": 4243,
+        "conflicts": 1079,
+        "wall": 0.2893175,
+        "deterministic": 0.09992065681807585,
+        "first": 0.005883500000000001,
+        "objective": 876.0,
+        "bound": 24.0,
+        "absolute_gap": 852.0,
+        "relative_gap": 0.9726027397260274,
+        "exact": false,
+        "termination": "DETERMINISTIC_LIMIT"
+      },
+      "extraction": 0.0008339999999407155,
+      "validation": 0.0015824000001884997,
+      "verdict": "VALID",
+      "weighted_delay": 876,
+      "build_python_peak": 154447
+    },
+    {
+      "n": 20,
+      "dense": false,
+      "counts": {
+        "variables": 780,
+        "booleans": 480,
+        "intervals": 100,
+        "constraints": 1285
+      },
+      "build": 0.02839670000003025,
+      "stats": {
+        "native": "OPTIMAL",
+        "branches": 3039,
+        "conflicts": 0,
+        "wall": 0.09749350000000001,
+        "deterministic": 0.016699105999971663,
+        "first": 0.0322381,
+        "objective": 0.0,
+        "bound": 0.0,
+        "absolute_gap": 0,
+        "relative_gap": 0,
+        "exact": true,
+        "termination": "OPTIMAL"
+      },
+      "extraction": 0.0016954000002442626,
+      "validation": 0.003767600000173843,
+      "verdict": "VALID",
+      "weighted_delay": 0,
+      "build_python_peak": 399789
+    },
+    {
+      "n": 20,
+      "dense": true,
+      "counts": {
+        "variables": 780,
+        "booleans": 480,
+        "intervals": 100,
+        "constraints": 1285
+      },
+      "build": 0.03132760000016788,
+      "stats": {
+        "native": "FEASIBLE",
+        "branches": 3964,
+        "conflicts": 526,
+        "wall": 0.5816263,
+        "deterministic": 0.09830301999851118,
+        "first": 0.0409582,
+        "objective": 5256.0,
+        "bound": 0.0,
+        "absolute_gap": 5256.0,
+        "relative_gap": 1.0,
+        "exact": false,
+        "termination": "DETERMINISTIC_LIMIT"
+      },
+      "extraction": 0.0029870000003029418,
+      "validation": 0.0033021000003827794,
+      "verdict": "VALID",
+      "weighted_delay": 5256,
+      "build_python_peak": 401332
+    },
+    {
+      "n": 50,
+      "dense": false,
+      "counts": {
+        "variables": 3450,
+        "booleans": 2700,
+        "intervals": 250,
+        "constraints": 6205
+      },
+      "build": 0.125193599999875,
+      "stats": {
+        "native": "FEASIBLE",
+        "branches": 8024,
+        "conflicts": 0,
+        "wall": 0.6023192,
+        "deterministic": 0.03306927499968364,
+        "first": 0.455811,
+        "objective": 156052.0,
+        "bound": 0.0,
+        "absolute_gap": 156052.0,
+        "relative_gap": 1.0,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": 0.010549800000262621,
+      "validation": 0.017403099999683036,
+      "verdict": "VALID",
+      "weighted_delay": 156052,
+      "build_python_peak": 1621956
+    },
+    {
+      "n": 50,
+      "dense": true,
+      "counts": {
+        "variables": 3450,
+        "booleans": 2700,
+        "intervals": 250,
+        "constraints": 6205
+      },
+      "build": 0.20226769999999306,
+      "stats": {
+        "native": "FEASIBLE",
+        "branches": 8169,
+        "conflicts": 0,
+        "wall": 0.6016771000000001,
+        "deterministic": 0.0697393529991146,
+        "first": 0.4408656,
+        "objective": 36012.0,
+        "bound": 0.0,
+        "absolute_gap": 36012.0,
+        "relative_gap": 1.0,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": 0.0028720000000248547,
+      "validation": 0.011546599999746832,
+      "verdict": "VALID",
+      "weighted_delay": 36012,
+      "build_python_peak": 1621924
+    },
+    {
+      "n": 100,
+      "dense": false,
+      "counts": {
+        "variables": 11900,
+        "booleans": 10400,
+        "intervals": 500,
+        "constraints": 22405
+      },
+      "build": 0.4776735999998891,
+      "stats": {
+        "native": "UNKNOWN",
+        "branches": 10118,
+        "conflicts": 0,
+        "wall": 0.6035033000000001,
+        "deterministic": 0.0,
+        "first": null,
+        "objective": null,
+        "bound": null,
+        "absolute_gap": null,
+        "relative_gap": null,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": null,
+      "validation": null,
+      "verdict": null,
+      "weighted_delay": null,
+      "build_python_peak": 5375564
+    },
+    {
+      "n": 100,
+      "dense": true,
+      "counts": {
+        "variables": 11900,
+        "booleans": 10400,
+        "intervals": 500,
+        "constraints": 22405
+      },
+      "build": 0.5781043000001773,
+      "stats": {
+        "native": "UNKNOWN",
+        "branches": 6558,
+        "conflicts": 0,
+        "wall": 0.6050724000000001,
+        "deterministic": 0.0,
+        "first": null,
+        "objective": null,
+        "bound": null,
+        "absolute_gap": null,
+        "relative_gap": null,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": null,
+      "validation": null,
+      "verdict": null,
+      "weighted_delay": null,
+      "build_python_peak": 5375932
+    },
+    {
+      "n": 200,
+      "dense": false,
+      "counts": {
+        "variables": 43800,
+        "booleans": 40800,
+        "intervals": 1000,
+        "constraints": 84805
+      },
+      "build": 1.9268882999999732,
+      "stats": {
+        "native": "UNKNOWN",
+        "branches": 2744,
+        "conflicts": 0,
+        "wall": 0.6121328,
+        "deterministic": 0.0,
+        "first": null,
+        "objective": null,
+        "bound": null,
+        "absolute_gap": null,
+        "relative_gap": null,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": null,
+      "validation": null,
+      "verdict": null,
+      "weighted_delay": null,
+      "build_python_peak": 19363308
+    },
+    {
+      "n": 200,
+      "dense": true,
+      "counts": {
+        "variables": 43800,
+        "booleans": 40800,
+        "intervals": 1000,
+        "constraints": 84805
+      },
+      "build": 2.7982256000000234,
+      "stats": {
+        "native": "UNKNOWN",
+        "branches": 1096,
+        "conflicts": 0,
+        "wall": 0.6124884,
+        "deterministic": 0.0,
+        "first": null,
+        "objective": null,
+        "bound": null,
+        "absolute_gap": null,
+        "relative_gap": null,
+        "exact": false,
+        "termination": "TIME_LIMIT"
+      },
+      "extraction": null,
+      "validation": null,
+      "verdict": null,
+      "weighted_delay": null,
+      "build_python_peak": 19363276
+    }
+  ],
+  "repeats": [
+    {
+      "index": 0,
+      "records": [
+        {
+          "seed": 20000,
+          "family": "normal",
+          "version": 1,
+          "scenario": "76d9e787b4a9ae9a289b649605e862e32c27790d40e0e3af5197fd1f0dff8274",
+          "snapshot": "49394a4aac889ea039e3da441a35bb3d3d1ac34d2d46ed93a9d13be0dc6fed88",
+          "policy": "73bc8c7c26c825e55c206332eb4a1e70ebabc507af6eae98dc97c5017d114a3b",
+          "config": {
+            "horizon": 86400,
+            "mode": "full",
+            "objective": "weighted_delay",
+            "warm": "BEST",
+            "seconds": 3.0,
+            "deterministic": 0.005,
+            "workers": 1,
+            "seed": 42,
+            "relative_gap": 0,
+            "absolute_gap": 0,
+            "max_variables": 100000,
+            "max_constraints": 200000
+          },
+          "config_hash": "5488e529f0bbd6079b54f5d276e82b6456d747a70489b93aef415641b134f02b",
+          "model_hash": "be7f8ae96a58a34a22152632b0ced06a814d8412d3c3652c369dd21665ccab24",
+          "construction": "BUILT",
+          "reason": "VALIDATED_RAW",
+          "counts": {
+            "variables": 1999,
+            "booleans": 1244,
+            "intervals": 577,
+            "constraints": 3086
+          },
+          "solver": {
+            "native": "FEASIBLE",
+            "branches": 1424,
+            "conflicts": 0,
+            "wall": 0.1214887,
+            "deterministic": 0.0,
+            "first": 0.0197511,
+            "objective": 519622.0,
+            "bound": 3120.0,
+            "absolute_gap": 516502.0,
+            "relative_gap": 0.9939956352887291,
+            "exact": false,
+            "termination": "SEARCH_STOPPED"
+          },
+          "hint": "EDD",
+          "hint_status": "VERIFIED",
+          "verdict": "VALID",
+          "raw": 519622,
+          "record": "8e9cd95749207ab8e1b080d899aa25a456aa60645aabae0e41467a1e9588f5c3",
+          "candidate": "577da7a5865e9fdbd1a9cf32c29bf35b200b3db9d658816716c38c9da26156e7",
+          "baselines": {
+            "FCFS": {
+              "status": "COMPLETE",
+              "value": 540886,
+              "record": "0617ee50bb92f631edae85e22de53756b7b03ae7f29b62ca9577ac0165f53a3c"
+            },
+            "STATIC": {
+              "status": "COMPLETE",
+              "value": 559865,
+              "record": "273382529282dbbdedee465fa271f315974c56fad8d4c79ec9b8d34de3fe7e0e"
+            },
+            "EDD": {
+              "status": "COMPLETE",
+              "value": 519622,
+              "record": "ebe7c475e6e8b75b710b197792823ae9690ce660a9292e31116f7d9505b8216f"
+            },
+            "DELAY": {
+              "status": "COMPLETE",
+              "value": 634982,
+              "record": "f8f7e085b88e4b03b209482fe6b0fa54c9cd641d8c1dd6102d603513c07acfa8"
+            },
+            "AGING": {
+              "status": "COMPLETE",
+              "value": 573991,
+              "record": "6d58ae482c1349a975fcc68b5bc33b29dc0a5f9c711c572f6f27a5e4c53b6613"
+            }
+          },
+          "delta": {
+            "FCFS": -21264,
+            "STATIC": -40243,
+            "EDD": 0,
+            "DELAY": -115360,
+            "AGING": -54369
+          },
+          "fallback": false,
+          "selected": "CP-SAT",
+          "final": 519622,
+          "times": {
+            "preparation": 0.7484611999998378,
+            "construction": 0.15909579999970447,
+            "extraction": 0.007244800000080431,
+            "validation": 0.012908100000004197,
+            "total": 1.0544599999998354
+          }
+        },
+        {
+          "seed": 20000,
+          "family": "normal",
+          "version": 1,
+          "scenario": "76d9e787b4a9ae9a289b649605e862e32c27790d40e0e3af5197fd1f0dff8274",
+          "snapshot": "49394a4aac889ea039e3da441a35bb3d3d1ac34d2d46ed93a9d13be0dc6fed88",
+          "policy": "73bc8c7c26c825e55c206332eb4a1e70ebabc507af6eae98dc97c5017d114a3b",
+          "config": {
+            "horizon": 86400,
+            "mode": "full",
+            "objective": "weighted_delay",
+            "warm": "BEST",
+            "seconds": 3.0,
+            "deterministic": 0.005,
+            "workers": 1,
+            "seed": 42,
+            "relative_gap": 0,
+            "absolute_gap": 0,
+            "max_variables": 100000,
+            "max_constraints": 200000
+          },
+          "config_hash": "5488e529f0bbd6079b54f5d276e82b6456d747a70489b93aef415641b134f02b",
+          "model_hash": "be7f8ae96a58a34a22152632b0ced06a814d8412d3c3652c369dd21665ccab24",
+          "construction": "BUILT",
+          "reason": "VALIDATED_RAW",
+          "counts": {
+            "variables": 1999,
+            "booleans": 1244,
+            "intervals": 577,
+            "constraints": 3086
+          },
+          "solver": {
+            "native": "FEASIBLE",
+            "branches": 1424,
+            "conflicts": 0,
+            "wall": 0.14535340000000002,
+            "deterministic": 0.0,
+            "first": 0.015125800000000002,
+            "objective": 519622.0,
+            "bound": 3120.0,
+            "absolute_gap": 516502.0,
+            "relative_gap": 0.9939956352887291,
+            "exact": false,
+            "termination": "SEARCH_STOPPED"
+          },
+          "hint": "EDD",
+          "hint_status": "VERIFIED",
+          "verdict": "VALID",
+          "raw": 519622,
+          "record": "8e9cd95749207ab8e1b080d899aa25a456aa60645aabae0e41467a1e9588f5c3",
+          "candidate": "577da7a5865e9fdbd1a9cf32c29bf35b200b3db9d658816716c38c9da26156e7",
+          "baselines": {
+            "FCFS": {
+              "status": "COMPLETE",
+              "value": 540886,
+              "record": "0617ee50bb92f631edae85e22de53756b7b03ae7f29b62ca9577ac0165f53a3c"
+            },
+            "STATIC": {
+              "status": "COMPLETE",
+              "value": 559865,
+              "record": "273382529282dbbdedee465fa271f315974c56fad8d4c79ec9b8d34de3fe7e0e"
+            },
+            "EDD": {
+              "status": "COMPLETE",
+              "value": 519622,
+              "record": "ebe7c475e6e8b75b710b197792823ae9690ce660a9292e31116f7d9505b8216f"
+            },
+            "DELAY": {
+              "status": "COMPLETE",
+              "value": 634982,
+              "record": "f8f7e085b88e4b03b209482fe6b0fa54c9cd641d8c1dd6102d603513c07acfa8"
+            },
+            "AGING": {
+              "status": "COMPLETE",
+              "value": 573991,
+              "record": "6d58ae482c1349a975fcc68b5bc33b29dc0a5f9c711c572f6f27a5e4c53b6613"
+            }
+          },
+          "delta": {
+            "FCFS": -21264,
+            "STATIC": -40243,
+            "EDD": 0,
+            "DELAY": -115360,
+            "AGING": -54369
+          },
+          "fallback": false,
+          "selected": "CP-SAT",
+          "final": 519622,
+          "times": {
+            "preparation": 0.656305599999996,
+            "construction": 0.14134260000037102,
+            "extraction": 0.010275300000103016,
+            "validation": 0.01580100000001039,
+            "total": 0.9739607000001342
+          }
+        }
+      ],
+      "matching": {
+        "model_hash": true,
+        "candidate": true,
+        "raw": true,
+        "verdict": true,
+        "record": true
+      }
+    },
+    {
+      "index": 7,
+      "records": [
+        {
+          "seed": 20007,
+          "family": "single",
+          "version": 4,
+          "scenario": "8894bb72d13b25312d020f59f6172947731a13ed68cde7f14dfa2af39ba02249",
+          "snapshot": "c3ab99a12c6af7001f4a946acd0a624d5f26d9110c7ea73387b283f28772eff5",
+          "policy": "73bc8c7c26c825e55c206332eb4a1e70ebabc507af6eae98dc97c5017d114a3b",
+          "config": {
+            "horizon": 86400,
+            "mode": "full",
+            "objective": "weighted_delay",
+            "warm": "BEST",
+            "seconds": 3.0,
+            "deterministic": 0.005,
+            "workers": 1,
+            "seed": 42,
+            "relative_gap": 0,
+            "absolute_gap": 0,
+            "max_variables": 100000,
+            "max_constraints": 200000
+          },
+          "config_hash": "5488e529f0bbd6079b54f5d276e82b6456d747a70489b93aef415641b134f02b",
+          "model_hash": "cd5bc41cf1cd6c0e91f2d87158a913ea5c97aca221b63879e004bb4113b2472c",
+          "construction": "BUILT",
+          "reason": "VALIDATED_RAW",
+          "counts": {
+            "variables": 1999,
+            "booleans": 1244,
+            "intervals": 577,
+            "constraints": 3087
+          },
+          "solver": {
+            "native": "FEASIBLE",
+            "branches": 1408,
+            "conflicts": 1,
+            "wall": 0.1428249,
+            "deterministic": 0.0,
+            "first": 0.013823400000000001,
+            "objective": 375358.0,
+            "bound": 7917.0,
+            "absolute_gap": 367441.0,
+            "relative_gap": 0.9789081356997853,
+            "exact": false,
+            "termination": "SEARCH_STOPPED"
+          },
+          "hint": "STATIC",
+          "hint_status": "VERIFIED",
+          "verdict": "VALID",
+          "raw": 375358,
+          "record": "14b0f56db8cf8bb5968345631868cce6d6d978d72c6a52f43569969df99d4406",
+          "candidate": "de04e8e1bfe4cca149aec57733451b8025e2c787d25bf068f09bde3f2d1520a0",
+          "baselines": {
+            "FCFS": {
+              "status": "COMPLETE",
+              "value": 550193,
+              "record": "c1b268c20f579c1ce7bcf241878f93e2186c208f25d85a2cf727b063b9eb6256"
+            },
+            "STATIC": {
+              "status": "COMPLETE",
+              "value": 375358,
+              "record": "f834bb13e82f387cc55ceb6b19237b300657d2a1b2917dd3bb390d1a410c9225"
+            },
+            "EDD": {
+              "status": "COMPLETE",
+              "value": 396242,
+              "record": "d0d0c2cd8b91f029d10a2dd4d2551c0ba398440415a44e07e4e65b9ea976f12d"
+            },
+            "DELAY": {
+              "status": "COMPLETE",
+              "value": 652860,
+              "record": "f56b230051c6306f24ac391715b5a0387a8d74575781742d49b520eff51cbb02"
+            },
+            "AGING": {
+              "status": "COMPLETE",
+              "value": 512733,
+              "record": "4256208ea30a622a04c04add484fed96b3ef8dc22f23136d1047a15e1457fdff"
+            }
+          },
+          "delta": {
+            "FCFS": -174835,
+            "STATIC": 0,
+            "EDD": -20884,
+            "DELAY": -277502,
+            "AGING": -137375
+          },
+          "fallback": false,
+          "selected": "CP-SAT",
+          "final": 375358,
+          "times": {
+            "preparation": 0.772686799999974,
+            "construction": 0.12583600000016304,
+            "extraction": 0.007946300000185147,
+            "validation": 0.016103799999655166,
+            "total": 1.0704468000003544
+          }
+        },
+        {
+          "seed": 20007,
+          "family": "single",
+          "version": 4,
+          "scenario": "8894bb72d13b25312d020f59f6172947731a13ed68cde7f14dfa2af39ba02249",
+          "snapshot": "c3ab99a12c6af7001f4a946acd0a624d5f26d9110c7ea73387b283f28772eff5",
+          "policy": "73bc8c7c26c825e55c206332eb4a1e70ebabc507af6eae98dc97c5017d114a3b",
+          "config": {
+            "horizon": 86400,
+            "mode": "full",
+            "objective": "weighted_delay",
+            "warm": "BEST",
+            "seconds": 3.0,
+            "deterministic": 0.005,
+            "workers": 1,
+            "seed": 42,
+            "relative_gap": 0,
+            "absolute_gap": 0,
+            "max_variables": 100000,
+            "max_constraints": 200000
+          },
+          "config_hash": "5488e529f0bbd6079b54f5d276e82b6456d747a70489b93aef415641b134f02b",
+          "model_hash": "cd5bc41cf1cd6c0e91f2d87158a913ea5c97aca221b63879e004bb4113b2472c",
+          "construction": "BUILT",
+          "reason": "VALIDATED_RAW",
+          "counts": {
+            "variables": 1999,
+            "booleans": 1244,
+            "intervals": 577,
+            "constraints": 3087
+          },
+          "solver": {
+            "native": "FEASIBLE",
+            "branches": 1408,
+            "conflicts": 1,
+            "wall": 0.14037670000000002,
+            "deterministic": 0.0,
+            "first": 0.012143900000000001,
+            "objective": 375358.0,
+            "bound": 7917.0,
+            "absolute_gap": 367441.0,
+            "relative_gap": 0.9789081356997853,
+            "exact": false,
+            "termination": "SEARCH_STOPPED"
+          },
+          "hint": "STATIC",
+          "hint_status": "VERIFIED",
+          "verdict": "VALID",
+          "raw": 375358,
+          "record": "14b0f56db8cf8bb5968345631868cce6d6d978d72c6a52f43569969df99d4406",
+          "candidate": "de04e8e1bfe4cca149aec57733451b8025e2c787d25bf068f09bde3f2d1520a0",
+          "baselines": {
+            "FCFS": {
+              "status": "COMPLETE",
+              "value": 550193,
+              "record": "c1b268c20f579c1ce7bcf241878f93e2186c208f25d85a2cf727b063b9eb6256"
+            },
+            "STATIC": {
+              "status": "COMPLETE",
+              "value": 375358,
+              "record": "f834bb13e82f387cc55ceb6b19237b300657d2a1b2917dd3bb390d1a410c9225"
+            },
+            "EDD": {
+              "status": "COMPLETE",
+              "value": 396242,
+              "record": "d0d0c2cd8b91f029d10a2dd4d2551c0ba398440415a44e07e4e65b9ea976f12d"
+            },
+            "DELAY": {
+              "status": "COMPLETE",
+              "value": 652860,
+              "record": "f56b230051c6306f24ac391715b5a0387a8d74575781742d49b520eff51cbb02"
+            },
+            "AGING": {
+              "status": "COMPLETE",
+              "value": 512733,
+              "record": "4256208ea30a622a04c04add484fed96b3ef8dc22f23136d1047a15e1457fdff"
+            }
+          },
+          "delta": {
+            "FCFS": -174835,
+            "STATIC": 0,
+            "EDD": -20884,
+            "DELAY": -277502,
+            "AGING": -137375
+          },
+          "fallback": false,
+          "selected": "CP-SAT",
+          "final": 375358,
+          "times": {
+            "preparation": 0.5826775000000453,
+            "construction": 0.12099790000002031,
+            "extraction": 0.00463579999996,
+            "validation": 0.010685499999908643,
+            "total": 0.8628394000002118
+          }
+        }
+      ],
+      "matching": {
+        "model_hash": true,
+        "candidate": true,
+        "raw": true,
+        "verdict": true,
+        "record": true
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@ Handles retrieval of generated dispatch recommendations, records immutable
 controller decisions (accept, override, modify), and advances the digital twin telemetry.
 """
 import uuid
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from typing import List, Optional, Dict, Any
 from sqlalchemy.orm import Session
 from app.database.models import Recommendation, ControllerDecision, Conflict, TrainState, Schedule
@@ -40,7 +40,7 @@ def record_controller_decision(
         controller_id=controller_id,
         decision_type=decision_type.lower(),
         override_action=override_action,
-        timestamp=datetime.utcnow(),
+        timestamp=datetime.now(UTC),
     )
     db.add(decision)
 

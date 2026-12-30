@@ -1,0 +1,44 @@
+{
+  "pytest": "606 passed, 2 warnings in 220.13s (0:03:40)",
+  "lint_warnings": 40,
+  "lint_errors": 0,
+  "node": "v24.16.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 12,
+  "python": "3.12.6",
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "torch-geometric": "2.7.0",
+    "numpy": "2.4.6",
+    "ortools": "9.14.6206",
+    "matplotlib": "3.11.2",
+    "simpy": "4.1.1",
+    "pytest": "9.2.0"
+  },
+  "browser": [
+    "PASS 00-home",
+    "PASS 10-mobile-home",
+    "PASS 11-tablet-home",
+    "PASS 12-login",
+    "PASS 14-register",
+    "PASS 13-mobile-console",
+    "PASS 15-mobile-conflicts",
+    "PASS 02-conflicts",
+    "PASS 03-recommendations",
+    "PASS 01-dashboard",
+    "PASS 09-tablet",
+    "PASS 04-simulation",
+    "PASS 05-predictions",
+    "PASS 06-maintenance",
+    "PASS 07-audit",
+    "PASS verified JSON download",
+    "PASS verified CSV download",
+    "PASS 08-analytics",
+    "PASS 08-realized",
+    "PASS offline detection",
+    "PASS reauthentication"
+  ],
+  "build": [
+    "\u2713 built in 1.37s"
+  ]
+}

@@ -2,6 +2,11 @@
 Validates all endpoints and WebSocket functionality using FastAPI TestClient.
 """
 import sys
+
+if __name__ == "__main__":
+    import pytest
+    raise SystemExit(pytest.main([__file__]))
+
 import os
 
 sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
@@ -11,18 +16,32 @@ from app.main import app
 
 client = TestClient(app)
 
-def test_api_endpoints():
+def test_api_endpoints(controller_headers):
     print("=" * 64)
     print(" TESTING RAILOPT AI REST API & WEBSOCKET CONTRACT")
     print("=" * 64)
 
-    # 1. Health check
+    # Initialize empty dataset
+    res = client.post("/api/v1/scenarios", headers=controller_headers, json={"seed": 42})
+    assert res.status_code == 200
+    scen_data = res.json()
+    assert scen_data["status"] == "INITIALIZED"
+    print(f"[PASS] POST /api/v1/scenarios -> 200 OK (Scenario ID: {scen_data['scenario_id']})")
+
+    # 1. Health checks
+    res_api_health = client.get("/api/health")
+    assert res_api_health.status_code == 200
+    api_health = res_api_health.json()
+    assert api_health["status"] == "healthy"
+    db_stat = api_health.get("database")
+    assert db_stat == "connected" or (isinstance(db_stat, dict) and db_stat.get("status") == "connected")
+    print(f"[PASS] 1a. GET /api/health -> 200 OK (DB: {db_stat.get('status') if isinstance(db_stat, dict) else db_stat})")
+
     res = client.get("/health")
     assert res.status_code == 200
     health_data = res.json()
     assert health_data["status"] == "healthy"
-    assert health_data.get("database") == "connected"
-    print(f"[PASS] 1. GET /health -> 200 OK (DB: {health_data.get('database')})")
+    print(f"[PASS] 1b. GET /health -> 200 OK")
 
     # 2. Section state
     res = client.get("/api/v1/section/default/state")
@@ -57,6 +76,7 @@ def test_api_endpoints():
     # 5. Controller decision
     res = client.post(
         f"/api/v1/recommendations/{rec_id}/decision",
+        headers=controller_headers,
         json={
             "decision_type": "ACCEPT",
             "controller_id": "CTRL_NCR_TEST",
@@ -90,6 +110,15 @@ def test_api_endpoints():
     audit_data = res.json()
     assert len(audit_data) > 0
     assert audit_data[0]["decision_type"] == "ACCEPT"
+    assert audit_data[0]["controller_id"] == "audit_dispatcher"
+    blocked = client.post("/api/v1/scenarios", headers=controller_headers, json={"seed": 99, "scenario_id": scen_data["scenario_id"]})
+    assert blocked.status_code == 409
+    assert client.get("/api/v1/section/default/audit").json() == audit_data
+    appended = client.post("/api/v1/scenarios", headers=controller_headers, json={"seed": 99})
+    assert appended.status_code == 200
+    assert appended.json()["scenario_id"] != scen_data["scenario_id"]
+    assert client.get("/api/v1/section/default/audit").json() == audit_data
+    assert client.get("/api/v1/auth/me", headers=controller_headers).status_code == 200
     print(f"[PASS] 7. GET /api/v1/section/default/audit -> 200 OK ({len(audit_data)} audit records)")
 
     # 7b. New Audit Statistics endpoint
@@ -140,13 +169,6 @@ def test_api_endpoints():
     assert len(comp_data["comparison_results"]) == 2
     print(f"[PASS] 7e. POST /api/v1/simulations/compare -> 200 OK (Evaluated {len(comp_data['comparison_results'])} actions, recommended action: {comp_data['recommended_option']['action_type']})")
 
-    # 8. Scenario reset
-    res = client.post("/api/v1/scenarios", json={"seed": 42})
-    assert res.status_code == 200
-    scen_data = res.json()
-    assert scen_data["status"] == "INITIALIZED"
-    print(f"[PASS] 8. POST /api/v1/scenarios -> 200 OK (Scenario ID: {scen_data['scenario_id']})")
-
     # 9. WebSocket endpoint ping-pong
     with client.websocket_connect("/ws") as websocket:
         websocket.send_text("ping")
@@ -157,6 +179,3 @@ def test_api_endpoints():
     print("=" * 64)
     print("[SUCCESS] All Module 5 API & WebSocket contracts verified!")
     print("=" * 64)
-
-if __name__ == "__main__":
-    test_api_endpoints()

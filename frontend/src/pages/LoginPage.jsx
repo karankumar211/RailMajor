@@ -34,12 +34,6 @@ export default function LoginPage() {
     }
   };
 
-  const handleQuickFillDemo = () => {
-    setUsername('controller');
-    setPassword('control123');
-    setErrorMessage('');
-  };
-
   return (
     <div
       style={{
@@ -212,40 +206,6 @@ export default function LoginPage() {
               {isLoading ? 'VERIFYING CREDENTIALS...' : 'SIGN IN TO CONTROL ROOM'}
             </Button>
 
-            {/* Quick Demo Autofill */}
-            <div
-              style={{
-                marginTop: '10px',
-                paddingTop: '12px',
-                borderTop: '1px solid var(--border-subtle)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-              }}
-            >
-              <span style={{ fontSize: '0.68rem', fontFamily: 'var(--font-mono)', color: 'var(--text-dim)' }}>
-                DEFAULT DEMO SEED:
-              </span>
-              <button
-                type="button"
-                onClick={handleQuickFillDemo}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  backgroundColor: 'rgba(217, 119, 6, 0.08)',
-                  border: '1px solid rgba(217, 119, 6, 0.35)',
-                  color: 'var(--amber-text)',
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '0.68rem',
-                  padding: '5px 10px',
-                  borderRadius: '6px',
-                  cursor: 'pointer',
-                  fontWeight: 600,
-                }}
-              >
-                AUTOFILL DEMO CREDENTIALS
-              </button>
-            </div>
           </form>
 
           {/* Navigation to Register */}

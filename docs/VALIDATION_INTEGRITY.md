@@ -1,0 +1,9 @@
+# Validation record and stale inputs
+
+The internal validation ID uses SHA-256 over canonical sorted JSON containing scenario ID and fingerprint, snapshot version and fingerprint, plan, history and policy digests, implementation version, start, horizon, verdict and coverage. No clock or random inputs enter the record. A change to generation metadata also changes the candidate digest. Scenario and twin serialization remain unchanged.
+
+Use authoritative snapshots and event history. The initial version can be reconstructed from initialization. Later snapshots require complete ordered journal replay. Incomplete history withholds validity, preserving known last-release evidence. Replay mismatch fails state integrity. Candidate snapshot_fingerprint is optional for old plans. When present it must match. A version mismatch cannot be silently rebased.
+
+verify(record, *inputs) recomputes a fresh report and compares the entire record, requiring a VALID result. Supply trusted current inputs. Replaying historical inputs can establish only historical consistency. Re-read the head before any future controller consideration. No lock or reservation extends a result beyond its request. This mechanism provides internal consistency only. It has no signature, certification or persistent tamper-evident audit. Phase 15 retains decision replay responsibility.
+
+Legacy recommendation decisions and what-if simulations operate on historical data only. Their heuristic labels have no canonical standing. The legacy route guard rejects nested canonical plan and validation fields. Canonical input accepts only NOT_VALIDATED. No endpoint ingests a trusted certificate or creates a canonical decision. The current API profile has no junction map for the legacy corridor and cannot grant clearance by inventing one.

@@ -1,0 +1,1 @@
+{"allowlist":["length","scheduled","train_speed","track_speed","minimum","speed","weather","active","remaining","restriction","load","occupancy","available_capacity","delay","holding","previous","last_delay","offset","index","priority","train_class","direction","policy"],"observation":"block entry","version":"rail-entry-1"}

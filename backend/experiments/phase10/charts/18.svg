@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670">
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial" fill="#12283f">
+<text x="30" y="50" font-size="32" font-weight="bold">Model size and accuracy</text>
+<text x="30" y="86" font-size="20">x serialized KiB / y validation MAE in seconds / 18 runtime candidates</text>
+<path stroke="#8897a2" fill="none" d="M100 130 V560 H1000"/>
+<g fill="#086c72" opacity=".65"><circle cx="103.27" cy="182.94" r="3.5"/><circle cx="103.27" cy="182.94" r="3.5"/><circle cx="103.00" cy="182.87" r="3.5"/><circle cx="103.01" cy="182.94" r="3.5"/><circle cx="103.00" cy="130.00" r="3.5"/><circle cx="103.00" cy="182.95" r="3.5"/><circle cx="186.05" cy="199.95" r="3.5"/><circle cx="164.25" cy="262.63" r="3.5"/><circle cx="1000.00" cy="264.05" r="3.5"/><circle cx="508.72" cy="268.86" r="3.5"/><circle cx="142.35" cy="242.99" r="3.5"/><circle cx="144.23" cy="263.47" r="3.5"/><circle cx="203.53" cy="257.17" r="3.5"/><circle cx="214.95" cy="266.82" r="3.5"/><circle cx="122.70" cy="248.57" r="3.5"/><circle cx="123.73" cy="260.28" r="3.5"/><circle cx="225.01" cy="260.27" r="3.5"/><circle cx="241.27" cy="267.45" r="3.5"/></g><g font-size="18"><text x="10" y="140">10.0</text>
+<text x="950" y="590">756.9</text><text x="80" y="590">0</text>
+<text x="30" y="645">RailOpt AI / Phase 10 / 18</text></g></g></svg>

@@ -5,7 +5,7 @@ identifies loop-line overtaking capacity, and produces ranked candidate actions
 with plain-language rationale.
 """
 import math
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Dict, List, Any, Optional
 from sqlalchemy.orm import Session
 from app.database.models import (
@@ -15,6 +15,7 @@ from app.database.models import (
     BlockSection,
     TrainState,
     Recommendation,
+    CandidateAction,
 )
 
 # Explicit ordered constant for train priority ranking (higher = higher priority)
@@ -198,8 +199,28 @@ def resolve_conflict(db: Session, conflict: Conflict) -> Dict[str, Any]:
         "projected_delay_delta_minutes": alt_deltas,
     })
 
-    # 6. Persist Recommendations to DB
+    # 6. Persist CandidateActions and Recommendations to DB
     for rec_data in recommendations_payload:
+        act_id = f"ACT_{conflict.conflict_id}_{rec_data['rank']}"
+        existing_act = db.query(CandidateAction).filter(CandidateAction.action_id == act_id).first()
+        if existing_act:
+            existing_act.action_type = rec_data["action_type"]
+            existing_act.target_train_id = rec_data["target_train"]
+            existing_act.hold_duration_minutes = rec_data["hold_minutes"]
+            existing_act.projected_delay_minutes = float(rec_data["hold_minutes"])
+        else:
+            new_act = CandidateAction(
+                action_id=act_id,
+                conflict_id=conflict.conflict_id,
+                action_type=rec_data["action_type"],
+                target_train_id=rec_data["target_train"],
+                hold_duration_minutes=rec_data["hold_minutes"],
+                is_feasible=True,
+                feasibility_reason="Loop line available for overtake" if rec_data["action_type"] == "HOLD_AT_LOOP" else "Held at block entry signal",
+                projected_delay_minutes=float(rec_data["hold_minutes"]),
+            )
+            db.add(new_act)
+
         existing_rec = db.query(Recommendation).filter(Recommendation.rec_id == rec_data["rec_id"]).first()
         if existing_rec:
             existing_rec.action_type = rec_data["action_type"]
@@ -218,7 +239,7 @@ def resolve_conflict(db: Session, conflict: Conflict) -> Dict[str, Any]:
                 projected_delay_delta=rec_data["projected_delay_delta_minutes"],
                 rank=rec_data["rank"],
                 rationale=rec_data["rationale"],
-                generated_at=datetime.utcnow(),
+                generated_at=datetime.now(UTC),
             )
             db.add(new_rec)
 

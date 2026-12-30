@@ -1,60 +1,67 @@
-"""RailOpt AI - Scenario Management Routes
-Provides deterministic scenario reset, conflict detection, and batch optimization.
-"""
-import uuid
-from typing import Optional
-from fastapi import APIRouter, Depends
+"""Controller-only immutable scenario API."""
+from typing import Literal
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import ValidationError
 from sqlalchemy.orm import Session
+from app.auth.dependencies import require_controller
 from app.database.db import get_db
-from app.database.models import User
-from app.schemas.schemas import ScenarioRequest, ScenarioResponse
+from app.database import scenarios
 from app.data.synthetic_generator import generate_scenario
-from app.services.conflict_detection import detect_conflicts
-from app.services.optimizer import resolve_all_open_conflicts
-from app.sockets.ws_manager import ws_manager
-from app.auth.dependencies import get_current_user, get_optional_current_user
+from app.domain.scenario import Configuration, Exchange, Scenario
+from app.schemas.schemas import ScenarioRequest, ScenarioResponse
 
-router = APIRouter(prefix="/scenarios", tags=["Scenarios"])
+router = APIRouter(prefix="/scenarios", tags=["Scenarios"], dependencies=[Depends(require_controller)])
+
+
+def persist(db: Session, scenario: Scenario, key=None):
+    try:
+        key = scenarios.store(db, scenario, key)
+    except scenarios.DuplicateScenario as exc:
+        raise HTTPException(409, str(exc)) from exc
+    return ScenarioResponse(scenario_id=key, fingerprint=scenario.fingerprint, status="INITIALIZED",
+                            stats={"seed": scenario.config.seed, "trains": len(scenario.trains),
+                                   "stations": len(scenario.stations),
+                                   "platforms": sum(r.kind in ("platform", "loop") for r in scenario.resources),
+                                   "blocks": sum(r.kind == "block" for r in scenario.resources),
+                                   "conflicts_detected": 0, "recommendations_stored": 0,
+                                   "analysis_performed": False})
+
 
 @router.post("", response_model=ScenarioResponse)
-async def create_or_reset_scenario(
-    body: ScenarioRequest,
-    current_user: Optional[User] = Depends(get_optional_current_user),
-    db: Session = Depends(get_db),
-):
-    """Regenerates deterministic digital twin scenario, runs conflict detection,
-    and solves all open conflicts. Broadcasts conflict.created events.
-    """
-    seed = body.seed
-    scenario_id = f"SCEN_{seed}_{uuid.uuid4().hex[:8].upper()}"
+def create(body: ScenarioRequest, db: Session = Depends(get_db)):
+    config = Configuration(**body.model_dump(exclude={"scenario_id"}))
+    try:
+        scenario = generate_scenario(config)
+    except ValidationError as exc:
+        raise HTTPException(422, exc.errors(include_input=False, include_context=False)) from exc
+    return persist(db, scenario, body.scenario_id)
 
-    # 1. Regenerate digital twin
-    counts = generate_scenario(seed=seed)
 
-    # 2. Detect conflicts
-    conflicts = detect_conflicts(db)
+@router.post("/import", response_model=ScenarioResponse)
+def import_scenario(body: Exchange, db: Session = Depends(get_db)):
+    return persist(db, body.scenario)
 
-    # 3. Solve all conflicts
-    resolutions = resolve_all_open_conflicts(db)
 
-    # Broadcast conflict.created and scenario reset event
-    await ws_manager.broadcast({
-        "event": "conflict.created",
-        "scenario_id": scenario_id,
-        "conflict_count": len(conflicts),
-        "seed": seed,
-    })
+@router.get("")
+def list_scenarios(db: Session = Depends(get_db)):
+    return scenarios.catalog(db)
 
-    return ScenarioResponse(
-        scenario_id=scenario_id,
-        status="INITIALIZED",
-        stats={
-            "seed": seed,
-            "trains": counts.get("trains", 0),
-            "stations": counts.get("stations", 0),
-            "platforms": counts.get("platforms", 0),
-            "blocks": counts.get("block_sections", 0),
-            "conflicts_detected": len(conflicts),
-            "recommendations_stored": len(resolutions) * 2,
-        },
-    )
+
+@router.get("/{scenario_id}", response_model=Exchange)
+@router.get("/{scenario_id}/export", response_model=Exchange)
+def export(scenario_id: str, db: Session = Depends(get_db)):
+    try:
+        return scenarios.load(db, scenario_id)
+    except LookupError as exc:
+        raise HTTPException(404, str(exc)) from exc
+
+
+Category = Literal["trains", "timetables", "movements", "disruptions", "conflicts", "recommendations"]
+
+
+@router.get("/{scenario_id}/records/{category}")
+def records(scenario_id: str, category: Category, db: Session = Depends(get_db)):
+    try:
+        return scenarios.items(db, scenario_id, category)
+    except LookupError as exc:
+        raise HTTPException(404, str(exc)) from exc

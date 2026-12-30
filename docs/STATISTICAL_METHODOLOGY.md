@@ -1,0 +1,9 @@
+# Paired analysis plan
+
+Use one pair per synthetic scenario with matching journal and roster. The availability denominator includes every attempt. Objective summaries condition on valid full coverage. For baseline B and candidate C report B-C in weighted seconds, means and medians, win/tie/loss and effect (wins minus losses)/all pairs. Report mean and median of 100(B-C)/B among positive baselines. Report zeros separately, and 100 sum(B-C)/sum(B) when defined. Ties contribute zero effect. A zero total baseline yields no ratio.
+
+Use 4000 paired scenario resamples with replacement from NumPy default_rng(42), percentile 2.5 and 97.5 intervals. Percentage summaries resample eligible pairs. Undefined resample ratios are excluded. Intervals are marginal, unadjusted and conditional on this synthetic mix. Absolute differences and effect intervals are in statistical_summary.json. Train distributions are descriptive only.
+
+The six one-sided exact binomial sign tests condition on non-ties, with null positive-sign probability at most one half. All ties give p=1. No pairs give no test. Apply sequential Holm adjustment across six at 0.05 and require positive observed mean difference. H1-H3 compare v2 BEST against EDD, STATIC and the retrospective portfolio. H4 compares raw BEST and cold availability in the first 60. H5 compares the stronger of independent and reported v2 bounds against v1 native bounds. This measures available proof evidence, not native bound propagation alone. H6 compares 10 s against 0.5 s raw cost. All other comparisons are descriptive, including additional nominal p values. The sign test targets direction among unequal pairs, not mean difference.
+
+Release jitter within templates, shared topology, fixed family balance and repeated structural features limit independence and population interpretation. Exact tests assume independent pair signs. Tiny effects can be consistent. Do not equate rejection with material operational benefit.

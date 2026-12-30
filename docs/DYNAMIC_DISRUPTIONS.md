@@ -1,0 +1,9 @@
+# Dynamic disruptions and common random numbers
+
+Canonical initial delay modifies the earliest release. Track closure, maintenance, platform unavailability and capacity reduction limit capacity. Speed and weather effects use the slowest applicable speed and greatest overlapping multiplier. Run time in seconds is ceil(3.6 times length in metres divided by km/h), multiplied once by the percentage factor and rounded up. Recheck interval overlap until stable.
+
+In the conventional stress study draw nonnegative integer release, running and dwell extensions up to 20, 30 and 10 seconds, respectively. A hash of uncertainty seed, train ID, stop index and draw type determines a discrete approximately uniform draw. This synthetic small-jitter design tests variation and preserves minima. It has no empirical calibration. Deterministic mode suppresses draws and hidden incidents.
+
+Matched CP experiments isolate surprises from jitter. One closure targets GZB to ALJN at a seeded second from 240 through 359 for 2400 seconds. Alternating six-case rounds add ALJN to HRS maintenance 60 seconds later ending 3000 seconds after the first reveal. Each policy sees the same exogenous realization. The dispatcher receives only public effects until reveal. A separate disruption journal accompanies the immutable canonical scenario. The public scenario's built-in active_disruptions field alone omits the surprise overlay.
+
+An already occupied resource with suddenly insufficient capacity creates an explicit exposure. Preserve the train and allow its existing traversal to clear, prohibiting new restricted entry. This is separately reported even for a completed episode. Active speed or weather changes requiring new traversal duration terminate with UNSUPPORTED_INPUT. A dynamic initial-delay object is unsupported. Release jitter provides delayed availability. The simulator does not certify arbitrary combinations of unexpected changes.

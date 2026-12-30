@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670">
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial" fill="#12283f">
+<text x="30" y="50" font-size="32" font-weight="bold">Selective classification</text>
+<text x="30" y="86" font-size="20">x retained fraction / y accuracy</text>
+<path stroke="#8897a2" fill="none" d="M100 130 V560 H1000"/>
+<g fill="#086c72" opacity=".65"><circle cx="1000.00" cy="158.26" r="3.5"/><circle cx="929.93" cy="156.98" r="3.5"/><circle cx="907.58" cy="154.76" r="3.5"/><circle cx="882.58" cy="150.47" r="3.5"/><circle cx="874.72" cy="149.63" r="3.5"/><circle cx="828.62" cy="141.78" r="3.5"/><circle cx="741.71" cy="133.44" r="3.5"/><circle cx="679.22" cy="130.00" r="3.5"/></g><g font-size="18"><text x="10" y="140">1.0</text>
+<text x="950" y="590">1.0</text><text x="80" y="590">0</text>
+<text x="30" y="645">RailOpt AI / Phase 11 / 15</text></g></g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="670">
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial" fill="#12283f">
+<text x="30" y="50" font-size="32" font-weight="bold">Reliability</text>
+<text x="30" y="86" font-size="20">x mean probability / y observed positive fraction</text>
+<path stroke="#8897a2" fill="none" d="M100 130 V560 H1000"/>
+<g fill="#086c72" opacity=".65"><circle cx="109.66" cy="554.70" r="3.5"/><circle cx="232.06" cy="486.79" r="3.5"/><circle cx="311.76" cy="390.44" r="3.5"/><circle cx="438.52" cy="353.44" r="3.5"/><circle cx="533.84" cy="475.70" r="3.5"/><circle cx="577.80" cy="166.01" r="3.5"/><circle cx="686.56" cy="224.47" r="3.5"/><circle cx="794.62" cy="244.20" r="3.5"/><circle cx="887.37" cy="207.00" r="3.5"/><circle cx="1000.00" cy="130.00" r="3.5"/></g><g font-size="18"><text x="10" y="140">1.0</text>
+<text x="950" y="590">1.0</text><text x="80" y="590">0</text>
+<text x="30" y="645">RailOpt AI / Phase 11 / 14</text></g></g></svg>
