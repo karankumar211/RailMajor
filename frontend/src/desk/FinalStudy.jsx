@@ -4,8 +4,8 @@ import { num, tag } from "./shared";
 import study from "../../../backend/experiments/phase17/analytics.json";
 
 const units = {
-  weighted: "Weighted delay (priority-s)",
-  total: "Total delay (s)",
+  weighted: "Weighted delay (priority-hours)",
+  total: "Total delay (hours)",
   seconds: "Planning time (s)",
   simulation: "Realized completion",
 };
@@ -18,7 +18,7 @@ export default function FinalStudy() {
         name, done, left,
       ])
     : Object.entries(study.plans)
-        .map(([name, values]) => [name, values[metric]])
+        .map(([name, values]) => [name, values[metric] / (metric === "seconds" ? 1 : 3600)])
         .sort((a, b) => a[1] - b[1]);
   const max = sim ? rows[0][1] + rows[0][2] : Math.max(...rows.map((r) => r[1]));
   return (
@@ -47,7 +47,7 @@ export default function FinalStudy() {
           ["Planner", "Mean", units[metric]]}
         rows={rows.map(([name, value, left]) => [
           name, num(value), ...(sim ? [num(left)] : []),
-          <div className="plot" key={name} title={name + " · " + num(value)}>
+          <div className="plot" key={name} title={name + " · " + num(value) + (sim || metric==="seconds" ? "" : " · " + study.plans[name][metric] + (metric==="weighted" ? " priority-s" : " seconds"))}>
             <div style={{ width: (100 * value) / max + "%" }} />
           </div>,
         ])}

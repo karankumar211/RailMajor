@@ -1,9 +1,12 @@
+import { useNames } from "./shared";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
-import { num, clock, label, tag, details } from "./shared";
-import { Table, Card } from "./panels";
+import { clock, label, tag } from "./shared";
+import Timeline from "./Timeline";
+import { Card } from "./panels";
 import Network from "./Network";
 export default function Conflicts({ data }) {
+  const names = useNames(data.scenario);
   const [idx, set] = useState(0),
     [filter, choose] = useState("");
   const list = data.conflicts.filter((c) => !filter || c.kind === filter),
@@ -11,7 +14,7 @@ export default function Conflicts({ data }) {
   return (
     <>
       <Network key={c?.conflict_id} data={data} focus={c} />
-      <div className="split">
+      <div className="split conflictLayout">
         <Card
           title={list.length + " findings"}
           action={
@@ -38,11 +41,11 @@ export default function Conflicts({ data }) {
                 className={idx === i ? "chosen" : ""}
                 onClick={() => set(i)}
               >
-                {tag("S" + x.severity, "amber")}
+                {tag("Level " + x.severity, "amber")}
                 <div>
                   {label(x.kind)}
                   <p>
-                    {x.resource} · {clock(x.start)}
+                    {names.place(x.resource)} · {clock(x.start)}
                   </p>
                 </div>
                 <ChevronRight />
@@ -50,27 +53,7 @@ export default function Conflicts({ data }) {
             ))}
           </div>
         </Card>
-        {c && (
-          <Card title="Conflict evidence" action={tag(c.source)}>
-            <h3>{c.resource}</h3>
-            <p>{c.explanation}</p>
-            <p>{c.train_ids.join(" · ")}</p>
-            <Table
-              heads={["Train", "Entry", "Exit / estimate"]}
-              rows={c.evidence.map((u) => [
-                u.train,
-                clock(u.start),
-                clock(u.end ?? u.estimate),
-              ])}
-            />
-            <p>
-              Required {c.required} · Observed {c.value} · Headway deficit{" "}
-              {num(c.headway_deficit)} s · Capacity excess{" "}
-              {num(c.capacity_excess)}
-            </p>
-            {details("Evidence & assumptions", c)}
-          </Card>
-        )}
+        {c && <Timeline scenario={data.scenario} conflict={c} findings={data.conflicts} />}
       </div>
     </>
   );

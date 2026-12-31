@@ -1,3 +1,11 @@
+## Local classroom launcher
+
+The double-click launcher uses Python 3.12, checks built assets and polls the integrated service. The workspace shortcut reused the healthy service on port 8016. An isolated cold launch on port 18016 passed schema initialization, health checks, repeat launch and clean shutdown. Offline Demo.html uses the preserved screens18 captures.
+
+## Local startup fix | 2026-12-31
+
+Deferred the XGBoost import in backend/prediction/models.py until the offline XGB estimator is requested. Windows Application Control blocks its DLL on this machine. The Python 3.12 launcher built and served the site on port 8016. Homepage and health returned 200, unauthenticated catalog returned 401. Phase 10 and 16 tests passed (40 tests, two warnings, 14.98 s). The archived freeze still identifies the original source. Use release commit 19ad469 in a separate checkout for exact Phase 17 verification.
+
 ## Phase 18 | Final local release
 
 Phase 17 approved. The final release keeps the Windows launcher and all scientific paths. [Repository map](docs/REPOSITORY.md), [demonstration](docs/DEMO.md), [submission documents](docs/academic/) and [verification](docs/VERIFICATION.md) supersede earlier setup guidance. All 606 backend tests passed. The isolated browser workflow, lint and build passed. Git excludes local credentials and database files. Previously tracked sidecars remain on disk outside the release index. The selected publication target is phase18-release on karankumar211/RailMajor. Historical status entries below describe their original milestones.
@@ -122,3 +130,11 @@ Verified on Windows on 2026-12-28. Historical Phase 1 record.
 Windows blocks the private 3.11 executable and native Oxlint. ESLint 9.39.5 emitted an npm support warning. Track fallback maintenance, timestamp deprecations and bundle size. The future package check verified dependency resolution only. PostgreSQL and browser interaction remain unverified. Legacy database histories require manual review. Phase 2 subsequently added dataset isolation. Algorithmic defects remain open.
 
 The two tracked SQLite sidecars remain tracked pending approval. No commits or branch changes. See docs/VERIFICATION.md and docs/AUDIT_FINDINGS.md.
+
+## Classroom usability QA · local review
+
+Start-RailOpt.ps1 ran from an isolated copy on 18017 with a disposable development ledger. The final Chrome run (node e2e16.mjs --phase17 --qa) exited 0 and captured 65 screenshots across four sizes. Seven scenario entries, both 20-block selectors, all five policy choices and 13 analytics controls were exercised. The exported ledger showed exactly one acceptance for the final controller after a double click (#43). Verified rejection, modification, invalid hold, maintenance review, chain verification, replay, JSON/CSV downloads, offline detection and reauthentication. Forecast contention, stale form results and raw evidence rendering were fixed in the frontend. Node tests 15/15, Oxlint 0 errors and 40 warnings, production build passed. All 3,563 research checksums matched. Prior source freeze difference in prediction/models.py remains. See [scope and limitations](docs/classroom-qa/README.md) and [captures](docs/classroom-qa/index.html).
+
+## Conflict occupancy Gantt review
+
+Replaced row progress tracks with one shared scenario-time axis and detector-bounded capacity intervals. Chrome on the isolated launcher verified bar geometry, names, hover and zoom for scheduled two-train, projected three-train, estimated-exit and nine-train findings. Checked the 390px layout. Captures in docs/occupancy. Production build passed, Oxlint returned 40 warnings and no errors, and 15 frontend tests passed. No detector or scientific code changed.

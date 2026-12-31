@@ -1,3 +1,4 @@
+import { scenarioTitle, duration } from "./desk/presentation.mjs";
 import { useState, useEffect, useCallback, useRef } from "react";
 import {
   LayoutDashboard,
@@ -84,6 +85,10 @@ function Workspace({ logout }) {
     [online, connect] = useState(null),
     [answers, save] = useState({});
   const main = useRef(null);
+  const running = useRef(false);
+  const [receipts, remember] = useState({});
+  const [auditTarget, target] = useState(null);
+  const requestKeys = useRef(new Map());
   useEffect(() => {
     const back = () => {
       go(current());
@@ -97,6 +102,8 @@ function Workspace({ logout }) {
     document.title = titles[page] + " · RailOpt AI";
   }, [page]);
   const run = useCallback(async (title, task) => {
+    if (running.current) return;
+    running.current = true;
     wait(title);
     fail("");
     try {
@@ -105,6 +112,7 @@ function Workspace({ logout }) {
       fail(e.message);
       main.current?.scrollTo(0, 0);
     } finally {
+      running.current = false;
       wait("");
     }
   }, []);
@@ -160,6 +168,7 @@ function Workspace({ logout }) {
     };
   }, [key, data, refresh]);
   const change = (i) => {
+    if (i !== 6) target(null);
     window.location.assign("#/controller/" + paths[i]);
     go(i);
     fail("");
@@ -201,7 +210,7 @@ function Workspace({ logout }) {
           { ...scope, ...body },
           uid(),
         );
-        save((o) => ({ ...o, [key + scope.snapshot + work]: r }));
+        save((o) => ({ ...o, [key + scope.snapshot + work]: work ? {...r, form:v} : r }));
         if (!work) change(2);
       },
     );
@@ -279,7 +288,7 @@ function Workspace({ logout }) {
                 : "Connecting"}
           </span>
           <span>
-            <Clock3 size={16} /> SIM {clock(data?.state.simulation_time)}
+            <Clock3 size={16} /> Simulation {clock(data?.state.simulation_time)}
           </span>
           <span>{catalog?.username}</span>
         </header>
@@ -307,8 +316,7 @@ function Workspace({ logout }) {
                 >
                   {catalog.scenarios.map((x) => (
                     <option key={x.id} value={x.id}>
-                      {x.rolling ? "Rolling traffic" : x.family} ·{" "}
-                      {x.id.slice(6)}
+                      {scenarioTitle(x)}
                     </option>
                   ))}
                 </select>
@@ -329,6 +337,15 @@ function Workspace({ logout }) {
               </button>
             </div>
           </div>
+          {data && page < 6 && <div className="scenarioNote">
+            <span>{catalog?.scenarios.find(x=>x.id===key)?.rolling ?
+              "Replayed snapshot · time is paused. Only recorded movements are shown" :
+              "Synthetic starting snapshot · "+scenarioTitle(data.scenario.config)}{" · "}
+              {data.scenario.trains.length} trains · {duration(data.scenario.config.horizon)} horizon · {data.scenario.disruptions.length} configured disruptions</span>
+            <details><summary>Scenario details</summary>
+              {key} · Seed {data.scenario.config.seed} · Scheduled spacing {duration(data.scenario.config.spacing)} · Headway {duration(data.scenario.config.headway)}
+            </details>
+          </div>}
           {error && <p role="alert">{error}</p>}
           {online === false && (
             <p role="alert">
@@ -362,11 +379,12 @@ function Workspace({ logout }) {
                       action={tag("ADVISORY ONLY")}
                     >
                       {work ? (
-                        <Params data={data} work submit={generate} />
+                        <Params data={data} work submit={generate} initial={answer?.form}
+                          onEdit={()=>{if(answer) save(o=>({...o,[key+scope.snapshot+work]:null}));}} />
                       ) : (
                         <>
                           <p>
-                            Compare EDD, the conventional portfolio and CP-SAT
+                            Compare earliest due date, the five dispatch rules and constraint optimization
                             with optional research hints. Only independently
                             validated schedules qualify.
                           </p>
@@ -377,11 +395,29 @@ function Workspace({ logout }) {
                       )}
                     </Card>
                     <Options
+                      scenario={data.scenario}
                       key={answer?.sequence}
                       answer={answer}
                       work={work}
                       run={run}
-                      record={(q) => api("audit/decisions", q, uid())}
+                      clearError={()=>fail("")}
+                      now={data.state.simulation_time}
+                      receipt={receipts[answer?.sequence]}
+                      viewAudit={sequence => {target(sequence);change(6);}}
+                      record={async q => {
+                        const body = JSON.stringify(q);
+                        const token = requestKeys.current.get(body) ?? uid();
+                        requestKeys.current.set(body,token);
+                        const r = await api("audit/decisions", q, token);
+                        if (r.kind !== q.action || r.selected !== q.selected || !r.sequence)
+                          throw Error("Decision not confirmed. Check Audit history.");
+                        const keep = event => remember(prev=>({...prev,[q.display]:event}));
+                        keep(r);
+                        try {
+                          const log = await api("audit/history?limit=1&after="+(r.sequence-1));
+                          if (log.events[0]?.current === r.current) keep({...r,timestamp:log.events[0].timestamp});
+                        } catch { /* The decision was confirmed. History remains independently accessible. */ }
+                      }}
                     />
                   </>
                 )}
@@ -394,7 +430,7 @@ function Workspace({ logout }) {
                     analytics={page === 7}
                   />
                 )}
-                {page === 6 && <Archive run={run} />}
+                {page === 6 && <Archive run={run} target={auditTarget} />}
               </div>
             )}
           </Suspense>

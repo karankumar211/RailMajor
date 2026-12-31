@@ -8,7 +8,6 @@ from sklearn.preprocessing import StandardScaler,OneHotEncoder
 from sklearn.impute import SimpleImputer
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import make_pipeline
-from xgboost import XGBRegressor
 from .features import FEATURES,CATEGORICAL
 
 BASE = {"runtime":["timetable","physical","mean","median","class"],
@@ -41,6 +40,12 @@ def baseline(df,task,name,params):
     return t if task=="runtime" else np.maximum(0,t+df.offset.to_numpy())
 
 
+def _xgb_estimator(params):
+    # Only the offline XGB experiment needs the native XGBoost library.
+    from xgboost import XGBRegressor
+    return XGBRegressor(random_state=1042,n_jobs=1,device="cpu",tree_method="hist",**params)
+
+
 def pipeline(algo,params,columns=FEATURES):
     nums = [k for k in columns if k not in CATEGORICAL]
     cats = [k for k in columns if k in CATEGORICAL]
@@ -49,7 +54,7 @@ def pipeline(algo,params,columns=FEATURES):
     est = {"Linear":lambda:LinearRegression(),"Ridge":lambda:Ridge(**params),
         "Forest":lambda:RandomForestRegressor(random_state=1042,n_jobs=1,**params),
         "Hist":lambda:HistGradientBoostingRegressor(random_state=1042,early_stopping=False,**params),
-        "XGB":lambda:XGBRegressor(random_state=1042,n_jobs=1,device="cpu",tree_method="hist",**params)}[algo]()
+        "XGB":lambda:_xgb_estimator(params)}[algo]()
     return make_pipeline(pre,est)
 
 

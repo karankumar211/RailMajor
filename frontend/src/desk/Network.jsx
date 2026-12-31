@@ -1,8 +1,13 @@
+import StationGroups from "./StationGroups";
+import { direction } from "./names.mjs";
+import { duration } from "./presentation.mjs";
+import { useNames } from "./shared";
 import { useState, useRef } from "react";
 import { label } from "./shared";
 import { Card } from "./panels";
 export default function Network({ data, focus }) {
   const { scenario: s, state: st } = data;
+  const names = useNames(s);
   const coords = Object.fromEntries(
     s.stations.map(({ id }, i) => [
       id,
@@ -40,16 +45,22 @@ export default function Network({ data, focus }) {
     }
   };
   const pos = st.positions.find((p) => p.train_id === train);
+  const service = s.trains.find(t => t.id === train);
+  const stationId = pos?.lifecycle === "NOT_RELEASED" ? service.origin :
+    pos?.lifecycle === "COMPLETED" ? service.destination :
+    s.resources.find(r => r.id === pos?.resource_id)?.station;
   const active = selected?.resource_id || focus?.resource;
   const resource = states[active];
 
   function inspectTrain(id) {
     const t = st.positions.find((p) => p.train_id === id);
-    const resourceId = t?.resource_id || t?.next_resource;
+    const resourceId = t?.resource_id;
+    const info = s.trains.find(x => x.id === id);
     track(id);
     select(states[resourceId]);
     const arc = s.arcs.find((a) => a.block === resourceId);
-    const station = s.resources.find((r) => r.id === resourceId)?.station;
+    const station = s.resources.find((r) => r.id === resourceId)?.station ??
+      (t?.lifecycle === "COMPLETED" ? info?.destination : info?.origin);
     const xy = arc
       ? coords[arc.source].map((v, i) => (v + coords[arc.target][i]) / 2)
       : coords[station];
@@ -62,6 +73,7 @@ export default function Network({ data, focus }) {
     }
   }
   const marks = [];
+  const drawn = new Set();
   return (
     <Card
       title="Corridor schematic"
@@ -74,7 +86,7 @@ export default function Network({ data, focus }) {
           >
             <option value="">Select train</option>
             {st.positions.map((t) => (
-              <option key={t.train_id}>{t.train_id}</option>
+              <option key={t.train_id} value={t.train_id} title={t.train_id}>{names.train(t.train_id)}</option>
             ))}
           </select>
           <button
@@ -89,6 +101,8 @@ export default function Network({ data, focus }) {
             title="Reset zoom and position"
             onClick={() => {
               scale(1);
+              select(null);
+              track("");
               viewport.current.scrollTo(0, 0);
             }}
           >
@@ -143,13 +157,18 @@ export default function Network({ data, focus }) {
           role="group"
         >
           {s.arcs.map((a) => {
+            if (drawn.has(a.block)) return null;
+            drawn.add(a.block);
+            const shared = names.bidirectional.has(a.block);
             const [x, y] = coords[a.source],
               [u, v] = coords[a.target],
               r = states[a.block],
-              dy = a.direction === "UP" ? 7 : -7;
+              dy = shared ? 0 : a.direction === "UP" ? 7 : -7;
+            const route = service?.route.some(id => s.arcs.some(arc => arc.id === id && arc.block === a.block));
             const color =
               focus?.resource === a.block
                 ? "#ff9369"
+                : train && pos?.resource_id === a.block ? "#ffffff"
                 : r.count
                   ? "#e3c287"
                   : !r.available
@@ -166,7 +185,7 @@ export default function Network({ data, focus }) {
                   className="trainMark"
                   tabIndex="0"
                   role="button"
-                  aria-label={"Inspect " + r.occupants[0].train_id}
+                  aria-label={"Inspect " + names.train(r.occupants[0].train_id)}
                   onClick={() => pick(r)}
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
@@ -178,6 +197,7 @@ export default function Network({ data, focus }) {
                     "translate(" + mx + "," + (my + (dy < 0 ? -56 : 56)) + ")"
                   }
                 >
+                  <title>{names.train(r.occupants[0].train_id)} · {r.occupants[0].train_id}</title>
                   <rect
                     x="-46"
                     y="-12"
@@ -197,7 +217,7 @@ export default function Network({ data, focus }) {
                     }
                   />
                   <text y="4" fill="#111c18">
-                    {r.occupants[0].train_id} {dy < 0 ? "→" : "←"}
+                    {names.number(r.occupants[0].train_id)} {shared ? "" : x < u ? "→" : "←"}
                   </text>
                   <path
                     stroke="#e3c287"
@@ -212,7 +232,7 @@ export default function Network({ data, focus }) {
                 className="rail"
                 tabIndex="0"
                 role="button"
-                aria-label={a.block}
+                aria-label={names.resource(a.block)}
                 onKeyDown={(e) => {
                   if (e.key === "Enter" || e.key === " ") {
                     e.preventDefault();
@@ -221,7 +241,9 @@ export default function Network({ data, focus }) {
                 }}
                 onClick={() => pick(r)}
               >
-                <title>{a.block}</title>
+                {route && <path stroke="#b4e59a" strokeWidth="12" opacity=".45"
+                  d={"M" + x + " " + (y+dy) + " L" + u + " " + (v+dy)} />}
+                <title>{names.resource(a.block)} · {a.block}</title>
                 <path
                   stroke={color}
                   strokeWidth={r.count || focus?.resource === a.block ? 6 : 4}
@@ -233,7 +255,7 @@ export default function Network({ data, focus }) {
                   d={"M" + x + " " + (y + dy) + " L" + u + " " + (v + dy)}
                 />
                 <text x={mx} y={my + 4} fill="white">
-                  {dy < 0 ? "›" : "‹"}
+                  {shared ? "↔" : x < u ? "›" : "‹"}
                 </text>
               </g>
             );
@@ -243,6 +265,7 @@ export default function Network({ data, focus }) {
             const sr = s.resources.filter((r) => r.station === t.id);
             return (
               <g key={t.id} transform={"translate(" + x + "," + y + ")"}>
+                {stationId === t.id && <circle r="19" fill="none" stroke="#b4e59a" strokeWidth="3" strokeDasharray={pos?.resource_id ? undefined : "4 3"}/>}
                 <rect
                   x="-7"
                   y="-14"
@@ -250,7 +273,7 @@ export default function Network({ data, focus }) {
                   height="28"
                   rx="7"
                   stroke={
-                    sr.some((r) => r.id === active) ? "#ff9369" : "#eef2df"
+                    sr.some((r) => r.id === active || r.id === focus?.resource) ? "#ff9369" : "#eef2df"
                   }
                   strokeWidth="3"
                   fill={
@@ -259,7 +282,9 @@ export default function Network({ data, focus }) {
                 />
                 <text y="-25">{t.id}</text>
                 <text y="34" className="place">
-                  {t.name}
+                  {names.station(t.id).split(" ").map((word, index) => (
+                    <tspan key={index} x="0" dy={index ? 13 : 0}>{word}</tspan>
+                  ))}
                 </text>
               </g>
             );
@@ -268,22 +293,24 @@ export default function Network({ data, focus }) {
         </svg>
       </div>
       <div className="legend">
-        ● Station <b>━ Occupied</b>
+        ● Station <b>━ Occupied · numbered marker = moving</b>
         <span>━ Available</span>
         <i>━ Unavailable</i>
         {focus && <strong>━ Selected conflict</strong>}
         <span>Down → &nbsp; Up ←</span>
       </div>
+      <StationGroups data={data} inspect={inspectTrain} selected={train} hot={hot} />
+      {focus && <div className="focusLine">Conflict participants · {names.explain(focus.train_ids.join(", "))} · {names.place(focus.resource)}</div>}
       <div className="readout" aria-live="polite">
         <strong>
-          Twin V{st.state_version} · {Math.round(100 * zoom)}%
+          Snapshot {st.state_version} · {Math.round(100 * zoom)}%
         </strong>
         {resource ? (
           <span>
-            {resource.resource_id} · {resource.count}/
+            {names.place(resource.resource_id)} · {resource.count}/
             {resource.effective_capacity} occupied · {resource.speed_kmh} km/h ·{" "}
-            {resource.occupants.map((o) => o.train_id).join(", ")}{" "}
-            {resource.disruptions.join(", ")}
+            {resource.occupants.map((o) => names.train(o.train_id)).join(", ")}{" "}
+            {resource.disruptions.map(names.resource).join(", ")}
           </span>
         ) : (
           <span>
@@ -292,7 +319,12 @@ export default function Network({ data, focus }) {
         )}
         {pos && (
           <span>
-            {pos.train_id} · {label(pos.lifecycle)} · {pos.delay} s delay
+            {names.service(pos.train_id)} · {direction(service.direction)} · {label(pos.lifecycle)} · {duration(pos.delay)} delay
+            <br />{pos.resource_id ? "Location: "+names.resource(pos.resource_id) :
+              pos.lifecycle==="COMPLETED" ? "Finished at "+names.station(service.destination) : "Planned origin: "+names.station(service.origin)+" (no occupancy)"}
+            {" · "}Next station: {pos.lifecycle==="NOT_RELEASED" ? names.station(service.origin) :
+              names.station(pos.times[pos.stop_index+1]?.station)} · Destination: {names.station(service.destination)}
+            <br />Route in pale green · {service.stops.map(stop => names.station(stop.station)).join(" → ")}
           </span>
         )}
       </div>

@@ -1,14 +1,20 @@
-import { useState } from "react";
+import { duration, replayLocations, busiestMoment } from "./presentation.mjs";
+import { method } from "./names.mjs";
+import { useNames } from "./shared";
+import { useState, useMemo } from "react";
 import { num, clock, label, tag, api } from "./shared";
 import { Table, Card } from "./panels";
 import Params from "./Block";
 export default function Lab({ data, run, scope }) {
+  const names = useNames(data.scenario);
   const [rows, save] = useState([]),
+    [showLocations, setLocations] = useState(false),
     [idx, set] = useState(0),
     [step, seek] = useState(0);
   const row = rows[idx],
     events = row?.events ?? [],
     ev = events[step];
+  const peak = useMemo(()=>busiestMoment(data.state.positions, row?.events ?? [], data.scenario.arcs),[data,row]);
   const submit = (v) =>
     run("Running matched SimPy episodes", async () => {
       const x = await api("console/" + data.state.scenario_id + "/trial", {
@@ -22,9 +28,9 @@ export default function Lab({ data, run, scope }) {
   return (
     <>
       <Card title="Private simulation branch" action={tag("SIMPY • SYNTHETIC")}>
-        <Params data={data} submit={submit} />
+        <Params data={data} submit={submit} onEdit={()=>{save([]);setLocations(false);}} />
         <p>
-          Compare against EDD, or FCFS when EDD is selected. Times are seconds
+          Compare against earliest due date, or first come, first served when earliest due date is selected. Times are seconds
           from the scenario origin. The authoritative twin stays unchanged.
         </p>
       </Card>
@@ -36,8 +42,10 @@ export default function Lab({ data, run, scope }) {
                 "Policy",
                 "Status",
                 "Completed",
-                "Weighted (priority-s)",
-                "Delay (s)",
+                "Weighted delay",
+                "Total delay",
+                "Mean per completed train",
+                "Holding",
                 "Trains/h",
                 "Events",
               ]}
@@ -50,21 +58,24 @@ export default function Lab({ data, run, scope }) {
                     seek(Math.max(0, r.events.length - 1));
                   }}
                 >
-                  {r.policy}
+                  {names.algorithm(r.policy)}
                 </button>,
-                r.status + " " + (r.reason || ""),
+                label(r.status) + (r.reason ? " · " + label(r.reason) : ""),
                 r.metrics.completed + "/" + data.scenario.trains.length,
-                num(r.metrics.weighted),
-                num(r.metrics.total),
+                duration(r.metrics.weighted,true),
+                duration(r.metrics.total),
+                r.metrics.completed && r.metrics.total!=null ? duration(r.metrics.total/r.metrics.completed) : "Unavailable",
+                duration(r.metrics.holding),
                 num(r.metrics.throughput),
                 r.events.length,
               ])}
             />
           </Card>
           <Card
-            title={row.policy + " / Event playback"}
+            title={method(row.policy) + " / Event playback"}
             action={tag(clock(ev?.time))}
           >
+            {!events.length ? <p role="status">No new events were recorded for this policy. There is no timeline to replay.</p> : <>
             <input
               aria-label="Simulation event"
               title="Replay up to this simulation event"
@@ -86,6 +97,15 @@ export default function Lab({ data, run, scope }) {
               }{" "}
               simulated completions since branch start
             </p>
+            {peak.count > 0 && <button type="button" className="outline" onClick={()=>{
+              seek(peak.step);
+              setLocations(true);
+            }}>Show busiest recorded moment · {peak.count} occupied blocks</button>}
+            <details className="replayLocations" open={showLocations} onToggle={e=>setLocations(e.currentTarget.open)}>
+              <summary>Simulated locations at {clock(ev?.time)} · separate from the original snapshot</summary>
+              <Table heads={["Train","Occupied resource"]} rows={replayLocations(data.state.positions, events.slice(0,step+1))
+                .map(([id,resource]) => [names.service(id),names.place(resource)])}/>
+            </details>
             <Table
               heads={["Time", "Train", "Event", "Resource"]}
               rows={events
@@ -93,11 +113,12 @@ export default function Lab({ data, run, scope }) {
                 .reverse()
                 .map((e) => [
                   clock(e.time),
-                  e.payload?.train_id,
+                  names.service(e.payload?.train_id),
                   label(e.kind),
-                  e.payload?.resource_id,
+                  names.place(e.payload?.resource_id),
                 ])}
             />
+            </>}
           </Card>
         </>
       )}

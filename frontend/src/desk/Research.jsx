@@ -1,8 +1,13 @@
+import { duration } from "./presentation.mjs";
+import { method } from "./names.mjs";
+import { details, label } from "./shared";
+import { useNames } from "./shared";
 import { useState, useEffect } from "react";
 import { num, clock, tag, api } from "./shared";
 import { Table, Card } from "./panels";
 import FinalStudy from "./FinalStudy";
 export default function Research({ data, scope, run, analytics }) {
+  const names = useNames(data.scenario);
   const [models, store] = useState([]),
     [eta, show] = useState([]),
     [report, save] = useState(null),
@@ -24,9 +29,11 @@ export default function Research({ data, scope, run, analytics }) {
       ).then((r) => {
         if (active) store(r);
       });
-      Promise.all(
-        data.entries.map(async (e) => {
-          const r = await api(
+      async function loadForecasts() {
+        const rows = [];
+        for (const e of data.entries) {
+          if (!active) return;
+          const request = () => api(
             "scenarios/" + data.state.scenario_id + "/prediction/eta",
             {
               version: e.version,
@@ -40,13 +47,23 @@ export default function Research({ data, scope, run, analytics }) {
               },
             },
           );
-          return r.predictions[0];
-        }),
-      )
-        .then((v) => {
-          if (active) show(v);
-        })
-        .catch((e) => fail(e.message));
+          for (let attempt=0; active; attempt++) {
+            try {
+              const r = await request();
+              rows.push(r.predictions[0]);
+              break;
+            } catch (err) {
+              if (err.status !== 429 || attempt >= 3) {
+                rows.push({train:e.train, status:"Unavailable", diagnostics:[err.message]});
+                break;
+              }
+              await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+            }
+          }
+          if (active) show([...rows]);
+        }
+      }
+      loadForecasts();
     }
     return () => {
       active = false;
@@ -57,11 +74,10 @@ export default function Research({ data, scope, run, analytics }) {
       .filter(([, x]) => Number.isFinite(x))
       .sort((a, b) => b[1] - a[1]);
   const infer = (path) =>
-    run("Running research inference", async () =>
-      result(
-        await api("scenarios/" + data.state.scenario_id + "/" + path, scope),
-      ),
-    );
+    run("Running research inference", async () => {
+      result(null);
+      result(await api("scenarios/" + data.state.scenario_id + "/" + path, scope));
+    });
   if (analytics)
     return (
       <>
@@ -86,7 +102,7 @@ export default function Research({ data, scope, run, analytics }) {
           {chart ? (
             <>
               <h3>
-                {chart.name} · {chart.unit}
+                {chart.name} · {chart.unit==="priority-s"?"priority-hours":chart.unit}
               </h3>
               <p>
                 Phase {chart.source} · Compare within this study only.{" "}
@@ -97,12 +113,12 @@ export default function Research({ data, scope, run, analytics }) {
               <Table
                 heads={[
                   "Method / sample",
-                  chart.unit,
+                  chart.unit==="priority-s"?"Priority-hours":chart.unit,
                   "Relative to largest value",
                 ]}
                 rows={values.map(([name, v]) => [
                   name,
-                  num(v),
+                  num(chart.unit==="priority-s" ? v/3600 : v),
                   <div
                     title={name + " " + v}
                     className="plot"
@@ -128,30 +144,31 @@ export default function Research({ data, scope, run, analytics }) {
       {error && <p role="alert">{error}</p>}
       <Card
         title="Block arrival forecasts"
-        action={tag("EDD · ENTRY SNAPSHOTS")}
+        action={tag("EARLIEST DUE DATE · ENTRY SNAPSHOTS")}
       >
-        {data.entries.length ? (
+        {eta.length < data.entries.length && <p role="status">Loading forecasts · {eta.length} of {data.entries.length} ready</p>}
+        {data.entries.length ? eta.length > 0 && (
           <Table
             heads={[
               "Train",
               "Entry",
-              "ETA",
+              "Estimated arrival",
               "90% arrival interval",
               "Model",
               "Status",
             ]}
             rows={eta.map((r) => [
-              r.train,
+              names.service(r.train),
               clock(r.at),
               clock(r.predicted_arrival),
               r.intervals?.["90"]?.map((x) => clock(x + r.at)).join(" – "),
               r.model,
-              r.status,
+              <span key={r.train}>{r.status==="ML" ? "Machine learning" : label(r.status)}{r.diagnostics?.length ? " · "+r.diagnostics.map(label).join(", ") : ""}</span>,
             ])}
           />
         ) : (
           <p>
-            Choose the rolling scenario to inspect actual block-entry forecasts.
+            Choose Trains already in motion to inspect actual block-entry forecasts.
           </p>
         )}
         <p>
@@ -163,7 +180,7 @@ export default function Research({ data, scope, run, analytics }) {
         <Card title="Model registry">
           <Table
             heads={["Model", "Registry"]}
-            rows={["ETA", "GNN", "Masked PPO"].map((name, i) => [
+            rows={["Arrival forecast", "Graph neural network", "Masked policy"].map((name, i) => [
               name,
               models.length
                 ? (models[i]?.id ??
@@ -175,19 +192,35 @@ export default function Research({ data, scope, run, analytics }) {
           />
           <div className="tools">
             <button onClick={() => infer("graph-learning/precedence")}>
-              Run GNN
+              Run graph model
             </button>
-            <button onClick={() => infer("rl/proposal")}>Run PPO</button>
+            <button disabled={scope.version!==1 || data.state.simulation_time!==0}
+              onClick={() => infer("rl/proposal")}>Run policy model</button>
           </div>
           <p>
-            Use an initial snapshot for research inference. Proposals have no
+            The policy model requires a starting snapshot. Choose Normal operations to run it. Proposals have no
             operational authority.
           </p>
           {output && (
-            <details open>
-              <summary>Research output</summary>
-              <pre>{JSON.stringify(output, null, 2)}</pre>
-            </details>
+            <div>
+              <h3>{output.plan || output.predictions ? "Research proposal · advisory only" : "No research proposal available"}</h3>
+              <p>{output.predictions ? "Graph neural network · suggested train order" : output.method==="MaskedPPO" ? "Learned dispatch policy (Masked PPO)" : method(output.method)}
+                {output.validation && " · "+output.validation}
+                {output.weighted != null && " · "+duration(output.weighted,true)}
+                {output.seconds != null && " · "+num(output.seconds)+" s computation"}</p>
+              {output.fallback_reason && <p>Fallback reason · {output.fallback_reason}</p>}
+              {output.diagnostic && <p>{output.diagnostic}</p>}
+              {output.predictions && <Table heads={["Shared resource","Pair","Suggested first","Method"]} rows={output.predictions.map(r=>{
+                const [a,b,resource]=r.key;
+                const ids=[output.trains[a],output.trains[b]];
+                return [names.place(output.resources[resource-output.trains.length]),names.explain(ids.join(", ")),names.service(ids[r.a_first?0:1]),r.abstained ? "Earliest due date · "+label(r.reason) : "Graph model"];
+              })}/>}
+              {output.plan && <Table heads={["Train","Last planned stop","Arrival"]} rows={output.plan.trains.map(t=>{
+                const last=t.planned_stops.at(-1);
+                return [names.service(t.train_id),names.place(last?.platform),clock(last?.arrival)];
+              })}/>}
+              {details("Technical details",output,names)}
+            </div>
           )}
         </Card>
         <Card
@@ -206,8 +239,8 @@ export default function Research({ data, scope, run, analytics }) {
               </p>
               <h3>{report.illegal} illegal PPO selections</h3>
               <p>
-                PPO had higher weighted delay than EDD ({num(ppo.values.PPO)} vs{" "}
-                {num(ppo.values.EDD)} priority-s). Both remain experimental.
+                The learned policy (PPO) had higher weighted delay than earliest due date (EDD) ({duration(ppo.values.PPO,true)} vs{" "}
+                {duration(ppo.values.EDD,true)}). Both remain experimental.
               </p>
             </>
           )}

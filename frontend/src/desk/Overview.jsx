@@ -1,3 +1,6 @@
+import { duration } from "./presentation.mjs";
+import { direction } from "./names.mjs";
+import { useNames } from "./shared";
 import { useState } from "react";
 import {
   ArrowRight,
@@ -7,12 +10,13 @@ import {
   Activity,
   ShieldCheck,
 } from "lucide-react";
-import { num, clock, label, tag } from "./shared";
+import { clock, label, tag } from "./shared";
 import { Table, Card, Stats } from "./panels";
 import Network from "./Network";
 export default function Overview({ data, go, answer, generate }) {
   const { scenario: s, state: st, conflicts } = data,
-    top = answer?.presented.options[0];
+    top = answer?.presented.options.reduce((a,b)=>!a || b.weighted<a.weighted ? b : a,null);
+  const names = useNames(s);
   const occupied = st.resources.filter((r) => r.count),
     closed = st.resources.filter((r) => !r.available && !r.count);
   const [filter, set] = useState("");
@@ -22,7 +26,7 @@ export default function Overview({ data, go, answer, generate }) {
         values={[
           ["Scheduled trains", s.trains.length, TrainFront, "blue"],
           ["Occupied resources", occupied.length, Route, "green"],
-          ["Projected findings", conflicts.length, TriangleAlert, "orange"],
+          ["Conflict findings", conflicts.length, TriangleAlert, "orange"],
           ["Unavailable · empty", closed.length, Activity, "purple"],
         ]}
       />
@@ -41,8 +45,8 @@ export default function Overview({ data, go, answer, generate }) {
             rows={conflicts
               .slice(0, 4)
               .map((c) => [
-                tag("S" + c.severity, "amber"),
-                c.resource,
+                tag("Level " + c.severity, "amber"),
+                names.place(c.resource),
                 label(c.kind),
                 clock(c.start),
               ])}
@@ -55,9 +59,9 @@ export default function Overview({ data, go, answer, generate }) {
           {top ? (
             <>
               <h3>
-                {top.source} · {num(top.weighted)} priority-s
+                {names.algorithm(top.source)} · {duration(top.weighted,true)}
               </h3>
-              <p>{top.explanation}</p>
+              <p>Lowest validated weighted delay among the displayed alternatives.</p>
               <button onClick={() => go(2)}>
                 Review {answer.presented.options.length} options <ArrowRight />
               </button>
@@ -65,7 +69,7 @@ export default function Overview({ data, go, answer, generate }) {
           ) : (
             <>
               <p>
-                Compare conventional dispatch and CP-SAT schedules against the
+                Compare conventional dispatch and constraint solver schedules against the
                 independent validator for this snapshot.
               </p>
               <button onClick={generate}>
@@ -96,22 +100,22 @@ export default function Overview({ data, go, answer, generate }) {
           ]}
           rows={st.positions
             .filter((p) =>
-              JSON.stringify([p.train_id, p.lifecycle])
+              JSON.stringify([p.train_id, names.train(p.train_id), label(p.lifecycle), p.lifecycle])
                 .toLowerCase()
                 .includes(filter),
             )
             .map((p) => {
               const t = s.trains.find((x) => x.id === p.train_id);
               return [
-                p.train_id,
+                <span key={p.train_id} title={p.train_id}>{names.number(p.train_id)}</span>,
                 t.name,
-                t.direction,
+                direction(t.direction),
                 tag(
                   label(p.lifecycle),
                   p.lifecycle === "RUNNING" ? "green" : "",
                 ),
-                p.resource_id || p.next_resource,
-                p.delay + " s",
+                names.place(p.resource_id || p.next_resource),
+                duration(p.delay),
               ];
             })}
         />
@@ -120,10 +124,10 @@ export default function Overview({ data, go, answer, generate }) {
         <Table
           heads={["Resource", "Occupied", "Capacity", "Restrictions"]}
           rows={[...occupied, ...closed].map((r) => [
-            r.resource_id,
+            names.place(r.resource_id),
             r.count,
             r.effective_capacity,
-            r.disruptions.join(", ") || "—",
+            r.disruptions.map(names.resource).join(", ") || "—",
           ])}
         />
       </Card>

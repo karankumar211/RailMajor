@@ -1,4 +1,10 @@
-﻿# RailOpt AI
+# RailOpt AI | Classroom launch
+
+Double-click **Start RailOpt.cmd** in this folder. Keep the server window open. The launcher uses the project Python 3.12 environment, reuses a running instance and opens http://127.0.0.1:8016/ after checking the homepage, database and protected API. No separate backend command, activation or Vite server is needed. The presentation reuses the built frontend. After changing frontend code, stop the server and run Start-RailOpt.ps1 to rebuild.
+
+If the machine blocks a required dependency, open **Offline Demo.html** in the railopt-ai folder. This is a static walkthrough of real screenshots.
+
+# RailOpt AI
 
 RailOpt AI is a local railway scheduling research application. A controller can inspect a synthetic network, compare feasible timetables, study unexpected disruptions, review maintenance windows and replay recorded decisions.
 

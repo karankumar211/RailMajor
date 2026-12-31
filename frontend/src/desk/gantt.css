@@ -1,0 +1,45 @@
+.r16 .split.conflictLayout{grid-template-columns:minmax(260px,.7fr) minmax(0,1.65fr)}
+@media(max-width:1120px){.r16 .split.conflictLayout{grid-template-columns:minmax(0,1fr)}.conflictLayout .choices{max-height:190px}}
+.timeStats,.timeTools,.timeKey{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.timeStats{padding:12px 0;border-top:1px solid var(--edge);font-size:14px}
+.timeStats b{display:block;font-size:19px;font-weight:600}
+.r16 .occupancy{--railLabel:clamp(165px,28%,245px);background:#111c18;color:#f6f3ea;container-type:inline-size;border-radius:4px;overflow:hidden}
+.timeTools,.timeKey{padding:12px 15px;background:#1c2923}
+.r16 .timeTools button{background:transparent;border:1px solid #738379;color:#f6f3ea;padding:4px 9px;min-height:32px;margin-left:4px}
+.r16 .timeTools button:hover{background:#406b55}
+.timeScroll{overflow:auto;max-height:520px;scrollbar-color:#c5a36a #111c18}
+.timeGrid{display:grid;grid-template-columns:var(--railLabel) minmax(0,1fr);width:calc(var(--railLabel) + var(--scale) * max(162px,100% - var(--railLabel)));--railLabel:clamp(165px,28cqw,245px);grid-template-rows:42px;grid-auto-rows:minmax(78px,auto)}
+.timeLineRow{display:contents}
+.trainLabel,.timeLane{border-top:1px solid #ffffff24}
+.trainLabel{grid-column:1;position:sticky;left:0;z-index:2;background:#1c2923;padding:12px 14px;font-size:14px;overflow-wrap:anywhere;line-height:1.4;align-content:center;border-right:1px solid #ffffff30}
+.trainLabel b{display:block;color:#e4c48e;font-size:15px}
+.trainLabel.corner,.timeAxis{position:sticky;top:0;background:#111c18;z-index:3;color:#e4c48e;font-size:13px}
+.trainLabel.corner{z-index:4}
+.timeAxis,.timeLane,.timeCanvas{grid-column:2;position:relative;margin:0 12px}
+.timeAxis{position:sticky;grid-row:1;font:13px/42px monospace;font-variant-numeric:tabular-nums}
+.timeAxis span,.timeCanvas i,.excessBand{position:absolute;inset-block:0}
+.timeAxis span{transform:translateX(-50%)}
+.timeAxis span:first-child{transform:none}
+.timeAxis span:last-child{transform:translateX(-100%)}
+.timeCanvas{grid-row:2/var(--last);pointer-events:none;border-inline:1px solid #ffffff30}
+.timeCanvas i{border-left:1px dashed #ffffff36}
+.excessBand{background:rgb(198 92 55 / var(--heat));box-shadow:inset 1px 0 #ffffff30}
+.r16 .timeLane .trainInterval{position:absolute;top:50%;transform:translateY(-50%);padding:0;min-height:0;height:24px;min-width:2px;border:none;border-radius:2px;background:#9bc6ab;box-shadow:inset 0 -3px #406b55}
+.r16 .timeLane .estimated{background:repeating-linear-gradient(120deg,#e5bf82 0 6px,#bf9658 6px 10px);box-shadow:none}
+.r16 .timeLane .unknown{min-width:4px;background:#f6f3ea}
+.r16 .timeLane button:is(:hover,:focus-visible){outline:2px solid #f6f3ea;outline-offset:3px}
+.timeKey{justify-content:flex-start;gap:8px 18px;font-size:13px}
+.timeKey span:before{content:"";display:inline-block;width:12px;height:10px;background:#9bc6ab;margin-right:6px}
+.timeKey span:nth-child(2):before{background:#e5bf82}
+.timeKey span:nth-child(3):before{background:#d97751}
+.timeTip{position:fixed;z-index:1000;pointer-events:none;background:#f6f3ea;color:#111c18;font:14px/1.6 Inter,sans-serif;max-width:min(280px,94vw);padding:12px;border:1px solid #c5a36a;box-shadow:0 6px 24px #111c1840}
+@container(max-width:520px){.timeGrid{--railLabel:122px}.trainLabel{padding:8px}.timeTools{padding:8px}.timeTools strong{font-size:14px}}
+
+.currentBand{outline:2px solid #ffaa79;outline-offset:-2px}
+.timeKey span:nth-child(4):before{background:transparent;outline:1px solid #ffaa79}
+@container(max-width:575px){
+  .timeAxis span:not(:first-child):not(:last-child){display:none}
+  .timeAxis{font-size:12px}
+  .timeTools strong{font-size:13px}
+  .r16 .timeTools button{padding-inline:7px}
+}

@@ -1,3 +1,6 @@
+import { useMemo } from "react";
+import Evidence from "./Evidence";
+import { method, scenarioNames } from "./names.mjs";
 const num = (x) =>
   x == null
     ? "—"
@@ -14,11 +17,8 @@ const label = (x) =>
     .toLowerCase();
 const tag = (t, cl = "") => <span className={"pill " + cl}>{t}</span>;
 const uid = () => crypto.randomUUID();
-const details = (title, obj) => (
-  <details>
-    <summary>{title}</summary>
-    <pre>{JSON.stringify(obj, null, 2)}</pre>
-  </details>
+const details = (title, obj, names) => (
+  <Evidence title={title.startsWith("Technical details") ? title : "Technical details · "+title} value={obj} names={names}/>
 );
 
 async function api(path, body, key, raw = false) {
@@ -51,7 +51,7 @@ async function api(path, body, key, raw = false) {
       validation_failure:
         "No eligible plan. Check constraints and validation evidence.",
     }[x.kind];
-    throw Error(
+    const failure = Error(
       reason
         ? reason +
             " Audit #" +
@@ -62,8 +62,19 @@ async function api(path, body, key, raw = false) {
           ? x.detail.map((e) => e.msg).join(" • ")
           : x.detail || "Request failed (" + r.status + ")",
     );
+    failure.status = r.status;
+    throw failure;
   }
   return x;
 }
 
 export { num, clock, label, tag, uid, details, api };
+
+export function useNames(scenario) {
+  return useMemo(() => {
+    const names = scenarioNames(scenario);
+    const show = fn => id => <span className="railName" title={id}>{fn(id)}</span>;
+    return { ...names, place: show(names.resource), service: show(names.train),
+      explain: show(names.text), algorithm: show(method) };
+  }, [scenario]);
+}

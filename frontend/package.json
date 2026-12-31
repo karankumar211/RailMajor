@@ -4,7 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node dev.mjs",
+    "dev:frontend": "vite",
     "build": "vite build",
     "lint": "node lint.mjs",
     "preview": "vite preview"
